@@ -1,0 +1,1 @@
+GarTexHub · [Repository](https://github.com/gamertoky1188gro/A-Peronson-s-Website) · [Issues](https://github.com/gamertoky1188gro/A-Peronson-s-Website/issues) · Pages under `Docs-`/`History-` are CI-generated from the repo — edit the source, not this wiki.
