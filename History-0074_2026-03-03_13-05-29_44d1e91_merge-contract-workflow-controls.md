@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0074_2026-03-03_13-05-29_44d1e91_merge-contract-workflow-controls.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0074: Merge PR #39 — Role-Based Contract Workflow Controls
 
 ## Commit Metadata

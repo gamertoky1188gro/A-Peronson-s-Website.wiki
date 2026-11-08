@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0705_2026-09-16_20-03-24_f516186_fix-report-modal-render-in-post-detail.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0705 — f516186
 
 | Field | Value |

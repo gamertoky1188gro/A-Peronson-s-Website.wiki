@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0649_2026-08-31_21-42-03_0872f28_fix-login-page-oversized-icons-and-compact-padding.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0649 — 0872f28
 
 | Field | Value |

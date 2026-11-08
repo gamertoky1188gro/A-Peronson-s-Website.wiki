@@ -1,3 +1,5 @@
+> 📄 Mirror of `docs/server/Member.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Member - Server Feature Documentation (Manual)
 
 ## File Structure & Overview

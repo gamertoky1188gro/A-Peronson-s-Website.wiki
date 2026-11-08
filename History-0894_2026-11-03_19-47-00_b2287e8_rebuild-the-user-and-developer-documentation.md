@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0894_2026-11-03_19-47-00_b2287e8_rebuild-the-user-and-developer-documentation.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0894 — b2287e8
 
 | Field | Value |

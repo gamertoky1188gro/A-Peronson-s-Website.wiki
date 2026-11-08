@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0876_2026-10-25_20-06-31_7fb2e1c_fix-opencode-binary-detection-and-pnpm-dependency-overrides.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0876 — 7fb2e1c
 
 | Field | Value |

@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0749_2026-10-07_23-58-30_0f5eed5_generate-a-12-theme-runtime-palette-system.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0749 — 0f5eed5
 
 | Field | Value |

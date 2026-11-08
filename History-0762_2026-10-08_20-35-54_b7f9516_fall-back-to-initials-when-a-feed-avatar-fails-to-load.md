@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0762_2026-10-08_20-35-54_b7f9516_fall-back-to-initials-when-a-feed-avatar-fails-to-load.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0762 — b7f9516
 
 | Field | Value |

@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0594_2026-07-19_23-23-52_bdbbbc1_massive-rebuild-post-lint-fixes.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0594 — `bdbbbc1d75f3`
 
 | Field | Value |

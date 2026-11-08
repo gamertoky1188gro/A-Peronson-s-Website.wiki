@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0828_2026-10-20_13-14-11_6ea0a45_make-the-portal-spike-gate-opt-in.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0828 — 6ea0a45
 
 | Field | Value |

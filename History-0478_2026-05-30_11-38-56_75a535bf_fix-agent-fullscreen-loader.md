@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0478_2026-05-30_11-38-56_75a535bf_fix-agent-fullscreen-loader.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0478
 
 ## Commit Metadata

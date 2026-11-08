@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0528_2026-06-05_13-11-36_751ae7a_Add_Feed_Post_Search.md` · part of [[Site-Index]] · edit the source, not this page
+
 ## Commit Metadata
 
 | Field        | Value                                                                       |

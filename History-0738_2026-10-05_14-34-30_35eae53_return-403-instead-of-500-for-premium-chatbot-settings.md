@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0738_2026-10-05_14-34-30_35eae53_return-403-instead-of-500-for-premium-chatbot-settings.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0738 — 35eae53
 
 | Field | Value |

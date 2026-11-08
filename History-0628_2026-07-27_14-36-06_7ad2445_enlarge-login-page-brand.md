@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0628_2026-07-27_14-36-06_7ad2445_enlarge-login-page-brand.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0628 — 7ad244538dad
 
 | Field | Value |

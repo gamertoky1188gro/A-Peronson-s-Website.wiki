@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0832_2026-10-20_20-59-57_0acfd91_assert-the-composed-agent-permission-set.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0832 — 0acfd91
 
 | Field | Value |

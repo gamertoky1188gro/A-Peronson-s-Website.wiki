@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0058_2026-03-03_11-32-17_ee69f9f_merge-message-request.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0058: Merge pull request #31 — Persist Message Request State
 
 ## Commit Metadata

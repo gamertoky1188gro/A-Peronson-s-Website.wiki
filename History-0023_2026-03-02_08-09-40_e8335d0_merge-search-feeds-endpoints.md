@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0023_2026-03-02_08-09-40_e8335d0_merge-search-feeds-endpoints.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0023: Merge Feed/Search API Endpoints into Main
 
 ## Commit Metadata

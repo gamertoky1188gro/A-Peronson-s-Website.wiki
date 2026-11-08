@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0278_2026-04-24_17-09-00_d8f03c6_Fix_admin_config_MainFeed_docs.md` · part of [[Site-Index]] · edit the source, not this page
+
 ## Commit Metadata
 
 - **Hash:** `d8f03c6aa23aacad7676a4b497b24d6ef022865e`

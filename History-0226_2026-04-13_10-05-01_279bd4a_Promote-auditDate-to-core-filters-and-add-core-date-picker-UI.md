@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0226_2026-04-13_10-05-01_279bd4a_Promote-auditDate-to-core-filters-and-add-core-date-picker-UI.md` · part of [[Site-Index]] · edit the source, not this page
+
 ## Commit Metadata
 
 - **Hash:** 279bd4a7bef5de022bbb094de1d0723e5cabcfa8

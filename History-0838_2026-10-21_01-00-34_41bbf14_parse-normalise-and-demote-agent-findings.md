@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0838_2026-10-21_01-00-34_41bbf14_parse-normalise-and-demote-agent-findings.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0838 — 41bbf14
 
 | Field | Value |

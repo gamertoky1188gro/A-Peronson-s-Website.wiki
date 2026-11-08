@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0857_2026-10-21_03-01-03_ed0e71b_merge-the-admin-console-and-retention-workstream.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0857 — ed0e71b
 
 | Field | Value |

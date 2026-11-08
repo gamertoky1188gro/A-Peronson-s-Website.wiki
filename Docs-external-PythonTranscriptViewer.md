@@ -1,3 +1,5 @@
+> 📄 Mirror of `docs/external/PythonTranscriptViewer.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Python Transcript Viewer
 
 **Location:** `codex-transcript-viewer/`

@@ -1,3 +1,5 @@
+> 📄 Mirror of `docs/components/feed/MarkdownReadme.md` · part of [[Site-Index]] · edit the source, not this page
+
 # MarkdownReadme Component
 
 **Type:** Markdown Renderer

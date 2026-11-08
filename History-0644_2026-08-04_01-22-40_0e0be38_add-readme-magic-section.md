@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0644_2026-08-04_01-22-40_0e0be38_add-readme-magic-section.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0644 — 0e0be38a9d3f
 
 | Field | Value |

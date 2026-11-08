@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0783_2026-10-11_19-38-41_a634e78_remove-the-message-button-from-feed-cards.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0783 — a634e78
 
 | Field | Value |

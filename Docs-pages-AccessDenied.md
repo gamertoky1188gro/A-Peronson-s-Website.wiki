@@ -1,3 +1,5 @@
+> 📄 Mirror of `docs/pages/AccessDenied.md` · part of [[Site-Index]] · edit the source, not this page
+
 # AccessDenied - Route `/access-denied`
 
 **Access:** Public

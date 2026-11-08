@@ -1,3 +1,5 @@
+> 📄 Mirror of `docs/buyer-questions-answers.md` · part of [[Site-Index]] · edit the source, not this page
+
 # GarTexHub Technical Analysis - Answers to Buyer Questions
 
 ---

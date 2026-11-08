@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0465_2026-05-29_23-19-06_70d30dbc_fix-jwt-governance-and-opencode-fail.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0465
 
 ## Commit Metadata

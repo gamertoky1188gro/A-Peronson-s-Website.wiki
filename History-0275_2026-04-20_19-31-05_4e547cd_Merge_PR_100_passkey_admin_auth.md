@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0275_2026-04-20_19-31-05_4e547cd_Merge_PR_100_passkey_admin_auth.md` · part of [[Site-Index]] · edit the source, not this page
+
 ## Commit Metadata
 
 - **Hash:** `4e547cdf7a0d99f464cb9f9468dc0d770004bcd2`

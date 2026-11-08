@@ -1,3 +1,5 @@
+> 📄 Mirror of `docs/server/Admin.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Admin - Server Feature Documentation (Manual)
 
 ## File Structure & Overview

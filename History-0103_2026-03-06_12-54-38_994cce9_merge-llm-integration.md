@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0103_2026-03-06_12-54-38_994cce9_merge-llm-integration.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0103: Merge — "meow" (Conflict Resolution)
 
 ## Commit Metadata

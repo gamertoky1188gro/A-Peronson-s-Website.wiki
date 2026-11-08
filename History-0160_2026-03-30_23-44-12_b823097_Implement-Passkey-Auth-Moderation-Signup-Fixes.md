@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0160_2026-03-30_23-44-12_b823097_Implement-Passkey-Auth-Moderation-Signup-Fixes.md` · part of [[Site-Index]] · edit the source, not this page
+
 ## Commit Metadata
 
 - **Hash:** b823097673c15e1f2d49e53b02aa3060ff7bbfe8

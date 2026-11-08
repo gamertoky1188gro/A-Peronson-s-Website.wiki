@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0440_2026-05-26_14-17-32_1d3640e_refactor-agentdashboard-visual-system.md` · part of [[Site-Index]] · edit the source, not this page
+
 # 0440 — Refactor AgentDashboard with new visual system and lucide icons
 
 **Commit:** `1d3640e8210fdac8bdb00fe11f37291ad8f1c0df`

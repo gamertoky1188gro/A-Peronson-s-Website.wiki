@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0728_2026-09-20_12-32-36_b8e94bc_remove-dead-code-fix-navdropdown-transparency.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0728 — b8e94bc
 
 | Field | Value |

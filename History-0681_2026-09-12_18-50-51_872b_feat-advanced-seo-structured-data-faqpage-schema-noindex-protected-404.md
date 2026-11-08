@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0681_2026-09-12_18-50-51_872b_feat-advanced-seo-structured-data-faqpage-schema-noindex-protected-404.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 681 — 872b04c
 
 | Field | Value |

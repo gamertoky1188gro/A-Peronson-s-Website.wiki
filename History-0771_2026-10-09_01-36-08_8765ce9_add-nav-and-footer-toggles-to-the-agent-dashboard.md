@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0771_2026-10-09_01-36-08_8765ce9_add-nav-and-footer-toggles-to-the-agent-dashboard.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0771 — 8765ce9
 
 | Field | Value |

@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0123_2026-03-08_16-57-14_ab93fbc_Redesign-Chat-Dark-Layout-Sidebar.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0123: Chat Dark Layout Redesign with Sidebar Navigation
 
 ## Commit Metadata

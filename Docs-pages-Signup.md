@@ -1,3 +1,5 @@
+> 📄 Mirror of `docs/pages/Signup.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Signup - Route `/signup`
 
 **Access:** Public

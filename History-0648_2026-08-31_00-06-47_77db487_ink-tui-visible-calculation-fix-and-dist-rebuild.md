@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0648_2026-08-31_00-06-47_77db487_ink-tui-visible-calculation-fix-and-dist-rebuild.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0648 — 77db487
 
 | Field | Value |

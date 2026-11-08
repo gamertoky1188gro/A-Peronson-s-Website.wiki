@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/index.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Project History Index
 
 > Complete chronological documentation of all 923 commits in the GarTexHub B2B Textile Marketplace repository.

@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0211_2026-04-06_01-45-10_ab768e3_Refactor_analytics_platform_access_tiers_and_privacy_governance.md` · part of [[Site-Index]] · edit the source, not this page
+
 ## Commit Metadata
 
 - **Hash:** ab768e3a41eea9d064641fd730395ce033e54ba1

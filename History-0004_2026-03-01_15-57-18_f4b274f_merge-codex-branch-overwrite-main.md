@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0004_2026-03-01_15-57-18_f4b274f_merge-codex-branch-overwrite-main.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0004: Merge Codex Branch — Overwrite Main with Codex Changes
 
 ## Commit Metadata

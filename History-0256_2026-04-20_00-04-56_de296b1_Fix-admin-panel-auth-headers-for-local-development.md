@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0256_2026-04-20_00-04-56_de296b1_Fix-admin-panel-auth-headers-for-local-development.md` · part of [[Site-Index]] · edit the source, not this page
+
 ## Commit Metadata
 
 - **Hash:** de296b13ba759b0b5731d2a121498c47da3b24ca

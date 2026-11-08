@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0380_2026-05-17_23-57-11_6d6775b_fix-use-automatic-JSX-runtime-to-eliminate-need-for-React-imports.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0380 — fix: use automatic JSX runtime to eliminate need for React imports
 
 ## Commit Metadata

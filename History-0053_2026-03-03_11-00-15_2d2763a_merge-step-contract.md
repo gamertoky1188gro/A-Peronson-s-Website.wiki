@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0053_2026-03-03_11-00-15_2d2763a_merge-step-contract.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0053: Merge pull request #29 — Add Step-Based Contract Flow
 
 ## Commit Metadata

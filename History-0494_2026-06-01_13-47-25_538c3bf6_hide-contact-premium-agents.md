@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0494_2026-06-01_13-47-25_538c3bf6_hide-contact-premium-agents.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0494
 
 ## Commit Metadata

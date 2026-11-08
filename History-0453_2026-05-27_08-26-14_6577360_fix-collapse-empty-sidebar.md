@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0453_2026-05-27_08-26-14_6577360_fix-collapse-empty-sidebar.md` · part of [[Site-Index]] · edit the source, not this page
+
 # 0453 — fix: collapse empty sidebar, let main content use full width
 
 **Commit:** `65773609c875b11e2fd68f15c4da7ce7b4c5d16c`

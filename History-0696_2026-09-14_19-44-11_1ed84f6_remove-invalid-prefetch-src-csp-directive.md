@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0696_2026-09-14_19-44-11_1ed84f6_remove-invalid-prefetch-src-csp-directive.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0696 — 1ed84f6
 
 | Field | Value |

@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0073_2026-03-03_13-05-06_1d9e399_role-based-contract-workflow-controls.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0073: Implement Role-Based Contract Workflow Controls in Contract Vault
 
 ## Commit Metadata

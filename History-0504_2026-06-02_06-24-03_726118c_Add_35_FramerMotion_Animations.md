@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0504_2026-06-02_06-24-03_726118c_Add_35_FramerMotion_Animations.md` · part of [[Site-Index]] · edit the source, not this page
+
 ## Commit Metadata
 
 | Field        | Value                                                           |

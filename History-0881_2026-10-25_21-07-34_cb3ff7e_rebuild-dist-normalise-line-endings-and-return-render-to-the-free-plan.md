@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0881_2026-10-25_21-07-34_cb3ff7e_rebuild-dist-normalise-line-endings-and-return-render-to-the-free-plan.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0881 — cb3ff7e
 
 | Field | Value |

@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0112_2026-03-06_19-13-57_953a2d7_add-ws-live-messaging.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0112: Add WebSocket-Based Live Messaging to Chat Interface
 
 ## Commit Metadata

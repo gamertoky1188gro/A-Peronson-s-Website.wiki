@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0396_2026-05-22_16-50-24_24235fb_fix-bump-opencode-ai.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0396 — `24235fbd667`
 
 | Field       | Value                                      |

@@ -1,3 +1,5 @@
+> 📄 Mirror of `docs/frontend/Hooks.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Frontend Hooks Documentation
 
 **Location:** `src/hooks/`

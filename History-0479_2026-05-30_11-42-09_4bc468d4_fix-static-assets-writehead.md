@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0479_2026-05-30_11-42-09_4bc468d4_fix-static-assets-writehead.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0479
 
 ## Commit Metadata

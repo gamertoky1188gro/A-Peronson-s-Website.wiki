@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0466_2026-05-30_07-57-18_09809f3e_replace-loaders-with-neonatom.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0466
 
 ## Commit Metadata

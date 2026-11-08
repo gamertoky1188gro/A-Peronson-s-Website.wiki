@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0496_2026-06-01_19-48-18_3bb82054_fix-mainfeed-motion-section.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0496
 
 ## Commit Metadata

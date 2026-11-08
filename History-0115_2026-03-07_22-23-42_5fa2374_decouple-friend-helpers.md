@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0115_2026-03-07_22-23-42_5fa2374_decouple-friend-helpers.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0115: Decouple Friend Helpers to Prevent Startup Crash After Merges
 
 ## Commit Metadata

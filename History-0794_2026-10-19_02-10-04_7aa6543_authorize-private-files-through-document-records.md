@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0794_2026-10-19_02-10-04_7aa6543_authorize-private-files-through-document-records.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0794 — 7aa6543
 
 | Field | Value |

@@ -1,3 +1,5 @@
+> 📄 Mirror of `docs/pages/PartnerNetwork.md` · part of [[Site-Index]] · edit the source, not this page
+
 # PartnerNetwork - Complete Page Specification (Manual)
 
 ## Page Title & Description

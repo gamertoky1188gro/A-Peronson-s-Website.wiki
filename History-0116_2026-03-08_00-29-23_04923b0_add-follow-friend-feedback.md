@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0116_2026-03-08_00-29-23_04923b0_add-follow-friend-feedback.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0116: Add Visible Follow/Friend Action Feedback and Refresh Results
 
 ## Commit Metadata

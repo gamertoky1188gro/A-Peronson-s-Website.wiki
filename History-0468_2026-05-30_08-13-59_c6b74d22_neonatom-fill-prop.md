@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0468_2026-05-30_08-13-59_c6b74d22_neonatom-fill-prop.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0468
 
 ## Commit Metadata

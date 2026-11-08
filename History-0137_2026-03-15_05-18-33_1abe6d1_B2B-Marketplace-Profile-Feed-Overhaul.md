@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0137_2026-03-15_05-18-33_1abe6d1_B2B-Marketplace-Profile-Feed-Overhaul.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0137: B2B Marketplace Plan — Profile and Feed Overhaul
 
 ## Commit Metadata

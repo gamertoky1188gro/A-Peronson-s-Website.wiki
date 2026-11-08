@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0710_2026-09-16_22-45-29_6d0e742_feat-public-shared-post-pages.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0710 — 6d0e742
 
 | Field | Value |

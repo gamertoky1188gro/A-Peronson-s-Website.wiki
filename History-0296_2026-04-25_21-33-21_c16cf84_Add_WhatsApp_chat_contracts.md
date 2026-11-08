@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0296_2026-04-25_21-33-21_c16cf84_Add_WhatsApp_chat_contracts.md` · part of [[Site-Index]] · edit the source, not this page
+
 ## Commit Metadata
 
 - **Hash:** `c16cf8482982a6ed0a940405f3c7cc14d28fa70b`

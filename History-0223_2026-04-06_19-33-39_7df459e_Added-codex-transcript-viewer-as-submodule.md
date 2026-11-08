@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0223_2026-04-06_19-33-39_7df459e_Added-codex-transcript-viewer-as-submodule.md` · part of [[Site-Index]] · edit the source, not this page
+
 ## Commit Metadata
 
 - **Hash:** 7df459e3759e0707f14df2cf04641fd0b0d269ce

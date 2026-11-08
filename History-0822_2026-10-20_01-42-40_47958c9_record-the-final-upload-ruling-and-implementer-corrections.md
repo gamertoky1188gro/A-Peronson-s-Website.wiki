@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0822_2026-10-20_01-42-40_47958c9_record-the-final-upload-ruling-and-implementer-corrections.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0822 — 47958c9
 
 | Field | Value |

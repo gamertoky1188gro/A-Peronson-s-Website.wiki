@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0481_2026-05-30_12-25-00_31007e7a_add-loading-guards-chat-products-partners.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0481
 
 ## Commit Metadata

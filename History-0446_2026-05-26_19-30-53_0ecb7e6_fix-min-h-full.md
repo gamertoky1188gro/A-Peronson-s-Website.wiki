@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0446_2026-05-26_19-30-53_0ecb7e6_fix-min-h-full.md` · part of [[Site-Index]] · edit the source, not this page
+
 # 0446 — fix: use min-h-full instead of min-h-screen to fill remaining layout height
 
 **Commit:** `0ecb7e650a13f7c0b6d701c734833ada608c2517`

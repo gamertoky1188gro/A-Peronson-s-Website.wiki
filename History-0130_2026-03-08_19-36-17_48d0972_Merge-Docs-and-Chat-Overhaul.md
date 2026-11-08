@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0130_2026-03-08_19-36-17_48d0972_Merge-Docs-and-Chat-Overhaul.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0130: Merge — Documentation Expansion + Chat Overhaul
 
 ## Commit Metadata

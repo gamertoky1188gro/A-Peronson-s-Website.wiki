@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0692_2026-09-14_00-31-46_129144c_move-sitemap-robots-to-static-files.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0692 — 129144c
 
 | Field | Value |

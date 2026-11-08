@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0159_2026-03-29_14-14-13_9ec977e_Fixed-Massive-Analytics-Entitlement-Feature-Update.md` · part of [[Site-Index]] · edit the source, not this page
+
 ## Commit Metadata
 
 - **Hash:** 9ec977e9a15e244e85e058108888f9405b48c5fb

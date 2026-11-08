@@ -1,3 +1,5 @@
+> 📄 Mirror of `docs/server/Search.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Search
 
 This doc is generated from source snapshots with `path:line` references.

@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0021_2026-03-02_07-16-13_263f79b_merge-notifications-social-access.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0021: Merge Notifications, Social, and Access Control into Main
 
 ## Commit Metadata

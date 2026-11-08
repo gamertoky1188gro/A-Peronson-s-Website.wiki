@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0140_2026-03-17_15-12-19_e0b2ae8_Generate-Documentation-Index.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0140: Generate Documentation Index and Source Extracts
 
 ## Commit Metadata

@@ -1,3 +1,5 @@
+> 📄 Mirror of `docs/decisions/2026-10-18-upload-access-control-last.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Final pass — the last two items (2026-10-20)
 
 Branch: `feat/upload-access-control` (not switched).

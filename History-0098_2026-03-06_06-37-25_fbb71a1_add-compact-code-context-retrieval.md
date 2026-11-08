@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0098_2026-03-06_06-37-25_fbb71a1_add-compact-code-context-retrieval.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0098: Add Compact Code-Context Retrieval for Assistant Queries
 
 ## Commit Metadata

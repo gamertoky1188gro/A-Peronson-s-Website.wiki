@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0268_2026-04-20_01-37-04_b3a3d1e_Stabilize_quality_scripts_e2e_optin.md` · part of [[Site-Index]] · edit the source, not this page
+
 ## Commit Metadata
 
 - **Hash:** `b3a3d1efedd71e725fe07a76c13a408417653b18`

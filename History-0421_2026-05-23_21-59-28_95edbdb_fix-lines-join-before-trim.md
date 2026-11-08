@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0421_2026-05-23_21-59-28_95edbdb_fix-lines-join-before-trim.md` · part of [[Site-Index]] · edit the source, not this page
+
 # 0421 — fix: lines from find.text is an array, join before trim
 
 **Commit:** `95edbdbeccb3b5c155233e1462e6cd68c123b1a7`

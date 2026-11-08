@@ -1,3 +1,5 @@
+> 📄 Mirror of `docs/user/contracts-and-billing.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Contracts & billing
 
 > **GarTexHub does not move money between trading partners.** It handles discovery, communication

@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0598_2026-07-21_00-16-36_5b2e698_revert-env-tracking-changes.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0598 — `5b2e69800aa4`
 
 | Field | Value |

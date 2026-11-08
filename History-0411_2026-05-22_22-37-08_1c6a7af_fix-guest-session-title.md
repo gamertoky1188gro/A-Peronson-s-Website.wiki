@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0411_2026-05-22_22-37-08_1c6a7af_fix-guest-session-title.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0411 — `1c6a7af724c`
 
 | Field       | Value                                      |

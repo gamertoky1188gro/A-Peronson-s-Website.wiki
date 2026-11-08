@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0909_2026-11-07_16-16-59_cea4eab_remove-leftover-loading-references.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0909 — cea4eab
 | Field | Value |
 |-------|-------|

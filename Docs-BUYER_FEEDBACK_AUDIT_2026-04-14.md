@@ -1,3 +1,5 @@
+> 📄 Mirror of `docs/BUYER_FEEDBACK_AUDIT_2026-04-14.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Buyer Feedback Audit (April 14, 2026)
 
 This audit maps only the buyer-requested items from the shared chat messages and marks each one as **Implemented**, **Partial**, or **Not Implemented** based on current code behavior.

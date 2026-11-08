@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0872_2026-10-21_17-24-51_2974b2a_add-a-gmail-smtp-transport-for-investigation-reports.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0872 — 2974b2a
 
 | Field | Value |

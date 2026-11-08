@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0187_2026-04-05_20-54-22_095060f_Add_FX_rate_normalization_across_pricing_and_search.md` · part of [[Site-Index]] · edit the source, not this page
+
 ## Commit Metadata
 
 - **Hash:** 095060fb9198730a32aac4994cdfe23c09311aee

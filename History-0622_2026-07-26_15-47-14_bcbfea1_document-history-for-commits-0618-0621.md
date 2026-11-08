@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0622_2026-07-26_15-47-14_bcbfea1_document-history-for-commits-0618-0621.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0622 — bcbfea108473
 
 | Field | Value |

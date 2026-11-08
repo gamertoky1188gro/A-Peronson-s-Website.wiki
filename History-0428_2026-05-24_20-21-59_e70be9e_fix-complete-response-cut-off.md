@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0428_2026-05-24_20-21-59_e70be9e_fix-complete-response-cut-off.md` · part of [[Site-Index]] · edit the source, not this page
+
 # 0428 — fix: complete response cut off mid-word
 
 **Commit:** `e70be9eb2bb56f07f866eda0c8fd0949061a1d81`

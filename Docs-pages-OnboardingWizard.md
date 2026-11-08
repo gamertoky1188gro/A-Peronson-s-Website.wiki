@@ -1,3 +1,5 @@
+> 📄 Mirror of `docs/pages/OnboardingWizard.md` · part of [[Site-Index]] · edit the source, not this page
+
 # OnboardingWizard - Route `/onboarding`
 
 **Access:** Protected - All roles (buyer, buying_house, factory, owner, admin, agent)

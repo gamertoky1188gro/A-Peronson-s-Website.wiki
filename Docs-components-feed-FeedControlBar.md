@@ -1,3 +1,5 @@
+> 📄 Mirror of `docs/components/feed/FeedControlBar.md` · part of [[Site-Index]] · edit the source, not this page
+
 # FeedControlBar Component
 
 **Type:** Feed Filter Bar

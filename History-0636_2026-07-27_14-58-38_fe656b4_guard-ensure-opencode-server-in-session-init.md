@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0636_2026-07-27_14-58-38_fe656b4_guard-ensure-opencode-server-in-session-init.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0636 — fe656b4c52a5
 
 | Field | Value |

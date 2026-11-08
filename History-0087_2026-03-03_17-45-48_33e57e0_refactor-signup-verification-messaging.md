@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0087_2026-03-03_17-45-48_33e57e0_refactor-signup-verification-messaging.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0087: Refactor Signup Verification Messaging and Link to Guidance
 
 ## Commit Metadata

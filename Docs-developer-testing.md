@@ -1,3 +1,5 @@
+> 📄 Mirror of `docs/developer/testing.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Testing
 
 ## Jest (unit + integration)

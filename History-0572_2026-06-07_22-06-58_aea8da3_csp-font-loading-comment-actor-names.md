@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0572_2026-06-07_22-06-58_aea8da3_csp-font-loading-comment-actor-names.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0572 — `aea8da324478`
 
 | Field       | Value                                                                       |

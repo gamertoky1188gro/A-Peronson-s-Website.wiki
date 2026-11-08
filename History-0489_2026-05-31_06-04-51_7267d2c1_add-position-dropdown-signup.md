@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0489_2026-05-31_06-04-51_7267d2c1_add-position-dropdown-signup.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0489
 
 ## Commit Metadata

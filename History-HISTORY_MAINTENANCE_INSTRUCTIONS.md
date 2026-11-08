@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/HISTORY_MAINTENANCE_INSTRUCTIONS.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Git History Maintenance Agent — Incremental Update Instructions
 
 > Give this file to any AI agent to update `history/` when new commits are added to the repository.

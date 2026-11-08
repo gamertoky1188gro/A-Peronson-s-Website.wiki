@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0807_2026-10-19_16-48-28_c9e2805_parse-jsx-instead-of-regex-stripping-in-the-binding-guard.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0807 — c9e2805
 
 | Field | Value |

@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0870_2026-10-21_14-47-17_4dc1964_nudge-a-model-that-answered-in-prose-for-its-json.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0870 — 4dc1964
 
 | Field | Value |

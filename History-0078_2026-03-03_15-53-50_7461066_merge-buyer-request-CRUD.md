@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0078_2026-03-03_15-53-50_7461066_merge-buyer-request-CRUD.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0078: Merge PR #41 — Authenticated Buyer Request CRUD
 
 ## Commit Metadata

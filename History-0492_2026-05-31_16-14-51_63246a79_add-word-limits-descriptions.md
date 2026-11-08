@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0492_2026-05-31_16-14-51_63246a79_add-word-limits-descriptions.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0492
 
 ## Commit Metadata

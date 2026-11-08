@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0143_2026-03-25_23-00-44_9075bd6_Admin-Panel-Infrastructure-Overhaul.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0143: Admin Panel and Infrastructure Overhaul
 
 ## Commit Metadata

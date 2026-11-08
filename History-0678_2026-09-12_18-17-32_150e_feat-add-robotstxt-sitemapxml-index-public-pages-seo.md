@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0678_2026-09-12_18-17-32_150e_feat-add-robotstxt-sitemapxml-index-public-pages-seo.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 678 — 150e7e4
 
 | Field | Value |

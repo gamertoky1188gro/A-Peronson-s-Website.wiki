@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0082_2026-03-03_16-50-08_71c1421_merge-report-action-feed.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0082: Merge PR #43 — Report Action in Feed Cards
 
 ## Commit Metadata

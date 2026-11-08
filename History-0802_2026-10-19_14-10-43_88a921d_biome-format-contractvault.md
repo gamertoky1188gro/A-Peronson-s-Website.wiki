@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0802_2026-10-19_14-10-43_88a921d_biome-format-contractvault.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0802 — 88a921d
 
 | Field | Value |

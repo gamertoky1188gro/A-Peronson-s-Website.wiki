@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0893_2026-11-03_19-44-23_f3fbd97_add-end-to-end-tests-for-client-critical-workflows.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0893 — f3fbd97
 
 | Field | Value |

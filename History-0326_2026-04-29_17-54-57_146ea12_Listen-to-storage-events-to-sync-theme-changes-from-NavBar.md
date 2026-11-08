@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0326_2026-04-29_17-54-57_146ea12_Listen-to-storage-events-to-sync-theme-changes-from-NavBar.md` · part of [[Site-Index]] · edit the source, not this page
+
 ## Commit Metadata
 
 - **Hash:** `146ea12d4f3913ccc2ba002033a89a28930284b9`

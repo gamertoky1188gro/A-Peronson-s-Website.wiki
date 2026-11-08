@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0525_2026-06-05_12-23-16_902d69a_Show_Advanced_Filters_Disabled_Tooltip_Free.md` · part of [[Site-Index]] · edit the source, not this page
+
 ## Commit Metadata
 
 | Field        | Value                                                                                |

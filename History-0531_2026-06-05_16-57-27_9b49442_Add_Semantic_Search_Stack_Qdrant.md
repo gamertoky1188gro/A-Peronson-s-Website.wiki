@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0531_2026-06-05_16-57-27_9b49442_Add_Semantic_Search_Stack_Qdrant.md` · part of [[Site-Index]] · edit the source, not this page
+
 ## Commit Metadata
 
 | Field        | Value                                                                |

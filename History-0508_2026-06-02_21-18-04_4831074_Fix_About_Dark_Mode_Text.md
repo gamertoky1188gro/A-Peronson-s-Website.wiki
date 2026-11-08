@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0508_2026-06-02_21-18-04_4831074_Fix_About_Dark_Mode_Text.md` · part of [[Site-Index]] · edit the source, not this page
+
 ## Commit Metadata
 
 | Field        | Value                                                                                                   |

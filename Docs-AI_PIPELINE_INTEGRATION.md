@@ -1,3 +1,5 @@
+> 📄 Mirror of `docs/AI_PIPELINE_INTEGRATION.md` · part of [[Site-Index]] · edit the source, not this page
+
 **AI Pipeline Integration**
 
 **Endpoints**

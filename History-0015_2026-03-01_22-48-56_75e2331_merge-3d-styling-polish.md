@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0015_2026-03-01_22-48-56_75e2331_merge-3d-styling-polish.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0015: Merge 3D Styling Polish — Consolidate Styling into Global CSS
 
 ## Commit Metadata

@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0799_2026-10-19_12-31-05_672b86a_close-the-decode-then-normalize-bypass-in-the-uploads-guard.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0799 — 672b86a
 
 | Field | Value |

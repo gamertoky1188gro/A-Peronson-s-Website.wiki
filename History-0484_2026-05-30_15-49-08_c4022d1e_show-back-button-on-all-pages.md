@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0484_2026-05-30_15-49-08_c4022d1e_show-back-button-on-all-pages.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0484
 
 ## Commit Metadata

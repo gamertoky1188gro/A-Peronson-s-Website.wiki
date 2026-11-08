@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0906_2026-11-07_00-12-37_c5bf8ca_mobile-optimization-verification-owner-dashboard-chat.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0906 — c5bf8ca
 | Field | Value |
 |-------|-------|

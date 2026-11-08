@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0432_2026-05-25_15-15-35_8db0771_fix-session-preload.md` · part of [[Site-Index]] · edit the source, not this page
+
 # 0432 — Fix session pre-load: fetch session data on mount, not just on panel open
 
 **Commit:** `8db0771fe2f95b079dc5ff3b74015dbf5fe2285e`

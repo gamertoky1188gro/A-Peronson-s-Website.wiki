@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0718_2026-09-17_13-22-51_26aa78a_share-type-map-user-feed-post.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0718 — 26aa78a
 
 | Field | Value |

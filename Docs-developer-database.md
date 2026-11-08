@@ -1,3 +1,5 @@
+> 📄 Mirror of `docs/developer/database.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Database
 
 PostgreSQL, accessed only through Prisma 6 (`server/utils/prisma.js`). Schema: `prisma/schema.prisma`;

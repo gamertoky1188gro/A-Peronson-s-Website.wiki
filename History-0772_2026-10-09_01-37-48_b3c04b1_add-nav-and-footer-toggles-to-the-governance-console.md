@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0772_2026-10-09_01-37-48_b3c04b1_add-nav-and-footer-toggles-to-the-governance-console.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0772 — b3c04b1
 
 | Field | Value |

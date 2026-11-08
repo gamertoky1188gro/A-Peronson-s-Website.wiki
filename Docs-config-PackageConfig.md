@@ -1,3 +1,5 @@
+> 📄 Mirror of `docs/config/PackageConfig.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Package Configuration
 
 **File:** `package.json`

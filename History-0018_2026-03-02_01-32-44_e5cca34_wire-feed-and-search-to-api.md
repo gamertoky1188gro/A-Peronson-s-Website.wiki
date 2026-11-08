@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0018_2026-03-02_01-32-44_e5cca34_wire-feed-and-search-to-api.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0018: Wire Feed and Search Pages to Live API Data
 
 ## Commit Metadata

@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0538_2026-06-06_02-34-24_abcf7a8_Show_User_Avatar_Feed_Post_Cards.md` · part of [[Site-Index]] · edit the source, not this page
+
 ## Commit Metadata
 
 | Field        | Value                                            |

@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0281_2026-04-24_18-48-18_71ad36c_PDF_export_with_pdfkit.md` · part of [[Site-Index]] · edit the source, not this page
+
 ## Commit Metadata
 
 - **Hash:** `71ad36c57e99786e0171da3a35668af8ddfd4c7f`

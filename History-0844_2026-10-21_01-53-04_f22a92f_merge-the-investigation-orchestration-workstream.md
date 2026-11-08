@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0844_2026-10-21_01-53-04_f22a92f_merge-the-investigation-orchestration-workstream.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0844 — f22a92f
 
 | Field | Value |

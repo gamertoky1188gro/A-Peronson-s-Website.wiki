@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0712_2026-09-16_23-22-59_01a0ffb_fix-unique-toggle-proper-button.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0712 — 01a0ffb
 
 | Field | Value |

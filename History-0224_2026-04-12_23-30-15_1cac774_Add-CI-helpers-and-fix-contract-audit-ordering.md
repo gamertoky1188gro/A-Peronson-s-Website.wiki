@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0224_2026-04-12_23-30-15_1cac774_Add-CI-helpers-and-fix-contract-audit-ordering.md` · part of [[Site-Index]] · edit the source, not this page
+
 ## Commit Metadata
 
 - **Hash:** 1cac774dc741806a6e44cb612b6b26e30605f2a2

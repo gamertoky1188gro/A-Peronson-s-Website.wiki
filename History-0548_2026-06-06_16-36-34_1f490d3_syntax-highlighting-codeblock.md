@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0548_2026-06-06_16-36-34_1f490d3_syntax-highlighting-codeblock.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0548 — `1f490d314086`
 
 | Field       | Value                                                                                            |

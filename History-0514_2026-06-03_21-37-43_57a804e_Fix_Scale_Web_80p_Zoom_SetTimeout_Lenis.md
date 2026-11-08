@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0514_2026-06-03_21-37-43_57a804e_Fix_Scale_Web_80p_Zoom_SetTimeout_Lenis.md` · part of [[Site-Index]] · edit the source, not this page
+
 ## Commit Metadata
 
 | Field        | Value                                                                   |

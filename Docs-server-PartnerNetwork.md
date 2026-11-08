@@ -1,3 +1,5 @@
+> 📄 Mirror of `docs/server/PartnerNetwork.md` · part of [[Site-Index]] · edit the source, not this page
+
 # PartnerNetwork - Server Feature Documentation (Manual)
 
 ## File Structure & Overview

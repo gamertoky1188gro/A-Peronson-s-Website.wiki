@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0918_2026-11-07_18-52-09_9ebc495_chat-mobile-drawer-close-and-honest-title.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0918 — 9ebc495
 | Field | Value |
 |-------|-------|

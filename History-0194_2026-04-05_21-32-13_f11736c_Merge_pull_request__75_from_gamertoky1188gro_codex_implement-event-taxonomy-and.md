@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0194_2026-04-05_21-32-13_f11736c_Merge_pull_request__75_from_gamertoky1188gro_codex_implement-event-taxonomy-and-.md` · part of [[Site-Index]] · edit the source, not this page
+
 ## Commit Metadata
 
 - **Hash:** f11736c4e99fe1470b2287fb0c328a9f93784f1b

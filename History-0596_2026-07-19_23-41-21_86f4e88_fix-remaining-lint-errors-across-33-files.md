@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0596_2026-07-19_23-41-21_86f4e88_fix-remaining-lint-errors-across-33-files.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0596 — `86f4e885f041`
 
 | Field | Value |

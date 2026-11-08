@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0010_2026-03-01_17-27-03_5aa7226_merge-electron-app-runner.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0010: Merge Electron App Runner into Main
 
 ## Commit Metadata

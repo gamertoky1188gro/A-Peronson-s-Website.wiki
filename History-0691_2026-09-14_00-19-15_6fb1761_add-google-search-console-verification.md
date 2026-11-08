@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0691_2026-09-14_00-19-15_6fb1761_add-google-search-console-verification.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0691 — 6fb1761
 
 | Field | Value |

@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0027_2026-03-03_06-00-41_059c754_merge-verification-buyer-roles.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0027: Merge Verification Service Update for Buyer Roles
 
 ## Commit Metadata

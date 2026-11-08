@@ -1,3 +1,5 @@
+> 📄 Mirror of `docs/pages/Insights.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Insights - Complete Page Specification (Manual)
 
 ## Page Title & Description

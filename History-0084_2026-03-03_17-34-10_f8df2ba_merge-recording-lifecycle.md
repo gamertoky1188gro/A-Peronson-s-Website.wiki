@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0084_2026-03-03_17-34-10_f8df2ba_merge-recording-lifecycle.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0084: Merge PR #44 — Mandatory Recording State Management
 
 ## Commit Metadata

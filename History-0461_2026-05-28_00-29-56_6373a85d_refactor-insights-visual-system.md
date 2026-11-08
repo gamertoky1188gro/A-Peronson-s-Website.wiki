@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0461_2026-05-28_00-29-56_6373a85d_refactor-insights-visual-system.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0461
 
 ## Commit Metadata

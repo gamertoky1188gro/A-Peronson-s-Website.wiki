@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0469_2026-05-30_08-27-12_7b771dae_fix-neonatom-dark-bg-fill.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0469
 
 ## Commit Metadata

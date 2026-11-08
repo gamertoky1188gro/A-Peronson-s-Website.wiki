@@ -1,3 +1,5 @@
+> 📄 Mirror of `docs/pages/BuyerProfile.md` · part of [[Site-Index]] · edit the source, not this page
+
 # BuyerProfile - Route `/buyer/:id`
 
 **Access:** Protected (Login required). **Roles:** buyer, buying_house, factory, owner, admin, agent

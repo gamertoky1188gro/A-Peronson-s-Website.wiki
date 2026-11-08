@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0375_2026-05-13_20-23-07_7bda6f4_fix-remove-unused-eslint-react-eslint-plugin-to-resolve-npm-conflict.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0375 — fix: remove unused @eslint-react/eslint-plugin to resolve npm conflict
 
 ## Commit Metadata

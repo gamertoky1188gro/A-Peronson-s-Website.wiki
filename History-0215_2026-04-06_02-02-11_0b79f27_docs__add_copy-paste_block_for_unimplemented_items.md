@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0215_2026-04-06_02-02-11_0b79f27_docs__add_copy-paste_block_for_unimplemented_items.md` · part of [[Site-Index]] · edit the source, not this page
+
 ## Commit Metadata
 
 - **Hash:** 0b79f27cc6826f1635795567545a242c7509ae1e

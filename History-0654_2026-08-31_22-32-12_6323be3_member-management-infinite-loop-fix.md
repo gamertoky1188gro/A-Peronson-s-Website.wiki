@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0654_2026-08-31_22-32-12_6323be3_member-management-infinite-loop-fix.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0654 — 6323be3
 
 | Field | Value |

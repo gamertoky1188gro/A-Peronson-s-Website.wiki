@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0193_2026-04-05_21-31-55_1a68ccb_Centralize_event_ingestion_with_taxonomy_enforcement.md` · part of [[Site-Index]] · edit the source, not this page
+
 ## Commit Metadata
 
 - **Hash:** 1a68ccb2f570e53a3194360513f5d2540bc31616

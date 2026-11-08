@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0882_2026-10-25_21-16-34_4198be9_remove-the-custom-path-variable-that-broke-render-builds.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0882 — 4198be9
 
 | Field | Value |

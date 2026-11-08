@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0166_2026-04-01_00-22-15_30eccc2_Store-Passkeys-in-App-State.md` · part of [[Site-Index]] · edit the source, not this page
+
 ## Commit Metadata
 
 - **Hash:** 30eccc2f0113cd2c4735c9b746f6ac908c13a7a5

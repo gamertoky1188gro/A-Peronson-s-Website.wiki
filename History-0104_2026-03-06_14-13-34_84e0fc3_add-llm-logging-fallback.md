@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0104_2026-03-06_14-13-34_84e0fc3_add-llm-logging-fallback.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0104: Add LLM Request Logging and Endpoint Fallback for Assistant
 
 ## Commit Metadata

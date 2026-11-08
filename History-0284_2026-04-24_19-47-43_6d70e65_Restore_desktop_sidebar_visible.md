@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0284_2026-04-24_19-47-43_6d70e65_Restore_desktop_sidebar_visible.md` · part of [[Site-Index]] · edit the source, not this page
+
 ## Commit Metadata
 
 - **Hash:** `6d70e658d5f76831034f233cdf83b8532b7863ef`

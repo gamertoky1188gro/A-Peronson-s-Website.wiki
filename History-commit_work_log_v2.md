@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/commit_work_log_v2.md` · part of [[Site-Index]] · edit the source, not this page
+
 ﻿# Commit Work Log v2 - Verified Repository History Ledger
 
 > Complete, commit-by-commit forensic ledger. Created by merging the sparse `commit_work_log.md` (162 rows) into this exhaustive 644-row ledger; the old file was deleted and its unique content is preserved in the Appendix below.

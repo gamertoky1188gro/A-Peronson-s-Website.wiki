@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0126_2026-03-08_17-37-42_f8ac770_Merge-Dark-Layout-Lucide-Icons.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0126: Merge — Dark Layout with Lucide Icons and Right Panel
 
 ## Commit Metadata

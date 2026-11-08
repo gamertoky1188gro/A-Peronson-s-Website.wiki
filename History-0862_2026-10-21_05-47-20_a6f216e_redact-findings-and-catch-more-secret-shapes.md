@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0862_2026-10-21_05-47-20_a6f216e_redact-findings-and-catch-more-secret-shapes.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0862 — a6f216e
 
 | Field | Value |

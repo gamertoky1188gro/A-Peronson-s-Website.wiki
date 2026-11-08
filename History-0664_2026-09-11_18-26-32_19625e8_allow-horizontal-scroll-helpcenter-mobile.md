@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0664_2026-09-11_18-26-32_19625e8_allow-horizontal-scroll-helpcenter-mobile.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0664 — 19625e8
 
 | Field | Value |

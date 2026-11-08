@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0458_2026-05-27_19-28-58_a398cded_fix-sync-partnernetwork-theme.md` · part of [[Site-Index]] · edit the source, not this page
+
 # 0458 — fix: sync PartnerNetwork theme with NavBar via shared ThemeContext
 
 **Commit:** `a398cded0dac3f9bd1ca1fa23ae00910c45bb906`

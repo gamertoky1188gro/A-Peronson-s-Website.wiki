@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0777_2026-10-09_18-08-57_a56a736_stretch-the-owner-sidebar-to-row-height.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0777 — a56a736
 
 | Field | Value |

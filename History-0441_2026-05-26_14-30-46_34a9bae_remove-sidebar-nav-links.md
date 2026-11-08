@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0441_2026-05-26_14-30-46_34a9bae_remove-sidebar-nav-links.md` · part of [[Site-Index]] · edit the source, not this page
+
 # 0441 — Remove sidebar nav links from AgentDashboard
 
 **Commit:** `34a9bae5383fd02d9d646f16c8e5c23d2ba646a2`

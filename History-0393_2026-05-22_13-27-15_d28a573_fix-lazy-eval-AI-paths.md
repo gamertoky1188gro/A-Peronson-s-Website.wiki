@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0393_2026-05-22_13-27-15_d28a573_fix-lazy-eval-AI-paths.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0393 — `d28a5735a2b`
 
 | Field       | Value                                                                 |

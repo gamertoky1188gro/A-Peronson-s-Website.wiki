@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0402_2026-05-22_19-21-08_90e3d95_fix-pass-model-config-opencode.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0402 — `90e3d95da61`
 
 | Field       | Value                                                |

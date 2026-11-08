@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0919_2026-11-07_19-57-56_0d53a47_import-missing-star-icon.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0919 — 0d53a47
 | Field | Value |
 |-------|-------|

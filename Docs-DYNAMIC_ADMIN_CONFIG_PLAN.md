@@ -1,3 +1,5 @@
+> 📄 Mirror of `docs/DYNAMIC_ADMIN_CONFIG_PLAN.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Dynamic Admin Panel Configuration Plan
 
 ## Executive Summary

@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0773_2026-10-09_01-40-20_25be8f9_add-nav-and-footer-toggles-to-the-admin-matrix.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0773 — 25be8f9
 
 | Field | Value |

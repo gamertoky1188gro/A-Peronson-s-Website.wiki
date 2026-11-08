@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0810_2026-10-19_19-48-01_abdb149_show-log-only-test-emails-as-not-sent-in-admin.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0810 — abdb149
 
 | Field | Value |

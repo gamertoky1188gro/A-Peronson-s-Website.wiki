@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0107_2026-03-06_14-40-35_41eb7cb_merge-public-assistant-endpoint.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0107: Merge — "meow" (Conflict Resolution)
 
 ## Commit Metadata

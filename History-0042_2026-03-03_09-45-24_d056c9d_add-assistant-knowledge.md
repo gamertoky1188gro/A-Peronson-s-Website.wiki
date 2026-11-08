@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0042_2026-03-03_09-45-24_d056c9d_add-assistant-knowledge.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0042: Add Org-Scoped Assistant Knowledge and FAQ Management UI
 
 ## Commit Metadata

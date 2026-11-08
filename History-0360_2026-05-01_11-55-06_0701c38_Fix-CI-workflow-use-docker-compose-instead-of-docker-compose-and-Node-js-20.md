@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0360_2026-05-01_11-55-06_0701c38_Fix-CI-workflow-use-docker-compose-instead-of-docker-compose-and-Node-js-20.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0360 — Fix CI workflow: use docker compose instead of docker-compose and Node.js 20
 
 ## Commit Metadata

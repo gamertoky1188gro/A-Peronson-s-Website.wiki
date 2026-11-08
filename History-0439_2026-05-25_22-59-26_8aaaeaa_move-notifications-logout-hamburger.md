@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0439_2026-05-25_22-59-26_8aaaeaa_move-notifications-logout-hamburger.md` · part of [[Site-Index]] · edit the source, not this page
+
 # 0439 — Move notifications and logout inside mobile hamburger menu
 
 **Commit:** `8aaaeaa6c50836b7f196a38e4de51510070217c7`

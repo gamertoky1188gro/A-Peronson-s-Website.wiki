@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0120_2026-03-08_13-10-03_d1e4f89_merge-friend-request-threads.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0120: Merge — "meow" (Final Integration of Friend Request Threads)
 
 ## Commit Metadata

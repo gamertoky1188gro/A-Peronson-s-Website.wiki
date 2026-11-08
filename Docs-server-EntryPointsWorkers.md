@@ -1,3 +1,5 @@
+> 📄 Mirror of `docs/server/EntryPointsWorkers.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Server Entry Points & Workers
 
 ## 1. Main Server Entry Point

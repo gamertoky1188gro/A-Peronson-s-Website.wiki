@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0689_2026-09-13_23-53-38_2305111_deploy-premium-favicon-system.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0689 — 2305111
 
 | Field | Value |

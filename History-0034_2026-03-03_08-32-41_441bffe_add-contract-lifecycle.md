@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0034_2026-03-03_08-32-41_441bffe_add-contract-lifecycle.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0034: Add Contract Lifecycle and Signature/Artifact Support
 
 ## Commit Metadata

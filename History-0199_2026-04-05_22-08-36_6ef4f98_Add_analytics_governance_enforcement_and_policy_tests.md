@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0199_2026-04-05_22-08-36_6ef4f98_Add_analytics_governance_enforcement_and_policy_tests.md` · part of [[Site-Index]] · edit the source, not this page
+
 ## Commit Metadata
 
 - **Hash:** 6ef4f9822c78e34ba3a89e96988151654c4e19ac

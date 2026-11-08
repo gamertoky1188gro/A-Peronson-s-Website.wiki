@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0830_2026-10-20_18-37-23_a984ac1_close-review-findings-on-the-read-only-runtime.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0830 — a984ac1
 
 | Field | Value |

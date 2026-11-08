@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0784_2026-10-11_19-46-42_42a1097_move-view-profile-into-the-feed-card-menu.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0784 — 42a1097
 
 | Field | Value |

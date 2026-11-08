@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0371_2026-05-07_20-13-33_7d70544_chore-rebuild-dist-assets.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0371 — chore: rebuild dist assets
 
 ## Commit Metadata

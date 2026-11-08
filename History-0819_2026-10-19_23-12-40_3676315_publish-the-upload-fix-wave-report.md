@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0819_2026-10-19_23-12-40_3676315_publish-the-upload-fix-wave-report.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0819 — 3676315
 
 | Field | Value |

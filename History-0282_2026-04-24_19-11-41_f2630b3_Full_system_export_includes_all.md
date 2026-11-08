@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0282_2026-04-24_19-11-41_f2630b3_Full_system_export_includes_all.md` · part of [[Site-Index]] · edit the source, not this page
+
 ## Commit Metadata
 
 - **Hash:** `f2630b3876aac8bc16edf20c324673c8e02840cb`

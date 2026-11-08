@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0558_2026-06-06_22-13-00_ff1991f_live-feed-sse-realtime.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0558 — `ff1991f5c75a`
 
 | Field       | Value                                                                |

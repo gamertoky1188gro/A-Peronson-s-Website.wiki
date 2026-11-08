@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0734_2026-10-03_19-57-39_73248f9_fix-csp-blocked-font-loader-and-navbar-temporal-dead-zone-crash.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0734 — 73248f9
 
 | Field | Value |

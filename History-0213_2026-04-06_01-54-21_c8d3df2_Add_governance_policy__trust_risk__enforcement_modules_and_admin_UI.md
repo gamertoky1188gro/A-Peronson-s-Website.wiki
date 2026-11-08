@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0213_2026-04-06_01-54-21_c8d3df2_Add_governance_policy__trust_risk__enforcement_modules_and_admin_UI.md` · part of [[Site-Index]] · edit the source, not this page
+
 ## Commit Metadata
 
 - **Hash:** c8d3df2b7a282aaae70a0ce9c736eb1748264a43

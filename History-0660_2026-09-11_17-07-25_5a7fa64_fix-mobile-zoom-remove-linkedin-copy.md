@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0660_2026-09-11_17-07-25_5a7fa64_fix-mobile-zoom-remove-linkedin-copy.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0660 — 5a7fa64
 
 | Field | Value |

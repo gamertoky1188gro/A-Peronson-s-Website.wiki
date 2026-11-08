@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0462_2026-05-28_00-59-01_10278d0a_fix-mime-types-and-spa-fallback.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0462
 
 ## Commit Metadata

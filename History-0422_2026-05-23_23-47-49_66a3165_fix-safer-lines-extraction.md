@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0422_2026-05-23_23-47-49_66a3165_fix-safer-lines-extraction.md` · part of [[Site-Index]] · edit the source, not this page
+
 # 0422 — fix: safer lines extraction in searchCodeContext
 
 **Commit:** `66a3165283b2d51ee26a385d674842bbcd862f2e`

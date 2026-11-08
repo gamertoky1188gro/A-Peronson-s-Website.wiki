@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0769_2026-10-09_01-29-53_a2d2eb5_wrap-the-shell-for-chrome-collapse-and-add-hide-rules.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0769 — a2d2eb5
 
 | Field | Value |

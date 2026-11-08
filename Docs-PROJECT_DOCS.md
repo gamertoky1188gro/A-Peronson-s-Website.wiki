@@ -1,3 +1,5 @@
+> 📄 Mirror of `docs/PROJECT_DOCS.md` · part of [[Site-Index]] · edit the source, not this page
+
 # GarTexHub Project Documentation (MVP)
 
 ## 1) Overview

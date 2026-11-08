@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0147_2026-03-26_23-21-51_d877261_fix-SPA-fallback-route-wildcard.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0147: Fix SPA Fallback Route Wildcard Pattern
 
 ## Commit Metadata

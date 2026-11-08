@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0277_2026-04-23_02-00-51_c732006_Dynamic_admin_config_system.md` · part of [[Site-Index]] · edit the source, not this page
+
 ## Commit Metadata
 
 - **Hash:** `c7320061b7d10b482845414fbeb0876e5307427c`

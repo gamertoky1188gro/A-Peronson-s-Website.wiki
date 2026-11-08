@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0818_2026-10-19_22-57-55_7b81717_pin-the-attachment-modal-s-download-and-preview-behaviour.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0818 — 7b81717
 
 | Field | Value |

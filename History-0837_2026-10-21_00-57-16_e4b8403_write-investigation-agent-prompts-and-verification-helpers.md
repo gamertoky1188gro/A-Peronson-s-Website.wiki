@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0837_2026-10-21_00-57-16_e4b8403_write-investigation-agent-prompts-and-verification-helpers.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0837 — e4b8403
 
 | Field | Value |

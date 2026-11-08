@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0417_2026-05-23_20-10-56_40861aa_fix-restore-MAX_AI_ANSWER_CHARS.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0417 — `40861aa82fe`
 
 | Field       | Value                                      |

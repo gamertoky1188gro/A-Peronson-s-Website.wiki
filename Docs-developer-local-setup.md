@@ -1,3 +1,5 @@
+> 📄 Mirror of `docs/developer/local-setup.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Local setup
 
 Verified on macOS with Node 24, PostgreSQL 14 and pnpm 10.20.

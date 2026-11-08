@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0070_2026-03-03_12-38-09_6d00740_merge-ratings-feedback.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0070: Merge PR #37 — Ratings Feedback Lifecycle
 
 ## Commit Metadata

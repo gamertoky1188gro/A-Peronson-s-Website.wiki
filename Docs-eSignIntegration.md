@@ -1,3 +1,5 @@
+> 📄 Mirror of `docs/eSignIntegration.md` · part of [[Site-Index]] · edit the source, not this page
+
 # E-sign Provider Integration & Webhook Mapping
 
 This document explains how the app maps external e-sign provider webhooks to the internal

@@ -1,3 +1,5 @@
+> 📄 Mirror of `docs/superpowers/specs/2026-10-20-ai-support-investigation-portal-design.md` · part of [[Site-Index]] · edit the source, not this page
+
 # AI Client Support & Codebase Investigation Portal - Design (2026-10-20)
 
 ## 1. Goal

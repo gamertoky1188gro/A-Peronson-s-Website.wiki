@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0423_2026-05-24_01-03-01_58bdc6f_fix-reliable-streaming.md` · part of [[Site-Index]] · edit the source, not this page
+
 # 0423 — fix: reliable streaming — blocking prompt + SSE fallback
 
 **Commit:** `58bdc6f38d4ab32fad1efc5cd6b17466b5e3dbeb`

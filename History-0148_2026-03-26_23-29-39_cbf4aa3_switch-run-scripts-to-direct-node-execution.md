@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0148_2026-03-26_23-29-39_cbf4aa3_switch-run-scripts-to-direct-node-execution.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0148: Switch Run Scripts to Direct Node Execution and Set NODE_ENV
 
 ## Commit Metadata

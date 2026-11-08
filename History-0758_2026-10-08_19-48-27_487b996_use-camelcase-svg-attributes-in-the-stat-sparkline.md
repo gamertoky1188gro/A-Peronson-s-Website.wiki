@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0758_2026-10-08_19-48-27_487b996_use-camelcase-svg-attributes-in-the-stat-sparkline.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0758 — 487b996
 
 | Field | Value |

@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0089_2026-03-03_17-52-44_53d8a8b_consolidate-floating-assistant.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0089: Consolidate FloatingAssistant to App Shell
 
 ## Commit Metadata

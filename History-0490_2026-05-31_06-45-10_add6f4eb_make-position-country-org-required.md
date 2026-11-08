@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0490_2026-05-31_06-45-10_add6f4eb_make-position-country-org-required.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0490
 
 ## Commit Metadata

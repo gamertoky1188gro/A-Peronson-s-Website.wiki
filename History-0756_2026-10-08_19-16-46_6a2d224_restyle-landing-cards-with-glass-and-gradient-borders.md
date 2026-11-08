@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0756_2026-10-08_19-16-46_6a2d224_restyle-landing-cards-with-glass-and-gradient-borders.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0756 — 6a2d224
 
 | Field | Value |

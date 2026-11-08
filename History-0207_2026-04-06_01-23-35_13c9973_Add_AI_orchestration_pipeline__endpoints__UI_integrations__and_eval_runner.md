@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0207_2026-04-06_01-23-35_13c9973_Add_AI_orchestration_pipeline__endpoints__UI_integrations__and_eval_runner.md` · part of [[Site-Index]] · edit the source, not this page
+
 ## Commit Metadata
 
 - **Hash:** 13c9973de9674576a2317ecdc830fc087e62fb43

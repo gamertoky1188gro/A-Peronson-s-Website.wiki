@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0586_2026-06-09_00-33-42_a65ad74_restore-cursor-position-mouseenter.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0586 — `a65ad743864d`
 
 | Field       | Value                                                                                                          |

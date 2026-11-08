@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0597_2026-07-20_23-52-48_0acab6c_stop-tracking-env-and-fix-empty-promise-handlers.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0597 — `0acab6cd8684`
 
 | Field | Value |

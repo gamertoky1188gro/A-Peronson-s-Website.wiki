@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0426_2026-05-24_18-04-20_2ac43e4_instruct-ai-use-markdown.md` · part of [[Site-Index]] · edit the source, not this page
+
 # 0426 — instruct AI to use Markdown formatting in responses
 
 **Commit:** `2ac43e4610a1079ee6a2a9deb64b67d4bceac3ca`

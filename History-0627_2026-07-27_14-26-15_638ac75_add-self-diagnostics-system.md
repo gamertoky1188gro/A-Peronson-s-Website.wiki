@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0627_2026-07-27_14-26-15_638ac75_add-self-diagnostics-system.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0627 — 638ac752bee2
 
 | Field | Value |

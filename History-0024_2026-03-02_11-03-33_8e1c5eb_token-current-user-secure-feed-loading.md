@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0024_2026-03-02_11-03-33_8e1c5eb_token-current-user-secure-feed-loading.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0024: Add Token-Based Current-User Endpoint and Secure Feed User Loading
 
 ## Commit Metadata

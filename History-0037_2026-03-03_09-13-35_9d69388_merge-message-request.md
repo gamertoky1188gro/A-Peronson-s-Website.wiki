@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0037_2026-03-03_09-13-35_9d69388_merge-message-request.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0037: Merge pull request #21 — Add Message Request State
 
 ## Commit Metadata

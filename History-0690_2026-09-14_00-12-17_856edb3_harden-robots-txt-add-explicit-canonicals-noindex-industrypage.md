@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0690_2026-09-14_00-12-17_856edb3_harden-robots-txt-add-explicit-canonicals-noindex-industrypage.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0690 — 856edb3
 
 | Field | Value |

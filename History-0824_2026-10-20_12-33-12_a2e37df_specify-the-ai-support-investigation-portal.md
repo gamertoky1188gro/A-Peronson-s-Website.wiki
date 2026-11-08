@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0824_2026-10-20_12-33-12_a2e37df_specify-the-ai-support-investigation-portal.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0824 — a2e37df
 
 | Field | Value |

@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0549_2026-06-06_16-39-30_1210e8b_allow-images-rehype-sanitize.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0549 — `1210e8b3b92b`
 
 | Field       | Value                                                                       |

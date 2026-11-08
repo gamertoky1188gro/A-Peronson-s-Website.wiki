@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0090_2026-03-03_17-53-07_7208e18_merge-floating-assistant-consolidation.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0090: Merge PR #47 — Consolidate FloatingAssistant Rendering
 
 ## Commit Metadata

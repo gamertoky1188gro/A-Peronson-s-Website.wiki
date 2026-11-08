@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0873_2026-10-22_18-42-11_176e07f_make-the-chat-assistant-s-opencode-path-work.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0873 — 176e07f
 
 | Field | Value |

@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0482_2026-05-30_12-46-36_4ae8b2f9_safe-lazy-imports.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0482
 
 ## Commit Metadata

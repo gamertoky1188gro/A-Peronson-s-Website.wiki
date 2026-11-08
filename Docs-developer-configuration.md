@@ -1,3 +1,5 @@
+> 📄 Mirror of `docs/developer/configuration.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Configuration
 
 All configuration is environment variables: `.env` locally (gitignored; start from `.env.example`),

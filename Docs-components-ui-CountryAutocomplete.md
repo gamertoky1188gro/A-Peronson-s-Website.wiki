@@ -1,3 +1,5 @@
+> 📄 Mirror of `docs/components/ui/CountryAutocomplete.md` · part of [[Site-Index]] · edit the source, not this page
+
 # CountryAutocomplete Component
 
 **Type:** UI Autocomplete Component

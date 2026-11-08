@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0887_2026-11-03_19-21-43_6c0b27b_cut-homepage-lcp-to-2-4-s-with-theme-splitting-and-deferred-markdown.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0887 — 6c0b27b
 
 | Field | Value |

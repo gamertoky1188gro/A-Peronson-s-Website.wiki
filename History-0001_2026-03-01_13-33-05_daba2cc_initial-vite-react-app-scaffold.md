@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0001_2026-03-01_13-33-05_daba2cc_initial-vite-react-app-scaffold.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0001: Initial Vite + React App Scaffold for B2B Textile Platform
 
 ## Commit Metadata

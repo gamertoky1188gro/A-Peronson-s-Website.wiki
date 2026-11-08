@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0079_2026-03-03_16-43-05_0885460_factory-house-member-management-org-scoping.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0079: Enable Factory/Buying House Member Management with Org Scoping
 
 ## Commit Metadata

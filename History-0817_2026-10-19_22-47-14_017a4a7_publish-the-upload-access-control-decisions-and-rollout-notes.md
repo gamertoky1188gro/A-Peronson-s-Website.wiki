@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0817_2026-10-19_22-47-14_017a4a7_publish-the-upload-access-control-decisions-and-rollout-notes.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0817 — 017a4a7
 
 | Field | Value |

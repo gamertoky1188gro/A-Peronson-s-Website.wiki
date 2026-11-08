@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0047_2026-03-03_10-21-21_a579a7a_merge-search-limits.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0047: Merge pull request #26 — Add Search Limits
 
 ## Commit Metadata

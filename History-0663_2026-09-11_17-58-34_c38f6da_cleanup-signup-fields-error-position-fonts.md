@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0663_2026-09-11_17-58-34_c38f6da_cleanup-signup-fields-error-position-fonts.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0663 — c38f6da
 
 | Field | Value |

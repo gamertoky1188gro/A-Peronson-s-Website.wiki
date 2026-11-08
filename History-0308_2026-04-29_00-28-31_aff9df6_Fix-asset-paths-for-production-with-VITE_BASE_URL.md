@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0308_2026-04-29_00-28-31_aff9df6_Fix-asset-paths-for-production-with-VITE_BASE_URL.md` · part of [[Site-Index]] · edit the source, not this page
+
 ## Commit Metadata
 
 - **Hash:** `aff9df69e8e66f848cf402b03cc4cd4bb9ebf3b8`

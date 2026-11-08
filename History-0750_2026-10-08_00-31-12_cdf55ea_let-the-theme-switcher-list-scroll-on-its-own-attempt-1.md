@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0750_2026-10-08_00-31-12_cdf55ea_let-the-theme-switcher-list-scroll-on-its-own-attempt-1.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0750 — cdf55ea
 
 | Field | Value |

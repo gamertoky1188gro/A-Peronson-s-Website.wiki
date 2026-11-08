@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0095_2026-03-03_23-20-50_e8bfea7_document-frontend-routing-and-build.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0095: Document Frontend Routing in README and Update Build
 
 ## Commit Metadata

@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0395_2026-05-22_16-49-53_80c9762_feat-add-opencode-ai-CLI.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0395 — `80c97621610`
 
 | Field       | Value                                                |

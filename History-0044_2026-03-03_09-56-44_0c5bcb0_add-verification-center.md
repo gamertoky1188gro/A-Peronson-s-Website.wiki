@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0044_2026-03-03_09-56-44_0c5bcb0_add-verification-center.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0044: Add Role-Aware Verification Center with Document Status Tracking
 
 ## Commit Metadata

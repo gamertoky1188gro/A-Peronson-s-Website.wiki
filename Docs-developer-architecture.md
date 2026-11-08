@@ -1,3 +1,5 @@
+> 📄 Mirror of `docs/developer/architecture.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Architecture
 
 One repository, two runtimes: a React single-page app and an Express API, sharing code in `shared/`.

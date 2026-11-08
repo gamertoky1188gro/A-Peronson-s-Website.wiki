@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0437_2026-05-25_22-09-09_0fb0b0b_nav-items-resize-dynamic.md` · part of [[Site-Index]] · edit the source, not this page
+
 # 0437 — Nav items resize dynamically without hiding or overlapping
 
 **Commit:** `0fb0b0b55fb832766dcf6774142b1b2feafb5369`

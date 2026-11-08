@@ -1,3 +1,5 @@
+> 📄 Mirror of `docs/pages/SignupUltra.md` · part of [[Site-Index]] · edit the source, not this page
+
 # SignupUltra - Complete Page Specification (Manual)
 
 ## Page Title & Description

@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0856_2026-10-21_03-01-00_51e4343_merge-the-report-and-email-delivery-workstream.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0856 — 51e4343
 
 | Field | Value |

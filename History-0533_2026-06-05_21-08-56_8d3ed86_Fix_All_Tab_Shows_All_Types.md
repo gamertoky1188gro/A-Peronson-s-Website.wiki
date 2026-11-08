@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0533_2026-06-05_21-08-56_8d3ed86_Fix_All_Tab_Shows_All_Types.md` · part of [[Site-Index]] · edit the source, not this page
+
 ## Commit Metadata
 
 | Field        | Value                                                      |

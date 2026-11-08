@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0400_2026-05-22_18-59-26_14bae7d_fix-set-opencode-only-provider.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0400 — `14bae7d5700`
 
 | Field       | Value                                              |

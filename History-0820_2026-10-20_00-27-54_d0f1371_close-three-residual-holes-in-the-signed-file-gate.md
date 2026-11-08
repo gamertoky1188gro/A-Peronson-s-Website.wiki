@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0820_2026-10-20_00-27-54_d0f1371_close-three-residual-holes-in-the-signed-file-gate.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0820 — d0f1371
 
 | Field | Value |

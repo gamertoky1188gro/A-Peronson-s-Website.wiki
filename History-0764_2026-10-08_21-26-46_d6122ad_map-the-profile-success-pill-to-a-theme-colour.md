@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0764_2026-10-08_21-26-46_d6122ad_map-the-profile-success-pill-to-a-theme-colour.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0764 — d6122ad
 
 | Field | Value |

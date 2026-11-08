@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0885_2026-11-03_13-15-48_1879ed8_fix-the-client-s-02-11-requests-harden-auth-add-crash-recovery.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0885 — 1879ed8
 
 | Field | Value |

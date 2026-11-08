@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0806_2026-10-19_16-26-33_74c8c40_restore-a-missing-lazyimage-import-in-the-chat-panel.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0806 — 74c8c40
 
 | Field | Value |

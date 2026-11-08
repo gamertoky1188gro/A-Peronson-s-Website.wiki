@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0579_2026-06-08_21-06-36_6562883_feed-action-buttons-hover-transition-scale.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0579 — `6562883e3d17`
 
 | Field       | Value                                                                            |

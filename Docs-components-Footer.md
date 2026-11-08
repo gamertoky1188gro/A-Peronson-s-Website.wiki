@@ -1,3 +1,5 @@
+> 📄 Mirror of `docs/components/Footer.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Footer Component
 
 **Type:** Global Footer Component

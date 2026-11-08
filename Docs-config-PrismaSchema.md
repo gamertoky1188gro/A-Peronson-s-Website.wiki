@@ -1,3 +1,5 @@
+> 📄 Mirror of `docs/config/PrismaSchema.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Prisma Database Schema
 
 **File:** `prisma/schema.prisma`

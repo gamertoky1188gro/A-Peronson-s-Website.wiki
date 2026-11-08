@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0866_2026-10-21_13-06-49_da603b5_record-the-budget-reader-and-process-kill-lessons.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0866 — da603b5
 
 | Field | Value |

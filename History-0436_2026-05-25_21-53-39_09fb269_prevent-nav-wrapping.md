@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0436_2026-05-25_21-53-39_09fb269_prevent-nav-wrapping.md` · part of [[Site-Index]] · edit the source, not this page
+
 # 0436 — Prevent nav from wrapping to 2 rows, shrink items dynamically
 
 **Commit:** `09fb2698f0db59cd6bbf9de5d885c781ca936762`

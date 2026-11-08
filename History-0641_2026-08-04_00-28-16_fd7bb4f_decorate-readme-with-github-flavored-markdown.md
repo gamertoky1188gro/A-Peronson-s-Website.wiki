@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0641_2026-08-04_00-28-16_fd7bb4f_decorate-readme-with-github-flavored-markdown.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0641 — fd7bb4fb52d4
 
 | Field | Value |

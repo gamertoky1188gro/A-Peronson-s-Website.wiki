@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0068_2026-03-03_12-24-10_3976e4f_merge-search-plan-quotas.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0068: Merge PR #36 — Search Plan Quotas and Premium Gating
 
 ## Commit Metadata

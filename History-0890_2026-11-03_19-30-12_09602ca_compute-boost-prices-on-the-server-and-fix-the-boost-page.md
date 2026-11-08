@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0890_2026-11-03_19-30-12_09602ca_compute-boost-prices-on-the-server-and-fix-the-boost-page.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0890 — 09602ca
 
 | Field | Value |

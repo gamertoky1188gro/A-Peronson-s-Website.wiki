@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0138_2026-03-15_07-46-41_4252ad6_Contract-Vault-Notifications-Products.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0138: Contract Vault, Notifications, Product Management
 
 ## Commit Metadata

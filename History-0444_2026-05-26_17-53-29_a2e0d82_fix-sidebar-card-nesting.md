@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0444_2026-05-26_17-53-29_a2e0d82_fix-sidebar-card-nesting.md` · part of [[Site-Index]] · edit the source, not this page
+
 # 0444 — fix: correct sidebar card nesting and indentation
 
 **Commit:** `a2e0d8249c68205631be0a27feece13048ffbd23`

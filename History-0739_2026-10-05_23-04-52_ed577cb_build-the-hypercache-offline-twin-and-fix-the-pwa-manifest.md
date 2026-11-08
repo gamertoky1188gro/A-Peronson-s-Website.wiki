@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0739_2026-10-05_23-04-52_ed577cb_build-the-hypercache-offline-twin-and-fix-the-pwa-manifest.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0739 — ed577cb
 
 | Field | Value |

@@ -1,3 +1,5 @@
+> 📄 Mirror of `docs/server/Document.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Document - Server Feature Documentation (Manual)
 
 ## File Structure & Overview

@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0041_2026-03-03_09-35-03_d647203_merge-member-management.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0041: Merge pull request #23 — Add Member Management
 
 ## Commit Metadata

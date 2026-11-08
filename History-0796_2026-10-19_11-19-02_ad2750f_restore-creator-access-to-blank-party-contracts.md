@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0796_2026-10-19_11-19-02_ad2750f_restore-creator-access-to-blank-party-contracts.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0796 — ad2750f
 
 | Field | Value |

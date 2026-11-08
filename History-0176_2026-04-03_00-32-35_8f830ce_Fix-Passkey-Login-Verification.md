@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0176_2026-04-03_00-32-35_8f830ce_Fix-Passkey-Login-Verification.md` · part of [[Site-Index]] · edit the source, not this page
+
 ## Commit Metadata
 
 - **Hash:** 8f830cef64c847ffac3080369a580c1292697a79

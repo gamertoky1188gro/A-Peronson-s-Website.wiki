@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0279_2026-04-24_17-51-34_6ea6767_Fix_feedConfig_init_order_MainFeed.md` · part of [[Site-Index]] · edit the source, not this page
+
 ## Commit Metadata
 
 - **Hash:** `6ea67674d01b5a1ad78a98b8cd04753b80329266`

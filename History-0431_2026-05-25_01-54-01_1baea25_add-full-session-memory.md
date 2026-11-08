@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0431_2026-05-25_01-54-01_1baea25_add-full-session-memory.md` · part of [[Site-Index]] · edit the source, not this page
+
 # 0431 — Add full session memory: conversation history, auto-title generation, typing indicator, greeting dedup
 
 **Commit:** `1baea2553735bb6cd7f4fccf6709552bca2f5671`

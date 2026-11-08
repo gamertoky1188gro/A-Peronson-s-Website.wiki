@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0033_2026-03-03_08-07-59_c60086f_add-call-session-api.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0033: Add Call Session APIs and Persist Chat Scheduling
 
 ## Commit Metadata

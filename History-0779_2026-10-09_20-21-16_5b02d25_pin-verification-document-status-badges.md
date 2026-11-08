@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0779_2026-10-09_20-21-16_5b02d25_pin-verification-document-status-badges.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0779 — 5b02d25
 
 | Field | Value |

@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0327_2026-04-29_17-58-24_a5d2d21_Add-theme-change-custom-event-for-cross-page-theme-sync.md` · part of [[Site-Index]] · edit the source, not this page
+
 ## Commit Metadata
 
 - **Hash:** `a5d2d21fe7e73aa17b279b58baaf933047c89829`

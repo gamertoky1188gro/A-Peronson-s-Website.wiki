@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0016_2026-03-02_00-31-27_2dc4c0a_cyberpunk-purple-neon-styling.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0016: Apply Cyberpunk Purple Neon Styling Across Every Page
 
 ## Commit Metadata

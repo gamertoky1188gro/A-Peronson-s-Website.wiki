@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0287_2026-04-24_20-41-21_718b100_Mobile_hamburger_menu.md` · part of [[Site-Index]] · edit the source, not this page
+
 ## Commit Metadata
 
 - **Hash:** `718b1006055c1ee06ca8f19acf5e8800b57712f7`

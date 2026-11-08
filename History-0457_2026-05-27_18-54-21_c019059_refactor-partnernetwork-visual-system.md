@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0457_2026-05-27_18-54-21_c019059_refactor-partnernetwork-visual-system.md` · part of [[Site-Index]] · edit the source, not this page
+
 # 0457 — refactor: apply new visual system to PartnerNetwork page
 
 **Commit:** `c01905985bce3e0b4f4ff78eff7b80f867d7604b`

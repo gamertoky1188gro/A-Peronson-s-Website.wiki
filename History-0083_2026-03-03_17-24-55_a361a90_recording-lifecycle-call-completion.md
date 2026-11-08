@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0083_2026-03-03_17-24-55_a361a90_recording-lifecycle-call-completion.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0083: Enforce Recording Lifecycle Before Call Completion
 
 ## Commit Metadata

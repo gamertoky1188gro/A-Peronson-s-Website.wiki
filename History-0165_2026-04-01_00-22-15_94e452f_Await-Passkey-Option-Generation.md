@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0165_2026-04-01_00-22-15_94e452f_Await-Passkey-Option-Generation.md` · part of [[Site-Index]] · edit the source, not this page
+
 ## Commit Metadata
 
 - **Hash:** 94e452fc04880e913404cbd5a93146943f77cc0e

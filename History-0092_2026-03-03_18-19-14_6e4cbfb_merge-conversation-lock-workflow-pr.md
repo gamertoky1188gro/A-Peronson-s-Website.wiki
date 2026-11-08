@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0092_2026-03-03_18-19-14_6e4cbfb_merge-conversation-lock-workflow-pr.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0092: Merge Pull Request #48 — Conversation Lock Workflow
 
 ## Commit Metadata

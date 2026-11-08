@@ -1,3 +1,5 @@
+> 📄 Mirror of `docs/server/Social.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Social - Server Feature Documentation (Manual)
 
 ## File Structure & Overview

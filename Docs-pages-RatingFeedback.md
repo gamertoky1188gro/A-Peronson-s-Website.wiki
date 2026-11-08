@@ -1,3 +1,5 @@
+> 📄 Mirror of `docs/pages/RatingFeedback.md` · part of [[Site-Index]] · edit the source, not this page
+
 # RatingFeedback - Route `/ratings/feedback`
 
 **Access:** Protected - All roles

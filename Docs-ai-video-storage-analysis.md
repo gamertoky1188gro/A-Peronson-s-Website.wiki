@@ -1,3 +1,5 @@
+> 📄 Mirror of `docs/ai-video-storage-analysis.md` · part of [[Site-Index]] · edit the source, not this page
+
 # AI, Video Limits & Database Storage Analysis
 
 ---

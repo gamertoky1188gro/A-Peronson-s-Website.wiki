@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0755_2026-10-08_19-07-40_fcd8763_brighten-homepage-dark-mode-body-text.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0755 — fcd8763
 
 | Field | Value |

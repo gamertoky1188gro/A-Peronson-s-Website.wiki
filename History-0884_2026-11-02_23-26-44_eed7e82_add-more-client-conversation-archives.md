@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0884_2026-11-02_23-26-44_eed7e82_add-more-client-conversation-archives.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0884 — eed7e82
 
 | Field | Value |

@@ -1,3 +1,5 @@
+> 📄 Mirror of `docs/config/TailwindConfig.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Tailwind CSS Configuration
 
 **File:** `tailwind.config.js`

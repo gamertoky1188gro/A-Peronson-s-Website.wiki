@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0261_2026-04-20_00-25-18_756cc3b_Merge_PR_93_Admin_panel_security_headers.md` · part of [[Site-Index]] · edit the source, not this page
+
 ## Commit Metadata
 
 - **Hash:** `756cc3b557e3469936b1207a21a144fbcd92ce98`

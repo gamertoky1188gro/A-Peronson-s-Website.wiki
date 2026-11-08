@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0505_2026-06-02_16-43-33_4845489_Restyle_7_Pages_New_Visual_System.md` · part of [[Site-Index]] · edit the source, not this page
+
 ## Commit Metadata
 
 | Field        | Value                                      |

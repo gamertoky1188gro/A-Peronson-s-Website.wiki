@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0711_2026-09-16_23-17-52_b111c24_fix-sidebar-profile-card-navigates-to-profile.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0711 — b111c24
 
 | Field | Value |

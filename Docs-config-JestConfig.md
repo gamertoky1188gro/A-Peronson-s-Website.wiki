@@ -1,3 +1,5 @@
+> 📄 Mirror of `docs/config/JestConfig.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Jest Configuration
 
 **File:** `jest.config.cjs`

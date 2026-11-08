@@ -1,3 +1,5 @@
+> 📄 Mirror of `docs/pages/OwnerDashboard.md` · part of [[Site-Index]] · edit the source, not this page
+
 # OwnerDashboard - Complete Page Specification (Manual)
 
 ## Page Title & Description

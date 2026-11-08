@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0038_2026-03-03_09-25-46_97a0a70_harden-role-permissions.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0038: Harden Role Permissions for Agent and Owner/Admin Flows
 
 ## Commit Metadata

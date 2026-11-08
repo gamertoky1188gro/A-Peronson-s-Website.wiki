@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0099_2026-03-06_06-37-45_10b6340_merge-code-context-retrieval-pr.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0099: Merge PR #49 — Compact Code-Context Retrieval
 
 ## Commit Metadata

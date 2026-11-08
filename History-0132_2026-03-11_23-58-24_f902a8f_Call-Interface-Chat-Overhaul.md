@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0132_2026-03-11_23-58-24_f902a8f_Call-Interface-Chat-Overhaul.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0132: Call Interface and Chat Overhaul
 
 ## Commit Metadata

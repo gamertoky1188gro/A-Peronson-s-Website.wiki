@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0543_2026-06-06_12-49-12_94eb736_fixed-inset-0-instead-of-screen-for-chat.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0543 — `94eb7360f56d`
 
 | Field       | Value                                                                   |

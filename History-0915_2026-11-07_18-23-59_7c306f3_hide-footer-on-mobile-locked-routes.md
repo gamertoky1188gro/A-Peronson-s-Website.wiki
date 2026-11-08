@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0915_2026-11-07_18-23-59_7c306f3_hide-footer-on-mobile-locked-routes.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0915 — 7c306f3
 | Field | Value |
 |-------|-------|

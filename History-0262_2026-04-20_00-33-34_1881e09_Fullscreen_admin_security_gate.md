@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0262_2026-04-20_00-33-34_1881e09_Fullscreen_admin_security_gate.md` · part of [[Site-Index]] · edit the source, not this page
+
 ## Commit Metadata
 
 - **Hash:** `1881e0963075cb9a4323eb1fafcfb929fd9a5f57`

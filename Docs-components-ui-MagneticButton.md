@@ -1,3 +1,5 @@
+> 📄 Mirror of `docs/components/ui/MagneticButton.md` · part of [[Site-Index]] · edit the source, not this page
+
 # MagneticButton Component
 
 **Type:** UI Button Component

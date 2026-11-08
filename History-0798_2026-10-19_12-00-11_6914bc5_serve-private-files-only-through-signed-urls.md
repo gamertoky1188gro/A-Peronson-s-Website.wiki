@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0798_2026-10-19_12-00-11_6914bc5_serve-private-files-only-through-signed-urls.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0798 — 6914bc5
 
 | Field | Value |

@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0069_2026-03-03_12-37-43_6c46bec_ratings-feedback-lifecycle.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0069: Implement Ratings Feedback Lifecycle and API-Driven Profile/Search UI
 
 ## Commit Metadata

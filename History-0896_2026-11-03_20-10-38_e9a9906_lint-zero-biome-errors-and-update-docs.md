@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0896_2026-11-03_20-10-38_e9a9906_lint-zero-biome-errors-and-update-docs.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0896 — e9a9906
 | Field | Value |
 |-------|-------|

@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0834_2026-10-21_00-13-26_f36444e_persist-support-cases-and-keep-their-evidence-private.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0834 — f36444e
 
 | Field | Value |

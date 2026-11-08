@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0851_2026-10-21_02-37-39_7172ee1_add-the-admin-support-case-console.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0851 — 7172ee1
 
 | Field | Value |

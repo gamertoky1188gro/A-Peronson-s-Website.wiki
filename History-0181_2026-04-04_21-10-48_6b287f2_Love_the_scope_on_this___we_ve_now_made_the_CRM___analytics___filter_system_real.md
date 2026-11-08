@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0181_2026-04-04_21-10-48_6b287f2_Love_the_scope_on_this___we_ve_now_made_the_CRM___analytics___filter_system_real.md` · part of [[Site-Index]] · edit the source, not this page
+
 ## Commit Metadata
 
 - **Hash:** 6b287f29cc9662f5da7fc0752cc9126689ce3402

@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0562_2026-06-07_00-22-46_5554c2c_seo-add-meta-descriptions.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0562 — `5554c2c14164`
 
 | Field       | Value                                               |

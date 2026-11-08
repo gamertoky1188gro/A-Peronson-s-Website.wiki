@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0245_2026-04-17_20-12-26_294176c_Update-packagejson.md` · part of [[Site-Index]] · edit the source, not this page
+
 ## Commit Metadata
 
 - **Hash:** 294176c513a7c0c150e103a78ffb831dd9df5d5a

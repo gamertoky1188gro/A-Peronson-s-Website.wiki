@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0741_2026-10-05_23-37-47_37649b4_add-a-reachability-fallback-chain-to-the-heartbeat.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0741 — 37649b4
 
 | Field | Value |

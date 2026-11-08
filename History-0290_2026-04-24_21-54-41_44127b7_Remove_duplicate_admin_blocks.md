@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0290_2026-04-24_21-54-41_44127b7_Remove_duplicate_admin_blocks.md` · part of [[Site-Index]] · edit the source, not this page
+
 ## Commit Metadata
 
 - **Hash:** `44127b783ceea61282cc8748ba2d8a2624569e75`

@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0580_2026-06-08_21-27-19_eba6460_stronger-hover-bg-shadow-scale.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0580 — `eba646048ed2`
 
 | Field       | Value                                                                             |

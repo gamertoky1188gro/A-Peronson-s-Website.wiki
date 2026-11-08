@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0286_2026-04-24_20-30-00_9f5b430_Left_padding_for_sidebar.md` · part of [[Site-Index]] · edit the source, not this page
+
 ## Commit Metadata
 
 - **Hash:** `9f5b43069f7e4a9b16bed640f9174307ddd6dc6a`

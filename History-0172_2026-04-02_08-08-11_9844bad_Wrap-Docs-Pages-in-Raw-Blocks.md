@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0172_2026-04-02_08-08-11_9844bad_Wrap-Docs-Pages-in-Raw-Blocks.md` · part of [[Site-Index]] · edit the source, not this page
+
 ## Commit Metadata
 
 - **Hash:** 9844bad1039b25b29d3c739fda3149a630923f66

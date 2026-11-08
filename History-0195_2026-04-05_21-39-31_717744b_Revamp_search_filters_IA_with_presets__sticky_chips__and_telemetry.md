@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0195_2026-04-05_21-39-31_717744b_Revamp_search_filters_IA_with_presets__sticky_chips__and_telemetry.md` · part of [[Site-Index]] · edit the source, not this page
+
 ## Commit Metadata
 
 - **Hash:** 717744bc07eaa1b674b5283bcfe8fabcac30d34d

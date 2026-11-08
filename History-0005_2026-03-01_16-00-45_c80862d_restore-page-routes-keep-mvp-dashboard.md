@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0005_2026-03-01_16-00-45_c80862d_restore-page-routes-keep-mvp-dashboard.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0005: Restore Requested Page Routes and Keep MVP Backend Dashboard
 
 ## Commit Metadata

@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0693_2026-09-14_00-38-33_bf3e650_add-xml-and-txt-mime-types-for-static-seo-files.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0693 — bf3e650
 
 | Field | Value |

@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0759_2026-10-08_19-52-31_3fc2955_enlarge-landing-stat-and-feature-cards.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0759 — 3fc2955
 
 | Field | Value |

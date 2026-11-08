@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0197_2026-04-05_22-04-11_44cbdb7_Add_CRM_SQL_relations__event_logs__and_regression_coverage.md` · part of [[Site-Index]] · edit the source, not this page
+
 ## Commit Metadata
 
 - **Hash:** 44cbdb7e8e42f614abc2e67c70c3f046e7ed6a6d

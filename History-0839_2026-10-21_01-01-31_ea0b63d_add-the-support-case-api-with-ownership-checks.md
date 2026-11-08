@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0839_2026-10-21_01-01-31_ea0b63d_add-the-support-case-api-with-ownership-checks.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0839 — ea0b63d
 
 | Field | Value |

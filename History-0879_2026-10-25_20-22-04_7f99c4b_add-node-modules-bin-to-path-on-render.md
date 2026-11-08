@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0879_2026-10-25_20-22-04_7f99c4b_add-node-modules-bin-to-path-on-render.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0879 — 7f99c4b
 
 | Field | Value |

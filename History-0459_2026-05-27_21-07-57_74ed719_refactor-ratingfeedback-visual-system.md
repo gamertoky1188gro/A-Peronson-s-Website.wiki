@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0459_2026-05-27_21-07-57_74ed719_refactor-ratingfeedback-visual-system.md` · part of [[Site-Index]] · edit the source, not this page
+
 # 0459 — refactor: apply new visual system to RatingFeedback page
 
 **Commit:** `74ed71982a30f953970bcdb2a3ce5d7ea9094628`

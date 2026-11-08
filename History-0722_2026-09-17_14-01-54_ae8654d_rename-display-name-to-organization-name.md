@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0722_2026-09-17_14-01-54_ae8654d_rename-display-name-to-organization-name.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0722 — ae8654d
 
 | Field | Value |

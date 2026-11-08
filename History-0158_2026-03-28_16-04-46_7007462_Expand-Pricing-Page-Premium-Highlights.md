@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0158_2026-03-28_16-04-46_7007462_Expand-Pricing-Page-Premium-Highlights.md` · part of [[Site-Index]] · edit the source, not this page
+
 ## Commit Metadata
 
 - **Hash:** 7007462377ca5d1471d3f0784046105b3cc75132

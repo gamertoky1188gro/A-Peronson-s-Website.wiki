@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0676_2026-09-12_17-42-23_edc0_fix-undefined-length-crash-login-signup-floating-assistant.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 676 — edc08f0
 
 | Field | Value |

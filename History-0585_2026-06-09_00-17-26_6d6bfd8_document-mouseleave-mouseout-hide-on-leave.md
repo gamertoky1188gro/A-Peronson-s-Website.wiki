@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0585_2026-06-09_00-17-26_6d6bfd8_document-mouseleave-mouseout-hide-on-leave.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0585 — `6d6bfd888567`
 
 | Field       | Value                                                            |

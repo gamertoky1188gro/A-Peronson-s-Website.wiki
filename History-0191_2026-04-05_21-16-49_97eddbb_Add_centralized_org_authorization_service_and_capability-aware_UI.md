@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0191_2026-04-05_21-16-49_97eddbb_Add_centralized_org_authorization_service_and_capability-aware_UI.md` · part of [[Site-Index]] · edit the source, not this page
+
 ## Commit Metadata
 
 - **Hash:** 97eddbb81a832c9c7ab7280666ee837ba79cc453

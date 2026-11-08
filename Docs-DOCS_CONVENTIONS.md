@@ -1,3 +1,5 @@
+> 📄 Mirror of `docs/DOCS_CONVENTIONS.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Documentation Conventions
 
 This project uses **generated, line-numbered documentation** for pages and backend endpoints.

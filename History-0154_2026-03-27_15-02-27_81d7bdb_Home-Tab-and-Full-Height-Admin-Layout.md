@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0154_2026-03-27_15-02-27_81d7bdb_Home-Tab-and-Full-Height-Admin-Layout.md` · part of [[Site-Index]] · edit the source, not this page
+
 ## Commit Metadata
 
 - **Hash:** 81d7bdb4429e2c36f4ecb7837db5cb7833695d5c

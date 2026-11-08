@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0510_2026-06-03_00-41-17_1c85f3b_Fix_Terms_Observer_rootMargin.md` · part of [[Site-Index]] · edit the source, not this page
+
 ## Commit Metadata
 
 | Field        | Value                                                                                       |

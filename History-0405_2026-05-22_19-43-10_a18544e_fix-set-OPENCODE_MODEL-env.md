@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0405_2026-05-22_19-43-10_a18544e_fix-set-OPENCODE_MODEL-env.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0405 — `a18544e5b07`
 
 | Field       | Value                                                           |

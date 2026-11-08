@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0060_2026-03-03_11-41-50_daa05c1_merge-final-permissions.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0060: Merge pull request #32 — Harden Role Permissions
 
 ## Commit Metadata

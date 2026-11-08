@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0506_2026-06-02_19-51-42_2782eed_Fix_TexHub_Mismatched_Tag.md` · part of [[Site-Index]] · edit the source, not this page
+
 ## Commit Metadata
 
 | Field        | Value                                                     |

@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0150_2026-03-27_09-22-37_bc7d5f7_Fixed-Chat-Filter-Logic-Reorder.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0150: Fixed — Chat Filter Logic Reorder
 
 ## Commit Metadata

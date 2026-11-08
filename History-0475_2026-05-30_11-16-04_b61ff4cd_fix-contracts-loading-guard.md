@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0475_2026-05-30_11-16-04_b61ff4cd_fix-contracts-loading-guard.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0475
 
 ## Commit Metadata

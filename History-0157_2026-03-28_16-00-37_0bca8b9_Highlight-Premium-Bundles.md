@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0157_2026-03-28_16-00-37_0bca8b9_Highlight-Premium-Bundles.md` · part of [[Site-Index]] · edit the source, not this page
+
 ## Commit Metadata
 
 - **Hash:** 0bca8b9c8d3d407780a81a6a6bee8de3c992fe7a

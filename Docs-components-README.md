@@ -1,3 +1,5 @@
+> 📄 Mirror of `docs/components/README.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Components Documentation Index
 
 This directory contains documentation for all React components in the project.

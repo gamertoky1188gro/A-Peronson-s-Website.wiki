@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0317_2026-04-29_10-50-01_c9d6f10_Fix-input-focus-loss-initialize-query-from-URL-properly.md` · part of [[Site-Index]] · edit the source, not this page
+
 ## Commit Metadata
 
 - **Hash:** `c9d6f101f89a2a954e70fc2c09b6787489669ae5`

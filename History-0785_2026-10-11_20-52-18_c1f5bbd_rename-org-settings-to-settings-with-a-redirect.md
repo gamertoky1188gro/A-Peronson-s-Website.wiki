@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0785_2026-10-11_20-52-18_c1f5bbd_rename-org-settings-to-settings-with-a-redirect.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0785 — c1f5bbd
 
 | Field | Value |

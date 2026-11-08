@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0175_2026-04-03_00-20-21_cd66e3c_Fix-Passkey-Login-Option-IDs.md` · part of [[Site-Index]] · edit the source, not this page
+
 ## Commit Metadata
 
 - **Hash:** cd66e3cc208f7498ec32c97295c0c26c6a6cec76

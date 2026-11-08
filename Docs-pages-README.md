@@ -1,3 +1,5 @@
+> 📄 Mirror of `docs/pages/README.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Pages Documentation Index
 
 Generated/maintained page specifications:

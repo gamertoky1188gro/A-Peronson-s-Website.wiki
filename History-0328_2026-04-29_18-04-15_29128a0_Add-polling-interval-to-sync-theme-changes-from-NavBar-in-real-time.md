@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0328_2026-04-29_18-04-15_29128a0_Add-polling-interval-to-sync-theme-changes-from-NavBar-in-real-time.md` · part of [[Site-Index]] · edit the source, not this page
+
 ## Commit Metadata
 
 - **Hash:** `29128a0cebcc21ac12d293372a6984f2b4109be0`

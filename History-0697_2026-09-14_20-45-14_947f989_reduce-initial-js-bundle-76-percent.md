@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0697_2026-09-14_20-45-14_947f989_reduce-initial-js-bundle-76-percent.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0697 — 947f989
 
 | Field | Value |

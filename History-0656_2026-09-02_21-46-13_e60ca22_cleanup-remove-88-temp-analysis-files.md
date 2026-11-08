@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0656_2026-09-02_21-46-13_e60ca22_cleanup-remove-88-temp-analysis-files.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0656 — e60ca22
 
 | Field | Value |

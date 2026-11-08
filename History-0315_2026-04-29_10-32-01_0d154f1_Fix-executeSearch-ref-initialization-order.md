@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0315_2026-04-29_10-32-01_0d154f1_Fix-executeSearch-ref-initialization-order.md` · part of [[Site-Index]] · edit the source, not this page
+
 ## Commit Metadata
 
 - **Hash:** `0d154f1d79bb900e2f19ef748bdff253eac53c30`

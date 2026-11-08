@@ -1,3 +1,5 @@
+> 📄 Mirror of `docs/config/PlaywrightConfig.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Playwright Configuration
 
 **File:** `playwright.config.ts`

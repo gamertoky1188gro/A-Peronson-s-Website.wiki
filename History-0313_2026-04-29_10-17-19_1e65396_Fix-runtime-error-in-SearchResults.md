@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0313_2026-04-29_10-17-19_1e65396_Fix-runtime-error-in-SearchResults.md` · part of [[Site-Index]] · edit the source, not this page
+
 ## Commit Metadata
 
 - **Hash:** `1e65396b8999f0c902336239c1b8563cd5574014`

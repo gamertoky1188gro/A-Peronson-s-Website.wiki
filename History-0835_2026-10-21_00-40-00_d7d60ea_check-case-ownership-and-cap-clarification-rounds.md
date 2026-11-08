@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0835_2026-10-21_00-40-00_d7d60ea_check-case-ownership-and-cap-clarification-rounds.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0835 — d7d60ea
 
 | Field | Value |

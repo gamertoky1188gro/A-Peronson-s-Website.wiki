@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0920_2026-11-07_19-57-57_66e1872_hide-role-gated-links-without-permission.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0920 — 66e1872
 | Field | Value |
 |-------|-------|

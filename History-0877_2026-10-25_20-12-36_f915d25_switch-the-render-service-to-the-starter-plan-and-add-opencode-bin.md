@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0877_2026-10-25_20-12-36_f915d25_switch-the-render-service-to-the-starter-plan-and-add-opencode-bin.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0877 — f915d25
 
 | Field | Value |

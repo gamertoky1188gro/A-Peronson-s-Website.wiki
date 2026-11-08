@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0742_2026-10-06_00-48-10_492dfd1_add-bot-aware-seo-metadata-and-buyer-intent-titles.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0742 — 492dfd1
 
 | Field | Value |

@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0657_2026-09-03_00-11-46_bbebe82_route-console-error-through-logger.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0657 — bbebe82
 
 | Field | Value |

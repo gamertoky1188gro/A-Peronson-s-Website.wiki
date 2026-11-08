@@ -1,3 +1,5 @@
+> 📄 Mirror of `docs/server/Middleware.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Middleware Documentation
 
 **Location:** `server/middleware/`

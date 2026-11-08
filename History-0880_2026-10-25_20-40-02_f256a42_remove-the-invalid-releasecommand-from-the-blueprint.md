@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0880_2026-10-25_20-40-02_f256a42_remove-the-invalid-releasecommand-from-the-blueprint.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0880 — f256a42
 
 | Field | Value |

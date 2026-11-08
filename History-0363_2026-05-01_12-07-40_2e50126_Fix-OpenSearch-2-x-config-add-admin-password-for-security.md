@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0363_2026-05-01_12-07-40_2e50126_Fix-OpenSearch-2-x-config-add-admin-password-for-security.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0363 — Fix OpenSearch 2.x config: add admin password for security
 
 ## Commit Metadata

@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0805_2026-10-19_15-52-05_31a075d_sign-every-gated-download-and-normalise-paths-first.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0805 — 31a075d
 
 | Field | Value |

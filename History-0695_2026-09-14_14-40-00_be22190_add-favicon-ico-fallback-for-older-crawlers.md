@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0695_2026-09-14_14-40-00_be22190_add-favicon-ico-fallback-for-older-crawlers.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0695 — be22190
 
 | Field | Value |

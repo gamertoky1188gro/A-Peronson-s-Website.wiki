@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0486_2026-05-30_17-11-43_122f06a9_fix-signup-password-strength-bar.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0486
 
 ## Commit Metadata

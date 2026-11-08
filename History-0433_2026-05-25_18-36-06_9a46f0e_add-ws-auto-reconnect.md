@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0433_2026-05-25_18-36-06_9a46f0e_add-ws-auto-reconnect.md` · part of [[Site-Index]] · edit the source, not this page
+
 # 0433 — Add WS auto-reconnect every 30s with no retry limit
 
 **Commit:** `9a46f0eb671afb152c49228f639b559fcb09fe6d`

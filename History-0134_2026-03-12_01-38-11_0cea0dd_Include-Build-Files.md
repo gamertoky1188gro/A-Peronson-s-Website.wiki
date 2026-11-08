@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0134_2026-03-12_01-38-11_0cea0dd_Include-Build-Files.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0134: Include Build Files
 
 ## Commit Metadata

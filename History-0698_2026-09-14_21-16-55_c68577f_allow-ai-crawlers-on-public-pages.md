@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0698_2026-09-14_21-16-55_c68577f_allow-ai-crawlers-on-public-pages.md` · part of [[Site-Index]] · edit the source, not this page
+
 ﻿# Commit 0698 — c68577f
 
 | Field | Value |

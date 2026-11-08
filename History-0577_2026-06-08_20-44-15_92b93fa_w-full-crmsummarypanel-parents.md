@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0577_2026-06-08_20-44-15_92b93fa_w-full-crmsummarypanel-parents.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0577 — `92b93fa89fd5`
 
 | Field       | Value                                                                        |

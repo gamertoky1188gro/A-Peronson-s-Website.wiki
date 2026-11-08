@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0761_2026-10-08_20-24-49_81fef4c_theme-the-stat-dot-glow-through-a-variable.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0761 — 81fef4c
 
 | Field | Value |

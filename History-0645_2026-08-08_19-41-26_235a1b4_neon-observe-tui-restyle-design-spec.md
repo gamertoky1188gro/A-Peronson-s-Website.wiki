@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0645_2026-08-08_19-41-26_235a1b4_neon-observe-tui-restyle-design-spec.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0645 — 235a1b4
 
 | Field | Value |

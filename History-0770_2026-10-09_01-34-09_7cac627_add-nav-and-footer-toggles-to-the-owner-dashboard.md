@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0770_2026-10-09_01-34-09_7cac627_add-nav-and-footer-toggles-to-the-owner-dashboard.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0770 — 7cac627
 
 | Field | Value |

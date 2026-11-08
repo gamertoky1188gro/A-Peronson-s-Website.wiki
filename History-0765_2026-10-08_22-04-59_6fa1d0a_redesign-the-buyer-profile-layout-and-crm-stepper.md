@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0765_2026-10-08_22-04-59_6fa1d0a_redesign-the-buyer-profile-layout-and-crm-stepper.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0765 — 6fa1d0a
 
 | Field | Value |

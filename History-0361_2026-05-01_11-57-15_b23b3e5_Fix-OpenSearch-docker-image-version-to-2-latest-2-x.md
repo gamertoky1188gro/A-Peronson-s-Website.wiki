@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0361_2026-05-01_11-57-15_b23b3e5_Fix-OpenSearch-docker-image-version-to-2-latest-2-x.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0361 — Fix OpenSearch docker image version to 2 (latest 2.x)
 
 ## Commit Metadata

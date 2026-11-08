@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0795_2026-10-19_02-42-36_47f949b_stop-forged-document-rows-from-granting-file-access.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0795 — 47f949b
 
 | Field | Value |

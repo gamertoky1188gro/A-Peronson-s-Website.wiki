@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0028_2026-03-03_07-05-44_456b2c7_subscription-renewal-verification-status.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0028: Add Subscription Renewal and Verification Status Flows
 
 ## Commit Metadata

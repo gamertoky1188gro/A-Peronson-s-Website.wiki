@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0878_2026-10-25_20-18-02_f865318_use-pnpm-for-render-install-build-and-start.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0878 — f865318
 
 | Field | Value |

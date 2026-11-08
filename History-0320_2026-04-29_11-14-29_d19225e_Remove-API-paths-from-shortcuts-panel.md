@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0320_2026-04-29_11-14-29_d19225e_Remove-API-paths-from-shortcuts-panel.md` · part of [[Site-Index]] · edit the source, not this page
+
 ## Commit Metadata
 
 - **Hash:** `d19225ef59e1b9bbcc27accf29376bb7b21508d8`

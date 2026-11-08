@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0740_2026-10-05_23-24-06_84f0790_stop-sync-heartbeat-401-noise-for-signed-out-users.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0740 — 84f0790
 
 | Field | Value |

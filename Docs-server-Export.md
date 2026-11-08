@@ -1,3 +1,5 @@
+> 📄 Mirror of `docs/server/Export.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Data Export
 
 This doc is generated from source snapshots with `path:line` references.

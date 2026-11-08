@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0763_2026-10-08_21-13-28_9e745d2_restructure-the-profile-page-with-tabs-and-grouped-metrics.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0763 — 9e745d2
 
 | Field | Value |

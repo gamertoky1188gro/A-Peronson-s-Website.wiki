@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0791_2026-10-18_23-26-42_0f8db85_skip-biome-in-the-hook-when-no-staged-file-matches.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0791 — 0f8db85
 
 | Field | Value |

@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0632_2026-07-27_14-49-39_495efd5_replace-remaining-class-with-classname.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0632 — 495efd5220f5
 
 | Field | Value |

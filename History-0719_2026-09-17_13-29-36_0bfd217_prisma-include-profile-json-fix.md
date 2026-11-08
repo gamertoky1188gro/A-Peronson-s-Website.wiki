@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0719_2026-09-17_13-29-36_0bfd217_prisma-include-profile-json-fix.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0719 — 0bfd217
 
 | Field | Value |

@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0561_2026-06-06_22-43-32_1a5feef_share-clipboard-before-api-gesture.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0561 — `1a5feef4dfd5`
 
 | Field       | Value                                                                  |

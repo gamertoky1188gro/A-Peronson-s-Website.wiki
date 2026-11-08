@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0792_2026-10-18_23-44-46_9941cf0_add-the-hmac-signed-url-core-for-private-files.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0792 — 9941cf0
 
 | Field | Value |

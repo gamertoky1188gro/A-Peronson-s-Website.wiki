@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0304_2026-04-28_22-49-52_3858427_Move-babel-plugin-react-compiler-to-dependencies.md` · part of [[Site-Index]] · edit the source, not this page
+
 ## Commit Metadata
 
 - **Hash:** `385842742ebef87e1eac31174cc7c1017e0c55f0`

@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0427_2026-05-24_19-17-21_acfa32b_fix-escape-backticks.md` · part of [[Site-Index]] · edit the source, not this page
+
 # 0427 — fix: escape backticks in template literal
 
 **Commit:** `acfa32b11cb365099dc24352d8686cbaabd8d884`

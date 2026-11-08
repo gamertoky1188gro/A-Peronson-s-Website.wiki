@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0509_2026-06-03_00-17-43_9fec4fc_Restyle_Privacy_Terms_Visual_System.md` · part of [[Site-Index]] · edit the source, not this page
+
 ## Commit Metadata
 
 | Field        | Value                                                                                                                               |

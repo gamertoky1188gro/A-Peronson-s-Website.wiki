@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0515_2026-06-03_22-02-34_f1a88c4_Fix_Hide_Footer_Feed_Page.md` · part of [[Site-Index]] · edit the source, not this page
+
 ## Commit Metadata
 
 | Field        | Value                                      |

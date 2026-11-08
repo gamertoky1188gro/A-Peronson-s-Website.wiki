@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0582_2026-06-08_22-01-51_919366f_hide-native-cursor-body-none.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0582 — `919366fd9fce`
 
 | Field       | Value                                                 |

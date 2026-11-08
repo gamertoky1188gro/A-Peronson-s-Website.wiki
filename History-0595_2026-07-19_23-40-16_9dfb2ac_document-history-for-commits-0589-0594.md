@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0595_2026-07-19_23-40-16_9dfb2ac_document-history-for-commits-0589-0594.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0595 — `9dfb2ace974f`
 
 | Field | Value |

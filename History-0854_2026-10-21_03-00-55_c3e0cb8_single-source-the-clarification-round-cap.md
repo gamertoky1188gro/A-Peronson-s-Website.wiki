@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0854_2026-10-21_03-00-55_c3e0cb8_single-source-the-clarification-round-cap.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0854 — c3e0cb8
 
 | Field | Value |

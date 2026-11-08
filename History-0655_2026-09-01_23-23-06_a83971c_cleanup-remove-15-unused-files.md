@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0655_2026-09-01_23-23-06_a83971c_cleanup-remove-15-unused-files.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0655 — a83971c
 
 | Field | Value |

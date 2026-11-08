@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0529_2026-06-05_14-45-01_6c4a1fb_Add_9_Search_Features.md` · part of [[Site-Index]] · edit the source, not this page
+
 ## Commit Metadata
 
 | Field        | Value                                                                                                                                               |

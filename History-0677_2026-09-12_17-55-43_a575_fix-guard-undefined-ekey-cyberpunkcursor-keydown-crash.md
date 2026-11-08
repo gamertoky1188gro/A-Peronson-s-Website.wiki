@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0677_2026-09-12_17-55-43_a575_fix-guard-undefined-ekey-cyberpunkcursor-keydown-crash.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 677 — a575ddb
 
 | Field | Value |

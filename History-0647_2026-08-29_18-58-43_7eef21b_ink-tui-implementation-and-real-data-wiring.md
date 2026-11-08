@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0647_2026-08-29_18-58-43_7eef21b_ink-tui-implementation-and-real-data-wiring.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0647 — 7eef21b
 
 | Field | Value |

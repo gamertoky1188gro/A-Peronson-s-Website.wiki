@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0493_2026-05-31_18-58-02_095c8235_remove-continue-button-texhub.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0493
 
 ## Commit Metadata

@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0754_2026-10-08_13-46-39_d8f42f5_add-environmental-backgrounds-and-glass-surfaces-to-all-themes.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0754 — d8f42f5
 
 | Field | Value |

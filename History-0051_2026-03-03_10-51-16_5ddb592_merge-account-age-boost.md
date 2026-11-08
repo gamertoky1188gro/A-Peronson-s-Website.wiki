@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0051_2026-03-03_10-51-16_5ddb592_merge-account-age-boost.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0051: Merge pull request #28 — Add Account-Age Boost
 
 ## Commit Metadata

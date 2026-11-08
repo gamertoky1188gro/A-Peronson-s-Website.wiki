@@ -1,3 +1,5 @@
+> 📄 Mirror of `docs/config/ViteConfig.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Vite Configuration
 
 **File:** `vite.config.js`

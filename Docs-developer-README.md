@@ -1,3 +1,5 @@
+> 📄 Mirror of `docs/developer/README.md` · part of [[Site-Index]] · edit the source, not this page
+
 # GarTexHub developer guide
 
 | Page | Contents |

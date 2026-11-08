@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0495_2026-06-01_18-34-29_a7ae4d30_add-scroll-animation-systems.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0495
 
 ## Commit Metadata

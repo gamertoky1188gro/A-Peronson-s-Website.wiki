@@ -1,3 +1,5 @@
+> 📄 Mirror of `docs/server/Controllers.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Controllers Documentation
 
 **Location:** `server/controllers/`

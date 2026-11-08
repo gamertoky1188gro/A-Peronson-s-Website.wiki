@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0782_2026-10-10_22-45-58_3c4f22f_remove-the-duplicate-settings-entry-from-the-mobile-drawer.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0782 — 3c4f22f
 
 | Field | Value |

@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0022_2026-03-02_08-03-00_56ae511_feed-search-api-wiring-action-endpoints.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0022: Apply Requested Feed/Search API Wiring and Action Endpoints
 
 ## Commit Metadata

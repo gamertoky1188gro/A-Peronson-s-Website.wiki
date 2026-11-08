@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0685_2026-09-12_23-43-40_083ca1d_harden-websocket-auth-upload-validation-reconnect-backoff.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0685 — 083ca1d
 
 | Field | Value |

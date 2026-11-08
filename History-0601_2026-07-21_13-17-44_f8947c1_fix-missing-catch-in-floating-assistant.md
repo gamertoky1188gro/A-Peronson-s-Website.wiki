@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0601_2026-07-21_13-17-44_f8947c1_fix-missing-catch-in-floating-assistant.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0601 — `f8947c1ad1fe`
 
 | Field | Value |

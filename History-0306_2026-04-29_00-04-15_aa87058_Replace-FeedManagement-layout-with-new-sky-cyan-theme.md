@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0306_2026-04-29_00-04-15_aa87058_Replace-FeedManagement-layout-with-new-sky-cyan-theme.md` · part of [[Site-Index]] · edit the source, not this page
+
 ## Commit Metadata
 
 - **Hash:** `aa87058d59684e70816b481a9e7c410bdd0e33eb`

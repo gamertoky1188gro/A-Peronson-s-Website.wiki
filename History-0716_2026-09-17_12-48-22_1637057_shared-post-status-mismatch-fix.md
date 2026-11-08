@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0716_2026-09-17_12-48-22_1637057_shared-post-status-mismatch-fix.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0716 — 1637057
 
 | Field | Value |

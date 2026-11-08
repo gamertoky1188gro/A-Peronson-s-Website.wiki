@@ -1,3 +1,5 @@
+> 📄 Mirror of `docs/pages/FeedManagement.md` · part of [[Site-Index]] · edit the source, not this page
+
 # FeedManagement - Route `/feed/manage`
 
 **Access:** Protected - Owner/Admin/Agent roles

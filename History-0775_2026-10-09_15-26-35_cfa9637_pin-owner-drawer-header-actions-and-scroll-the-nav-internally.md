@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0775_2026-10-09_15-26-35_cfa9637_pin-owner-drawer-header-actions-and-scroll-the-nav-internally.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0775 — cfa9637
 
 | Field | Value |

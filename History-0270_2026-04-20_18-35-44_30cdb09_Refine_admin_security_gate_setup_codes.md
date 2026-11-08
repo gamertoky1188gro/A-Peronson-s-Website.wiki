@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0270_2026-04-20_18-35-44_30cdb09_Refine_admin_security_gate_setup_codes.md` · part of [[Site-Index]] · edit the source, not this page
+
 ## Commit Metadata
 
 - **Hash:** `30cdb09c4bf5c3eb96b96fc67427c5b9bb96f68a`

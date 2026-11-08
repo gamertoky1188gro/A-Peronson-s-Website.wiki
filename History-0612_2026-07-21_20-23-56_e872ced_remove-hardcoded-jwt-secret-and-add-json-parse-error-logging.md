@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0612_2026-07-21_20-23-56_e872ced_remove-hardcoded-jwt-secret-and-add-json-parse-error-logging.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0612 — `e872ceda9c83`
 
 | Field | Value |

@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0671_2026-09-12_00-33-01_4729564_verified-documents-table-mobile-layout.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0671 — 4729564
 
 | Field | Value |

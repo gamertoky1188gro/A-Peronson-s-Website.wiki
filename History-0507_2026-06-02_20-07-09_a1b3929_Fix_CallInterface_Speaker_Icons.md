@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0507_2026-06-02_20-07-09_a1b3929_Fix_CallInterface_Speaker_Icons.md` · part of [[Site-Index]] · edit the source, not this page
+
 ## Commit Metadata
 
 | Field        | Value                                                       |

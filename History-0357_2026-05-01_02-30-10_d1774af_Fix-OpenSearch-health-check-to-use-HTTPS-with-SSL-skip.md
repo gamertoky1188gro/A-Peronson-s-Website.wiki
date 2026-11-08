@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0357_2026-05-01_02-30-10_d1774af_Fix-OpenSearch-health-check-to-use-HTTPS-with-SSL-skip.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0357 — Fix OpenSearch health check to use HTTPS with SSL skip
 
 ## Commit Metadata

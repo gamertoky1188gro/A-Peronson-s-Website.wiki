@@ -1,3 +1,5 @@
+> 📄 Mirror of `docs/user/getting-started.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Getting started
 
 ## Account types

@@ -1,3 +1,5 @@
+> 📄 Mirror of `docs/server/Onboarding.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Onboarding - Server Feature Documentation (Manual)
 
 ## File Structure & Overview

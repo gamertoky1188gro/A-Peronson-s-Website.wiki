@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0563_2026-06-07_01-07-49_c5ba0a3_a11y-fix-toggle-aria-heading-contrast.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0563 — `c5ba0a37e7e9`
 
 | Field       | Value                                                             |

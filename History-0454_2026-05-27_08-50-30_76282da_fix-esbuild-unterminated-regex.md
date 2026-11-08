@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0454_2026-05-27_08-50-30_76282da_fix-esbuild-unterminated-regex.md` · part of [[Site-Index]] · edit the source, not this page
+
 # 0454 — fix: esbuild unterminated regex in smart match pill
 
 **Commit:** `76282daa44a177343cd094f8be85cc8438687900`

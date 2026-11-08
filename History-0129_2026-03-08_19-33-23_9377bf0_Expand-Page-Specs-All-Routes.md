@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0129_2026-03-08_19-33-23_9377bf0_Expand-Page-Specs-All-Routes.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0129: Expand Page Specs for All Website Routes
 
 ## Commit Metadata

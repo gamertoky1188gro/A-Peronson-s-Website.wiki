@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0057_2026-03-03_11-31-13_14bc4e7_persist-message-request.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0057: Persist Message Request State in Inbox Routing
 
 ## Commit Metadata

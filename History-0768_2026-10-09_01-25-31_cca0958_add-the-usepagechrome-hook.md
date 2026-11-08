@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0768_2026-10-09_01-25-31_cca0958_add-the-usepagechrome-hook.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0768 — cca0958
 
 | Field | Value |

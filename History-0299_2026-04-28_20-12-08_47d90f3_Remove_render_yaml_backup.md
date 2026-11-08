@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0299_2026-04-28_20-12-08_47d90f3_Remove_render_yaml_backup.md` · part of [[Site-Index]] · edit the source, not this page
+
 ## Commit Metadata
 
 - **Hash:** `47d90f39920c4cf8c3cf950ee7a7d574b5bdc595`

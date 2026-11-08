@@ -1,3 +1,5 @@
+> 📄 Mirror of `docs/components/feed/ReportModal.md` · part of [[Site-Index]] · edit the source, not this page
+
 # ReportModal Component
 
 **Type:** Content Reporting Modal

@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0826_2026-10-20_12-42-35_5aa0393_plan-the-ai-support-investigation-portal.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0826 — 5aa0393
 
 | Field | Value |

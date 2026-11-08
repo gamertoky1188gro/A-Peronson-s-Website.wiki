@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0875_2026-10-24_22-52-00_9ceecfa_put-gmail-credentials-into-render-yaml.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0875 — 9ceecfa
 
 | Field | Value |

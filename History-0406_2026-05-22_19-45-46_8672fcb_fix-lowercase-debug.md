@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0406_2026-05-22_19-45-46_8672fcb_fix-lowercase-debug.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0406 — `8672fcb6b89`
 
 | Field       | Value                                      |

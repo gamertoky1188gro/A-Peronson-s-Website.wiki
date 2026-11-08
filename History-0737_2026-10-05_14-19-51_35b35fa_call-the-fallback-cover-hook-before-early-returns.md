@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0737_2026-10-05_14-19-51_35b35fa_call-the-fallback-cover-hook-before-early-returns.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0737 — 35b35fa
 
 | Field | Value |

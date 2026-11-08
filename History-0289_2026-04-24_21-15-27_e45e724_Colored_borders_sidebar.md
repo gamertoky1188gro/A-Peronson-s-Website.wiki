@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0289_2026-04-24_21-15-27_e45e724_Colored_borders_sidebar.md` · part of [[Site-Index]] · edit the source, not this page
+
 ## Commit Metadata
 
 - **Hash:** `e45e724eff273ffef9907c30c27fb46ebe2a594a`

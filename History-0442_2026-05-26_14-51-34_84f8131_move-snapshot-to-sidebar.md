@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0442_2026-05-26_14-51-34_84f8131_move-snapshot-to-sidebar.md` · part of [[Site-Index]] · edit the source, not this page
+
 # 0442 — Move operational snapshot to left sidebar and remove API endpoints box
 
 **Commit:** `84f813102c1d284a98e405c7b374402d18341c84`

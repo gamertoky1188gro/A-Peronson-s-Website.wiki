@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0066_2026-03-03_12-11-40_aca2891_merge-verification-page.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0066: Merge PR #35 — Dedicated Verification Page
 
 ## Commit Metadata

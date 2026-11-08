@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0583_2026-06-08_23-41-54_a58cd7d_remove-hide-on-leave-cursor-always-visible.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0583 — `a58cd7d1977b`
 
 | Field       | Value                                                           |

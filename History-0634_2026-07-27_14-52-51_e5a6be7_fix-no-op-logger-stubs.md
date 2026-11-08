@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0634_2026-07-27_14-52-51_e5a6be7_fix-no-op-logger-stubs.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0634 — e5a6be781d78
 
 | Field | Value |

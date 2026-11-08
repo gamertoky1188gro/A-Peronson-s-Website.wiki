@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0847_2026-10-21_02-19-09_9f14f93_test-the-support-case-client-hook.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0847 — 9f14f93
 
 | Field | Value |

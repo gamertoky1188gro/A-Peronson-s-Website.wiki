@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0611_2026-07-21_18-19-39_7ea7e2d_document-history-for-commits-0595-0610.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0611 — `7ea7e2d630c7`
 
 | Field | Value |

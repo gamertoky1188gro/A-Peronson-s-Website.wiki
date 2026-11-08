@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0588_2026-06-22_20-19-04_8e58784_final-consolidation-cleanup.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0588 — `8e587842ae49`
 
 | Field       | Value                                      |

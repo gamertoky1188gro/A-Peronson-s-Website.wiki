@@ -1,3 +1,5 @@
+> 📄 Mirror of `docs/server/Analytics.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Analytics - Server Feature Documentation (Manual)
 
 ## File Structure & Overview

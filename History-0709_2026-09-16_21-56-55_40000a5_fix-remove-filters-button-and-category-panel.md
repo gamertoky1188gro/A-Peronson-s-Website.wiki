@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0709_2026-09-16_21-56-55_40000a5_fix-remove-filters-button-and-category-panel.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0709 — 40000a5
 
 | Field | Value |

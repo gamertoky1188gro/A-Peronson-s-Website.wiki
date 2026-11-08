@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0301_2026-04-28_22-10-09_b867f46_Update-render-yaml-with-version-and-autoDeployTrigger.md` · part of [[Site-Index]] · edit the source, not this page
+
 ## Commit Metadata
 
 - **Hash:** `b867f4649a8e5bad1597b9a4ee8a57920f0a3c7d`

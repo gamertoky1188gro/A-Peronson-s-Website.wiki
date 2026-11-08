@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0713_2026-09-16_23-37-17_639f882_fix-search-page-mobile-responsiveness.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0713 — 639f882
 
 | Field | Value |

@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0040_2026-03-03_09-34-28_067bc53_add-member-management.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0040: Add Org Member Management APIs and Wire Frontend Page
 
 ## Commit Metadata

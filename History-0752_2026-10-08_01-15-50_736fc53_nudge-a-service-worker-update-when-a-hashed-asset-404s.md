@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0752_2026-10-08_01-15-50_736fc53_nudge-a-service-worker-update-when-a-hashed-asset-404s.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0752 — 736fc53
 
 | Field | Value |

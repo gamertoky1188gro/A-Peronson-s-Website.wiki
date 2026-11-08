@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0487_2026-05-30_17-23-31_8a93538a_disable-toggle-texhub.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0487
 
 ## Commit Metadata

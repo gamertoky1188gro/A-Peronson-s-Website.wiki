@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0673_2026-09-12_12-45-16_d6f154f_remove-contact-sales-about-page.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0673 — d6f154f
 
 | Field | Value |

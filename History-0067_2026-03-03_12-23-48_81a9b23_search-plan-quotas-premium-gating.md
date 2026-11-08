@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0067_2026-03-03_12-23-48_81a9b23_search-plan-quotas-premium-gating.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0067: Add Search Plan Quotas, Structured Access Responses, and Premium UI Gating
 
 ## Commit Metadata

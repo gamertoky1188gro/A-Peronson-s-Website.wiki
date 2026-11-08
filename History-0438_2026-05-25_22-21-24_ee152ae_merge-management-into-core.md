@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0438_2026-05-25_22-21-24_ee152ae_merge-management-into-core.md` · part of [[Site-Index]] · edit the source, not this page
+
 # 0438 — Merge Management dropdown into Core
 
 **Commit:** `ee152ae3eb09ff8afcd5b97e09ced4a5f0e0fd02`

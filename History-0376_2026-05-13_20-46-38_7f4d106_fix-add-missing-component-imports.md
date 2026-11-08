@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0376_2026-05-13_20-46-38_7f4d106_fix-add-missing-component-imports.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0376 — fix: add missing component imports
 
 ## Commit Metadata

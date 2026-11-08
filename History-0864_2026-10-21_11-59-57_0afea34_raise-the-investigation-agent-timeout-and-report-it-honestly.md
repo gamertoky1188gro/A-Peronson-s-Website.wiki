@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0864_2026-10-21_11-59-57_0afea34_raise-the-investigation-agent-timeout-and-report-it-honestly.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0864 — 0afea34
 
 | Field | Value |

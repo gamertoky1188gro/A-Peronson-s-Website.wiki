@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0635_2026-07-27_14-56-42_e4f7520_add-opencode-enabled-env-guard.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0635 — e4f752027413
 
 | Field | Value |

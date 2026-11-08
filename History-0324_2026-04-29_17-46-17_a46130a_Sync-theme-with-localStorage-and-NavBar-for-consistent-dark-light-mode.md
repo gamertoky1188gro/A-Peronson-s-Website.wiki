@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0324_2026-04-29_17-46-17_a46130a_Sync-theme-with-localStorage-and-NavBar-for-consistent-dark-light-mode.md` · part of [[Site-Index]] · edit the source, not this page
+
 ## Commit Metadata
 
 - **Hash:** `a46130a0474974c23103eb3916418088bf4fb40c`

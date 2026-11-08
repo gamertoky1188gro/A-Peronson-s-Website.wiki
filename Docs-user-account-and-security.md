@@ -1,3 +1,5 @@
+> 📄 Mirror of `docs/user/account-and-security.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Account, settings & security
 
 ## Settings (`/settings`)

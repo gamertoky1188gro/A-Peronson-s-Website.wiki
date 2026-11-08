@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0014_2026-03-01_19-59-01_cf1a386_polish-global-3d-styling.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0014: Polish Global 3D Styling Across All UI Elements
 
 ## Commit Metadata

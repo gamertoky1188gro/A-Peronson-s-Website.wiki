@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0217_2026-04-06_18-52-43_0c286b0_Add_workflow_lifecycle_domain__API__hooks__UI_timeline__and_e2e_coverage.md` · part of [[Site-Index]] · edit the source, not this page
+
 ## Commit Metadata
 
 - **Hash:** 0c286b0c1ea55a3fb9451363c6c963ced744b53f

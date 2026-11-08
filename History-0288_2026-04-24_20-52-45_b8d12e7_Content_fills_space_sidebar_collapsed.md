@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0288_2026-04-24_20-52-45_b8d12e7_Content_fills_space_sidebar_collapsed.md` · part of [[Site-Index]] · edit the source, not this page
+
 ## Commit Metadata
 
 - **Hash:** `b8d12e715211897c5c517d116f4af7c66889c23d`

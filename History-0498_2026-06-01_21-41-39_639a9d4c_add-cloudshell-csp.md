@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0498_2026-06-01_21-41-39_639a9d4c_add-cloudshell-csp.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0498
 
 ## Commit Metadata

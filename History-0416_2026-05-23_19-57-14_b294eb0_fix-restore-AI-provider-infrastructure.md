@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0416_2026-05-23_19-57-14_b294eb0_fix-restore-AI-provider-infrastructure.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0416 — `b294eb04768`
 
 | Field       | Value                                                        |

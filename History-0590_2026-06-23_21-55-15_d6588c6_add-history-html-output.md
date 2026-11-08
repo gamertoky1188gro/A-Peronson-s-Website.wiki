@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0590_2026-06-23_21-55-15_d6588c6_add-history-html-output.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0590 — `d6588c68c88a`
 
 | Field | Value |

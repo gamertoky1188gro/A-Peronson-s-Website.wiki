@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0093_2026-03-03_18-20-54_4450cde_update-users-json.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0093: Update users.json
 
 ## Commit Metadata

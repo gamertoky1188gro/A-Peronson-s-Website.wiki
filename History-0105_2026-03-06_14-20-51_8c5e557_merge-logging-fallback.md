@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0105_2026-03-06_14-20-51_8c5e557_merge-logging-fallback.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0105: Merge — "meow" (Conflict Resolution)
 
 ## Commit Metadata

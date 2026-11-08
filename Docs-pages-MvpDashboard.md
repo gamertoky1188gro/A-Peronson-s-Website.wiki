@@ -1,3 +1,5 @@
+> 📄 Mirror of `docs/pages/MvpDashboard.md` · part of [[Site-Index]] · edit the source, not this page
+
 # MvpDashboard - Complete Page Specification (Manual)
 
 ## Page Title & Description

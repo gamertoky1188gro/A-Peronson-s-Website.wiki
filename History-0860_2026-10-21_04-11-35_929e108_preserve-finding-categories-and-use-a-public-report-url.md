@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0860_2026-10-21_04-11-35_929e108_preserve-finding-categories-and-use-a-public-report-url.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0860 — 929e108
 
 | Field | Value |

@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0472_2026-05-30_09-35-01_3feebdb2_fix-mime-middleware-and-ws-keepalive.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0472
 
 ## Commit Metadata

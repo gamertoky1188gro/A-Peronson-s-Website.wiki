@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0500_2026-06-01_23-45-49_fed05e14_add-12-scroll-animation-systems.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0500
 
 ## Commit Metadata

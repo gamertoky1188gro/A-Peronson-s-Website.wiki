@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0020_2026-03-02_06-55-59_6fffdef_smart-notifications-social-access-matrix.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0020: Add Smart Notifications, Social Interactions, and Access Matrix
 
 ## Commit Metadata

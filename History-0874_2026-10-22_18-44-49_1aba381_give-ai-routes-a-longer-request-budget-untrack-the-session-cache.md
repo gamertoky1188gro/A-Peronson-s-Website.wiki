@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0874_2026-10-22_18-44-49_1aba381_give-ai-routes-a-longer-request-budget-untrack-the-session-cache.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0874 — 1aba381
 
 | Field | Value |

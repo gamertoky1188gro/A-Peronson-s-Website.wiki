@@ -1,3 +1,5 @@
+> 📄 Mirror of `docs/server/Ratings.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Ratings - Server Feature Documentation (Manual)
 
 ## File Structure & Overview

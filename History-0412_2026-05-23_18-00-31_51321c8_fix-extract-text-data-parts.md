@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0412_2026-05-23_18-00-31_51321c8_fix-extract-text-data-parts.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0412 — `51321c8effb`
 
 | Field       | Value                                                            |

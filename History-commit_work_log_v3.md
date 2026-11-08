@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/commit_work_log_v3.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit Work Log v3 - Verified Repository History Ledger
 
 > Complete, commit-by-commit forensic work ledger for the GarTexHub B2B Textile Marketplace repository.

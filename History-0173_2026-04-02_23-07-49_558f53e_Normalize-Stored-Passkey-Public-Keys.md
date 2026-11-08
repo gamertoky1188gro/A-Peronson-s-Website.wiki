@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0173_2026-04-02_23-07-49_558f53e_Normalize-Stored-Passkey-Public-Keys.md` · part of [[Site-Index]] · edit the source, not this page
+
 ## Commit Metadata
 
 - **Hash:** 558f53e30fb44fd433a93e4c76a3b3382f7cfe6f

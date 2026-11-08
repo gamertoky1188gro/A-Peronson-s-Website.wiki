@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0751_2026-10-08_00-55-42_f107dd5_let-the-theme-switcher-list-scroll-on-its-own-completed.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0751 — f107dd5
 
 | Field | Value |

@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0745_2026-10-06_01-37-17_9e5e680_self-host-inter-and-wire-it-into-tailwind-v4.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0745 — 9e5e680
 
 | Field | Value |

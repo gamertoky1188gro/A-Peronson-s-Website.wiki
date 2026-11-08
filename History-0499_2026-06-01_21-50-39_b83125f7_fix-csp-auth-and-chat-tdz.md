@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0499_2026-06-01_21-50-39_b83125f7_fix-csp-auth-and-chat-tdz.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0499
 
 ## Commit Metadata

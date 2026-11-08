@@ -1,3 +1,5 @@
+> 📄 Mirror of `docs/superpowers/specs/2026-08-08-tui-neon-observe-design.md` · part of [[Site-Index]] · edit the source, not this page
+
 # NEON//OBSERVE — Restyle Log TUI to HTML Mockup Design
 
 Date: 2026-08-08

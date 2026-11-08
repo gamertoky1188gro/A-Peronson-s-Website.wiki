@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0642_2026-08-04_00-52-00_e50b802_color-all-headings-with-latex.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0642 — e50b802b58d8
 
 | Field | Value |

@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0895_2026-11-03_20-04-20_f32880f_backfill-commit-documentation-0732-through-0894.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0895 — f32880f
 | Field | Value |
 |-------|-------|

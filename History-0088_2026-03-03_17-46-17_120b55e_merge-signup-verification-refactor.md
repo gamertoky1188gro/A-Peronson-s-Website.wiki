@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0088_2026-03-03_17-46-17_120b55e_merge-signup-verification-refactor.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0088: Merge PR #46 — Signup Form and Policies Refactor
 
 ## Commit Metadata

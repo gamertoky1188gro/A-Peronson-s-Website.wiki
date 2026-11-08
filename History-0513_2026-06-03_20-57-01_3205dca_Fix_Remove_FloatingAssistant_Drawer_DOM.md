@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0513_2026-06-03_20-57-01_3205dca_Fix_Remove_FloatingAssistant_Drawer_DOM.md` · part of [[Site-Index]] · edit the source, not this page
+
 ## Commit Metadata
 
 | Field        | Value                                                                                                          |

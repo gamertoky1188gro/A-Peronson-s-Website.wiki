@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0809_2026-10-19_19-26-59_e726885_report-log-only-email-delivery-as-a-failure.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0809 — e726885
 
 | Field | Value |

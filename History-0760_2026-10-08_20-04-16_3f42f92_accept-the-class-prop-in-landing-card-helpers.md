@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0760_2026-10-08_20-04-16_3f42f92_accept-the-class-prop-in-landing-card-helpers.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0760 — 3f42f92
 
 | Field | Value |

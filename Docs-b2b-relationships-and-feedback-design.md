@@ -1,3 +1,5 @@
+> 📄 Mirror of `docs/b2b-relationships-and-feedback-design.md` · part of [[Site-Index]] · edit the source, not this page
+
 # B2B Relationships & Feedback Hub — Design Spec
 
 ## Scope

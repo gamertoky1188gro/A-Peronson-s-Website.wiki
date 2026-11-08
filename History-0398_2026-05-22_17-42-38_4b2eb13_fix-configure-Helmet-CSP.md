@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0398_2026-05-22_17-42-38_4b2eb13_fix-configure-Helmet-CSP.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0398 — `4b2eb135d2d`
 
 | Field       | Value                                                           |

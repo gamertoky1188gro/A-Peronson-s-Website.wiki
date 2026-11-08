@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0861_2026-10-21_05-18-49_cee57f2_redact-secrets-from-investigation-reports.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0861 — cee57f2
 
 | Field | Value |

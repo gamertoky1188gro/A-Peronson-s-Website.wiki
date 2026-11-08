@@ -1,3 +1,5 @@
+> 📄 Mirror of `docs/pages/NotificationsCenter.md` · part of [[Site-Index]] · edit the source, not this page
+
 # NotificationsCenter - Route `/notifications`
 
 **Access:** Protected (Login required). **Roles:** buyer, buying_house, factory, owner, admin, agent

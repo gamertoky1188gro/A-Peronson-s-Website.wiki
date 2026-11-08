@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0867_2026-10-21_13-30-19_f56c73d_treat-a-message-without-finish-as-still-being-written.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0867 — f56c73d
 
 | Field | Value |

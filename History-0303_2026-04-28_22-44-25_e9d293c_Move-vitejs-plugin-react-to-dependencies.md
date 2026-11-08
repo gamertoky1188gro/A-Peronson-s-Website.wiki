@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0303_2026-04-28_22-44-25_e9d293c_Move-vitejs-plugin-react-to-dependencies.md` · part of [[Site-Index]] · edit the source, not this page
+
 ## Commit Metadata
 
 - **Hash:** `e9d293cc233366b4c8f18b8fa69a5c49cf32b6dd`

@@ -1,3 +1,5 @@
+> 📄 Mirror of `docs/superpowers/specs/2026-10-18-upload-access-control-design.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Upload Access Control - Design (2026-10-18)
 
 ## 1. Goal

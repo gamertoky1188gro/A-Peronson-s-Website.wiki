@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0581_2026-06-08_21-51-22_25e0cf3_cyberpunk-custom-cursor.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0581 — `25e0cf3b0d32`
 
 | Field       | Value                                                             |

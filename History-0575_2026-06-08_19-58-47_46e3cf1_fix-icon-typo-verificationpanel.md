@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0575_2026-06-08_19-58-47_46e3cf1_fix-icon-typo-verificationpanel.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0575 — `46e3cf1ebc1f`
 
 | Field       | Value                                                         |

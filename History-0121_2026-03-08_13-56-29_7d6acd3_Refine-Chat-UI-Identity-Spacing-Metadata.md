@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0121_2026-03-08_13-56-29_7d6acd3_Refine-Chat-UI-Identity-Spacing-Metadata.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0121: Chat UI Overhaul with Friend System Foundation
 
 ## Commit Metadata

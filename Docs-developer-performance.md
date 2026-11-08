@@ -1,3 +1,5 @@
+> 📄 Mirror of `docs/developer/performance.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Performance
 
 Targets (Core Web Vitals, "good"): **LCP ≤ 2.5 s, INP ≤ 200 ms, CLS ≤ 0.1**. Lab numbers below are

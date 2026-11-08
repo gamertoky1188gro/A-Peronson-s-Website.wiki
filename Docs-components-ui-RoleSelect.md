@@ -1,3 +1,5 @@
+> 📄 Mirror of `docs/components/ui/RoleSelect.md` · part of [[Site-Index]] · edit the source, not this page
+
 # RoleSelect Component
 
 **Type:** UI Select Component

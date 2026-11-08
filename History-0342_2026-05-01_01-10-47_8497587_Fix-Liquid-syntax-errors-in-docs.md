@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0342_2026-05-01_01-10-47_8497587_Fix-Liquid-syntax-errors-in-docs.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0342 — Fix Liquid syntax errors in docs
 
 ## Commit Metadata

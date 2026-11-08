@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0811_2026-10-19_20-13-15_30576de_make-the-admin-email-guard-quote-agnostic.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0811 — 30576de
 
 | Field | Value |

@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0283_2026-04-24_19-35-11_e3b0a14_Responsive_mobile_sidebar_toggle.md` · part of [[Site-Index]] · edit the source, not this page
+
 ## Commit Metadata
 
 - **Hash:** `e3b0a1472c4091f0d0cd3dc76a23b4b945a23298`

@@ -1,3 +1,5 @@
+> 📄 Mirror of `docs/database/DatabaseMigrations.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Database Migrations Overview
 
 **Location:** `prisma/migrations/`

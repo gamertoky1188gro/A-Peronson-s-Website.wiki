@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0203_2026-04-06_01-00-02_29493e3_Add_org_operations_module__APIs__models__and_dashboard_controls.md` · part of [[Site-Index]] · edit the source, not this page
+
 ## Commit Metadata
 
 - **Hash:** 29493e37f0d685c6eba0fa2e1fa45955d7a0e094

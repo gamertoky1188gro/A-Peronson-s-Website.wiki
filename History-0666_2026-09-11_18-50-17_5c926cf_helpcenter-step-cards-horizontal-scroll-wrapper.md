@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0666_2026-09-11_18-50-17_5c926cf_helpcenter-step-cards-horizontal-scroll-wrapper.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0666 — 5c926cf
 
 | Field | Value |

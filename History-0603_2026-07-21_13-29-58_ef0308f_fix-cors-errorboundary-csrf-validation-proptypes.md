@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0603_2026-07-21_13-29-58_ef0308f_fix-cors-errorboundary-csrf-validation-proptypes.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 603 — `ef0308f39c2a`
 
 | Field | Value |

@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0162_2026-03-31_22-09-46_f002add_Guard-Passkey-Setup-Options.md` · part of [[Site-Index]] · edit the source, not this page
+
 ## Commit Metadata
 
 - **Hash:** f002adda2bd99d8f3f77c00c1c2b220f8c8975e9

@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0085_2026-03-03_17-40-27_a5e9d09_auto-generate-contract-artifacts.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0085: Auto-Generate Contract Artifacts After Signatures
 
 ## Commit Metadata

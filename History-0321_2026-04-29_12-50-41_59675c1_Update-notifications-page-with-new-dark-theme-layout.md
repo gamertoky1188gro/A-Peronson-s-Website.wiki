@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0321_2026-04-29_12-50-41_59675c1_Update-notifications-page-with-new-dark-theme-layout.md` · part of [[Site-Index]] · edit the source, not this page
+
 ## Commit Metadata
 
 - **Hash:** `59675c193a46d211a0287511833dedd87a5fdc20`

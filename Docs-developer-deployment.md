@@ -1,3 +1,5 @@
+> 📄 Mirror of `docs/developer/deployment.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Deployment & reliability
 
 ## Render (production)

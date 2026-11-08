@@ -1,3 +1,5 @@
+> 📄 Mirror of `docs/components/ui/BotLogo.md` · part of [[Site-Index]] · edit the source, not this page
+
 # BotLogo Component
 
 **Type:** UI Logo Component

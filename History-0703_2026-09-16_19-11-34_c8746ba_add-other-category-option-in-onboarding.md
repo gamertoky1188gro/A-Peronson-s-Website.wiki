@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0703_2026-09-16_19-11-34_c8746ba_add-other-category-option-in-onboarding.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0703 — c8746ba
 
 | Field | Value |

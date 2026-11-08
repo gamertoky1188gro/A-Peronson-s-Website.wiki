@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0778_2026-10-09_19-04-57_a6edc78_lock-the-owner-dashboard-to-the-viewport-with-internal-scrolling.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0778 — a6edc78
 
 | Field | Value |

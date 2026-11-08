@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0480_2026-05-30_11-50-08_04e30bd4_fix-notifications-fullscreen-loader.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0480
 
 ## Commit Metadata

@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0629_2026-07-27_14-39-39_6a3e4f6_scale-down-login-brand-section.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0629 — 6a3e4f6fc9a3
 
 | Field | Value |

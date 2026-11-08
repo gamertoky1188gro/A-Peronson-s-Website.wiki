@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0002_2026-03-01_14-08-53_eb33a13_add-global-dark-theme-and-page-docs.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0002: Add Global Dark Theme Toggle, Responsive Nav, and Page Docs
 
 ## Commit Metadata

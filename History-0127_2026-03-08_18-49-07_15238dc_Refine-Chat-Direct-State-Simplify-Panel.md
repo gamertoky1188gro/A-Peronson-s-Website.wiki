@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0127_2026-03-08_18-49-07_15238dc_Refine-Chat-Direct-State-Simplify-Panel.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0127: Refine Chat Direct-State UI and Simplify Right Panel
 
 ## Commit Metadata

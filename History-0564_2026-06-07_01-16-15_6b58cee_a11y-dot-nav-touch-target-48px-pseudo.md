@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0564_2026-06-07_01-16-15_6b58cee_a11y-dot-nav-touch-target-48px-pseudo.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0564 — `6b58ceece93a`
 
 | Field       | Value                                                          |

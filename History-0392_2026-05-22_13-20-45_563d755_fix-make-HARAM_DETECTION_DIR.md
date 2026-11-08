@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0392_2026-05-22_13-20-45_563d755_fix-make-HARAM_DETECTION_DIR.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0392 — `563d75514ec`
 
 | Field       | Value                                                              |

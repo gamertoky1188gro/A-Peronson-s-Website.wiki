@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0101_2026-03-06_06-59-56_0529048_merge-resolve-conflict-assistant.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0101: Resolve Merge Conflict Using GitHub Version
 
 ## Commit Metadata

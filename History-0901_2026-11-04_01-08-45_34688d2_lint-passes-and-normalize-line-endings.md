@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0901_2026-11-04_01-08-45_34688d2_lint-passes-and-normalize-line-endings.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0901 — 34688d2
 | Field | Value |
 |-------|-------|

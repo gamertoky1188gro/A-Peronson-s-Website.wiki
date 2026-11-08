@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0178_2026-04-03_03-20-39_1a68527_Replace-Borders-with-Shadowed-Surfaces.md` · part of [[Site-Index]] · edit the source, not this page
+
 ## Commit Metadata
 
 - **Hash:** 1a6852796bd3c0fe724cc5bc9cef60252fd0d7d6

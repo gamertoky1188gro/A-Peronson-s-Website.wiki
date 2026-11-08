@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0833_2026-10-20_22-24-12_69129ec_require-explicit-deny-for-sensitive-reads.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0833 — 69129ec
 
 | Field | Value |

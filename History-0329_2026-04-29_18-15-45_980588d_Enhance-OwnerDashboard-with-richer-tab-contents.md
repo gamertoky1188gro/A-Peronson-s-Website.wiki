@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0329_2026-04-29_18-15-45_980588d_Enhance-OwnerDashboard-with-richer-tab-contents.md` · part of [[Site-Index]] · edit the source, not this page
+
 ## Commit Metadata
 
 - **Hash:** `980588dbde4f807bc9f78fd2da818afa428370ea`

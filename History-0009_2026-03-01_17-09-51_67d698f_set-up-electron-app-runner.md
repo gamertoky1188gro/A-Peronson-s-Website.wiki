@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0009_2026-03-01_17-09-51_67d698f_set-up-electron-app-runner.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0009: Set Up Electron App Runner with Backend Boot Sequence
 
 ## Commit Metadata

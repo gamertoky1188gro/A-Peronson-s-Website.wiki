@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0003_2026-03-01_15-43-59_6213071_rebuild-into-textile-trust-mvp-with-express-api.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0003: Rebuild App into Textile Trust MVP with Express API
 
 ## Commit Metadata

@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0904_2026-11-06_21-44-45_5ed15f7_code-investigation-authorization-tests.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0904 — 5ed15f7
 | Field | Value |
 |-------|-------|

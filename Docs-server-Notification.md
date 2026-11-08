@@ -1,3 +1,5 @@
+> 📄 Mirror of `docs/server/Notification.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Notification
 
 This doc is generated from source snapshots with `path:line` references.

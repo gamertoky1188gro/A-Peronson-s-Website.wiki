@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0871_2026-10-21_14-49-20_70c3fea_record-the-json-nudge-in-agents-md.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0871 — 70c3fea
 
 | Field | Value |

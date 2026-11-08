@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0013_2026-03-01_19-25-48_020952f_shared-navbar-and-3d-dark-styling.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0013: Use Shared Global Navbar and Add 3D Dark Styling Across Pages
 
 ## Commit Metadata

@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0744_2026-10-06_01-21-10_0404cf8_paint-the-hero-on-mount-with-a-faster-headline-stagger.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0744 — 0404cf8
 
 | Field | Value |

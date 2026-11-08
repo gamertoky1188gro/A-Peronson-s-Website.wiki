@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0786_2026-10-17_23-16-40_7adec7d_fix-feed-author-links-verified-badges-and-public-lookup-privacy-untrac.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0786 — 7adec7d
 
 | Field | Value |

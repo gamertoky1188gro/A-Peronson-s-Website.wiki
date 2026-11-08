@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0029_2026-03-03_07-27-59_8c8b372_message-inbox-api-triage-ui.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0029: Add Message Inbox API Mount and Request Triage UI
 
 ## Commit Metadata

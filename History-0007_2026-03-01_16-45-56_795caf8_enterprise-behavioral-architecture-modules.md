@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0007_2026-03-01_16-45-56_795caf8_enterprise-behavioral-architecture-modules.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0007: Implement Enterprise Behavioral Architecture Modules for GarTexHub MVP
 
 ## Commit Metadata

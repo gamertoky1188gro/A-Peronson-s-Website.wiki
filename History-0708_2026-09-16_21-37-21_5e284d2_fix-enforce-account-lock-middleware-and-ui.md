@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0708_2026-09-16_21-37-21_5e284d2_fix-enforce-account-lock-middleware-and-ui.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0708 — 5e284d2
 
 | Field | Value |

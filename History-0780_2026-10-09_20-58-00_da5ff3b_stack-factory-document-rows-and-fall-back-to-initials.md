@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0780_2026-10-09_20-58-00_da5ff3b_stack-factory-document-rows-and-fall-back-to-initials.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0780 — da5ff3b
 
 | Field | Value |

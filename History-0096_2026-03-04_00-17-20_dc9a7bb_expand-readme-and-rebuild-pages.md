@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0096_2026-03-04_00-17-20_dc9a7bb_expand-readme-and-rebuild-pages.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0096: Expand README and Rebuild About/HelpCenter Pages
 
 ## Commit Metadata

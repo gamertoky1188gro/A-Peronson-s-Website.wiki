@@ -1,3 +1,5 @@
+> 📄 Mirror of `docs/user/README.md` · part of [[Site-Index]] · edit the source, not this page
+
 # GarTexHub user guide
 
 GarTexHub is a B2B sourcing marketplace for the garments and textile industry. Buyers, factories and

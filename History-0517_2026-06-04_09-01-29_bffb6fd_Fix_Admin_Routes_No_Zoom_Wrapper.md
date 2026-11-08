@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0517_2026-06-04_09-01-29_bffb6fd_Fix_Admin_Routes_No_Zoom_Wrapper.md` · part of [[Site-Index]] · edit the source, not this page
+
 ## Commit Metadata
 
 | Field        | Value                                                                                                                |

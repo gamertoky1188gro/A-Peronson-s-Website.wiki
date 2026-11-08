@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0905_2026-11-06_23-22-30_7da21f4_mobile-optimization-for-search-results.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0905 — 7da21f4
 | Field | Value |
 |-------|-------|

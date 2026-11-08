@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0434_2026-05-25_21-27-27_63a791a_add-30s-infinite-retry.md` · part of [[Site-Index]] · edit the source, not this page
+
 # 0434 — Add 30s infinite retry on disconnect for DB, Redis, OpenSearch, and WS clients
 
 **Commit:** `63a791a6626bfa4cc428faaf0a184d1fb0babdeb`

@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0196_2026-04-05_21-39-47_d5a545f_Merge_pull_request__76_from_gamertoky1188gro_codex_implement-advanced-filter-ui-.md` · part of [[Site-Index]] · edit the source, not this page
+
 ## Commit Metadata
 
 - **Hash:** d5a545f7bba1802c83a342f224f0be6e984e248f

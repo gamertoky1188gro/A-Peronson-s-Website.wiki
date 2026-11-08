@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0179_2026-04-04_20-11-18_fae91e9_Add-Premium-Gating-and-Priority-Filters.md` · part of [[Site-Index]] · edit the source, not this page
+
 ## Commit Metadata
 
 - **Hash:** fae91e9379963a5de3d4d4c27e0296de990190b3

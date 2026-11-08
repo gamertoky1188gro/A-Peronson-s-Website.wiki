@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0667_2026-09-11_19-26-24_fa74d1b_privacy-policy-ai-removal-language-rewrite.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0667 — fa74d1b
 
 | Field | Value |

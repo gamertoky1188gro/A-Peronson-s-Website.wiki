@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0650_2026-08-31_21-47-53_4f599c6_icon-component-dual-prop-support-for-svg-sizing.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0650 — 4f599c6
 
 | Field | Value |

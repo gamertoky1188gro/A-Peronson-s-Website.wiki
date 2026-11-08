@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0006_2026-03-01_16-10-28_583f613_merge-route-restoration-branch.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0006: Merge Codex Branch — Overwrite Main with Page Routes and Dashboard
 
 ## Commit Metadata

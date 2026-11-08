@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0100_2026-03-06_06-41-39_bc4870e_local-changes-assistant-websocket-signup.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0100: Local Changes — Assistant, Signup Route, WebSocket, and Data Updates
 
 ## Commit Metadata

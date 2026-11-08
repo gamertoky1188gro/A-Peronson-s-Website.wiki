@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0640_2026-08-03_23-40-16_a4d3150_simplify-architecture-mermaid-diagram.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0640 — a4d315048c00
 
 | Field | Value |

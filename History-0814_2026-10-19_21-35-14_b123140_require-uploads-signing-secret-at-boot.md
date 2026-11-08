@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0814_2026-10-19_21-35-14_b123140_require-uploads-signing-secret-at-boot.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0814 — b123140
 
 | Field | Value |

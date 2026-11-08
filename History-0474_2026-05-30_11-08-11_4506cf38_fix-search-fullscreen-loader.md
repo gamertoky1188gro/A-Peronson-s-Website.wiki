@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0474_2026-05-30_11-08-11_4506cf38_fix-search-fullscreen-loader.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0474
 
 ## Commit Metadata

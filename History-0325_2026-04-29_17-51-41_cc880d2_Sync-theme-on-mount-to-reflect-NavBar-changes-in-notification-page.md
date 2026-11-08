@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0325_2026-04-29_17-51-41_cc880d2_Sync-theme-on-mount-to-reflect-NavBar-changes-in-notification-page.md` · part of [[Site-Index]] · edit the source, not this page
+
 ## Commit Metadata
 
 - **Hash:** `cc880d2d4d309c9a91a51eb9311ab3b8912b94f6`

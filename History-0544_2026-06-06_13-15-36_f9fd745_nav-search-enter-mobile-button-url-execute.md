@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0544_2026-06-06_13-15-36_f9fd745_nav-search-enter-mobile-button-url-execute.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0544 — `f9fd7457a23c`
 
 | Field       | Value                                                                                    |

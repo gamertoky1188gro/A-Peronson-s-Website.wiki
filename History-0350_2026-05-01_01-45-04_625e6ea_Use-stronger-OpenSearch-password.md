@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0350_2026-05-01_01-45-04_625e6ea_Use-stronger-OpenSearch-password.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0350 — Use stronger OpenSearch password
 
 ## Commit Metadata

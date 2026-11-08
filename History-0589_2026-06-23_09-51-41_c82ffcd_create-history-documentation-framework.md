@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0589_2026-06-23_09-51-41_c82ffcd_create-history-documentation-framework.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0589 — `c82ffcd3d90c`
 
 | Field | Value |

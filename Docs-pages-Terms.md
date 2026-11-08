@@ -1,3 +1,5 @@
+> 📄 Mirror of `docs/pages/Terms.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Terms - Route `/terms`
 
 **Access:** Public

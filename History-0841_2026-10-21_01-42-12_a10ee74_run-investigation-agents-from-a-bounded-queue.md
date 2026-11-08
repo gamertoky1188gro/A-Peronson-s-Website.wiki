@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0841_2026-10-21_01-42-12_a10ee74_run-investigation-agents-from-a-bounded-queue.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0841 — a10ee74
 
 | Field | Value |

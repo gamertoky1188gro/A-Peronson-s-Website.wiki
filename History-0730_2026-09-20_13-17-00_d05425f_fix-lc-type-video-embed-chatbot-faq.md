@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0730_2026-09-20_13-17-00_d05425f_fix-lc-type-video-embed-chatbot-faq.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0730 — d05425f
 
 | Field | Value |

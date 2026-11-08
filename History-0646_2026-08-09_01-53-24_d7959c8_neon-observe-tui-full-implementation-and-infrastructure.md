@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0646_2026-08-09_01-53-24_d7959c8_neon-observe-tui-full-implementation-and-infrastructure.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0646 — d7959c8
 
 | Field | Value |

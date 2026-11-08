@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0821_2026-10-20_01-23-03_6c7fae3_keep-sign-failures-in-the-server-s-error-shape.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0821 — 6c7fae3
 
 | Field | Value |

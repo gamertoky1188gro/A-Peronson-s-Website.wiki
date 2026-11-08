@@ -1,3 +1,5 @@
+> 📄 Mirror of `docs/user/messaging-and-calls.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Messaging & calls
 
 ## Inbox and message requests (`/chat`)

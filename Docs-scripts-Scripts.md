@@ -1,3 +1,5 @@
+> 📄 Mirror of `docs/scripts/Scripts.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Scripts Documentation
 
 **Location:** `scripts/`

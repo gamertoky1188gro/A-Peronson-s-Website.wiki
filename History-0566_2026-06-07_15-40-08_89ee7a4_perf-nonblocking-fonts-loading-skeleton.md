@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0566_2026-06-07_15-40-08_89ee7a4_perf-nonblocking-fonts-loading-skeleton.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0566 — `89ee7a4b07bb`
 
 | Field       | Value                                                                                  |

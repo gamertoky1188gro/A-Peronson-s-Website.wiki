@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0358_2026-05-01_11-32-19_0cb483d_Fix-test-failures-and-runtime-errors.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0358 — Fix test failures and runtime errors
 
 ## Commit Metadata

@@ -1,3 +1,5 @@
+> 📄 Mirror of `docs/components/ui/BackButton.md` · part of [[Site-Index]] · edit the source, not this page
+
 # BackButton Component
 
 **Type:** UI Button Component

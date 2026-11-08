@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0827_2026-10-20_13-04-57_7e9096b_close-three-pre-flight-conflicts-in-the-portal-plan.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0827 — 7e9096b
 
 | Field | Value |

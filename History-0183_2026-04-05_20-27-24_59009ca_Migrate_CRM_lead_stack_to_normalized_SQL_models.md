@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0183_2026-04-05_20-27-24_59009ca_Migrate_CRM_lead_stack_to_normalized_SQL_models.md` · part of [[Site-Index]] · edit the source, not this page
+
 ## Commit Metadata
 
 - **Hash:** 59009cad8a2c177d48d805b8cbc194a7ba4798a9

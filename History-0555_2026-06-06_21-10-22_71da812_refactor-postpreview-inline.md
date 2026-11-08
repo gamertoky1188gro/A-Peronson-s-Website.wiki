@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0555_2026-06-06_21-10-22_71da812_refactor-postpreview-inline.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0555 — `71da812af4ff`
 
 | Field       | Value                                      |

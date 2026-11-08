@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0674_2026-09-12_13-00-50_2fd48f2_hide-search-bar-when-logged-out.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0674 — 2fd48f2
 
 | Field | Value |

@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0340_2026-05-01_00-42-47_08de293_Update-codex-transcript-viewer-submodule.md` · part of [[Site-Index]] · edit the source, not this page
+
 ## Commit Metadata
 
 - **Hash:** `08de2936dbd9b814794d095cc78203bfbf1364ad`

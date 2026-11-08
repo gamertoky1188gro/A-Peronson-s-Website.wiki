@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0888_2026-11-03_19-25-55_2d9365b_close-contract-signature-forgery-and-free-premium-upgrade-holes.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0888 — 2d9365b
 
 | Field | Value |

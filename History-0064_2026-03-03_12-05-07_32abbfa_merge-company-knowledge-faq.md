@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0064_2026-03-03_12-05-07_32abbfa_merge-company-knowledge-faq.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0064: Merge PR #34 — Company Knowledge Matching and FAQ Management UI
 
 ## Commit Metadata

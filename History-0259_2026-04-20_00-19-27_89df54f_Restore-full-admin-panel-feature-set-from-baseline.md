@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0259_2026-04-20_00-19-27_89df54f_Restore-full-admin-panel-feature-set-from-baseline.md` · part of [[Site-Index]] · edit the source, not this page
+
 ## Commit Metadata
 
 - **Hash:** 89df54fbd5c6b5858238263f8766a87e8ba0b1df

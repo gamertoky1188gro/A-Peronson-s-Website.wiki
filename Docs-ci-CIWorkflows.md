@@ -1,3 +1,5 @@
+> 📄 Mirror of `docs/ci/CIWorkflows.md` · part of [[Site-Index]] · edit the source, not this page
+
 # CI/CD Workflows
 
 **Location:** `.github/workflows/`

@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0097_2026-03-05_12-59-01_917ac13_add-footer-privacy-terms-llama-script.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0097: Add Footer, Update Privacy/Terms, and Setup Llama Script
 
 ## Commit Metadata

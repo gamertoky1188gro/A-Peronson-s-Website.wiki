@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0435_2026-05-25_21-49-32_488ca52_remove-bangladesh-description.md` · part of [[Site-Index]] · edit the source, not this page
+
 # 0435 — Remove Bangladesh-centric short_description from TexHub and system endpoints
 
 **Commit:** `488ca52a5cc49cc4291a711a6ce3b65e989a7951`

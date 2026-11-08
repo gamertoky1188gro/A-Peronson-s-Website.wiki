@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0307_2026-04-29_00-15-59_bc4ad22_Fix-TypeScript-syntax-in-FeedManagement.md` · part of [[Site-Index]] · edit the source, not this page
+
 ## Commit Metadata
 
 - **Hash:** `bc4ad22535ed7e22baf3ffc9e3e21a913917d535`

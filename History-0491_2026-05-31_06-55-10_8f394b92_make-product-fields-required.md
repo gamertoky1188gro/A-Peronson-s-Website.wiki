@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0491_2026-05-31_06-55-10_8f394b92_make-product-fields-required.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0491
 
 ## Commit Metadata

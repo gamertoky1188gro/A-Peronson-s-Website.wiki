@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0606_2026-07-21_13-40-00_5103b07_remove-leftover-debug-files.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 606 — `5103b07d0266`
 
 | Field | Value |

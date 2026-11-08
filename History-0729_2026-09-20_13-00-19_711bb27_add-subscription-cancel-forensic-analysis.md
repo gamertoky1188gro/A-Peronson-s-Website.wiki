@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0729_2026-09-20_13-00-19_711bb27_add-subscription-cancel-forensic-analysis.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0729 — 711bb27
 
 | Field | Value |

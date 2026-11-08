@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0065_2026-03-03_12-11-17_c4db736_verification-page-api-driven.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0065: Add Dedicated Verification Page with API-Driven Document Status
 
 ## Commit Metadata

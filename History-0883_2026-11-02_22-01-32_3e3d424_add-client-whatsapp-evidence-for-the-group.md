@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0883_2026-11-02_22-01-32_3e3d424_add-client-whatsapp-evidence-for-the-group.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0883 — 3e3d424
 
 | Field | Value |

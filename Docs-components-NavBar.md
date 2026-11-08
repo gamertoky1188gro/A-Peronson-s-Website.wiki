@@ -1,3 +1,5 @@
+> 📄 Mirror of `docs/components/NavBar.md` · part of [[Site-Index]] · edit the source, not this page
+
 # NavBar Component
 
 **Type:** Global Navigation Component

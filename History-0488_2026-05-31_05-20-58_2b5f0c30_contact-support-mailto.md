@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0488_2026-05-31_05-20-58_2b5f0c30_contact-support-mailto.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0488
 
 ## Commit Metadata

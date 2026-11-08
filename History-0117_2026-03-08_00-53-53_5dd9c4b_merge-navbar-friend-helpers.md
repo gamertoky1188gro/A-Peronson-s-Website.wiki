@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0117_2026-03-08_00-53-53_5dd9c4b_merge-navbar-friend-helpers.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0117: Merge — "meow" (Navbar Search + Friend Helpers)
 
 ## Commit Metadata

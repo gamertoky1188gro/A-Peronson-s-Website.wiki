@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0532_2026-06-05_18-09-22_9bb375f_Fix_Search_500s_Engine_Fallback.md` · part of [[Site-Index]] · edit the source, not this page
+
 ## Commit Metadata
 
 | Field        | Value                                                                    |

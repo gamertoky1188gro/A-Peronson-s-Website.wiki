@@ -1,3 +1,5 @@
+> 📄 Mirror of `docs/config/ESLintConfig.md` · part of [[Site-Index]] · edit the source, not this page
+
 # ESLint Configuration
 
 **File:** `eslint.config.js`

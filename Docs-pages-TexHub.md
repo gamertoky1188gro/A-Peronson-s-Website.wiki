@@ -1,3 +1,5 @@
+> 📄 Mirror of `docs/pages/TexHub.md` · part of [[Site-Index]] · edit the source, not this page
+
 # TexHub - Route `/`
 
 **Access:** Public

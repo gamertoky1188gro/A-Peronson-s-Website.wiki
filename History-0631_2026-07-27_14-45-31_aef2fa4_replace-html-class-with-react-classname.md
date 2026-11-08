@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0631_2026-07-27_14-45-31_aef2fa4_replace-html-class-with-react-classname.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0631 — aef2fa4a46d5
 
 | Field | Value |

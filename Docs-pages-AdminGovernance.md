@@ -1,3 +1,5 @@
+> 📄 Mirror of `docs/pages/AdminGovernance.md` · part of [[Site-Index]] · edit the source, not this page
+
 # AdminGovernance - Route `/admin/governance`
 
 **Access:** Protected - Admin roles only

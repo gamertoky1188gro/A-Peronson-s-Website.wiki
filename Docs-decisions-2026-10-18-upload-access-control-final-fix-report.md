@@ -1,3 +1,5 @@
+> 📄 Mirror of `docs/decisions/2026-10-18-upload-access-control-final-fix-report.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Final fix wave — upload access control (2026-10-18)
 
 Branch: `feat/upload-access-control`

@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0831_2026-10-20_19-14-46_76d4073_drop-the-unrunnable-ci-spike-job-and-gate-agent-permissions.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0831 — 76d4073
 
 | Field | Value |

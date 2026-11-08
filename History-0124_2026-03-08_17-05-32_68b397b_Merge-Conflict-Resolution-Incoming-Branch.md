@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0124_2026-03-08_17-05-32_68b397b_Merge-Conflict-Resolution-Incoming-Branch.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0124: Resolve Merge Conflict — Incoming Branch Version
 
 ## Commit Metadata

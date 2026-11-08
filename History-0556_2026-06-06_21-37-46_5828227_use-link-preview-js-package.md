@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0556_2026-06-06_21-37-46_5828227_use-link-preview-js-package.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0556 — `5828227e3344`
 
 | Field       | Value                                      |

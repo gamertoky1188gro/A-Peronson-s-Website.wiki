@@ -1,3 +1,5 @@
+> 📄 Mirror of `docs/components/FloatingAssistant.md` · part of [[Site-Index]] · edit the source, not this page
+
 # FloatingAssistant Component
 
 **Type:** Global AI Assistant Component

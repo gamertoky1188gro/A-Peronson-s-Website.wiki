@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0249_2026-04-18_13-22-34_9b0c589_Add-feed-posts-management-with-CRUD-operations-and-markdown-support.md` · part of [[Site-Index]] · edit the source, not this page
+
 ## Commit Metadata
 
 - **Hash:** 9b0c589fbb4b2288eaff5218173d6a89e9805f57

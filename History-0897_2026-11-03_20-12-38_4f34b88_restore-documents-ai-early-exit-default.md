@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0897_2026-11-03_20-12-38_4f34b88_restore-documents-ai-early-exit-default.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0897 — 4f34b88
 | Field | Value |
 |-------|-------|

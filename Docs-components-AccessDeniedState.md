@@ -1,3 +1,5 @@
+> 📄 Mirror of `docs/components/AccessDeniedState.md` · part of [[Site-Index]] · edit the source, not this page
+
 # AccessDeniedState Component
 
 **Type:** Access Denied UI Component

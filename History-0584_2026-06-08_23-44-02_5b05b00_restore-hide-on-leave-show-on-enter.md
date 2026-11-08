@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0584_2026-06-08_23-44-02_5b05b00_restore-hide-on-leave-show-on-enter.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0584 — `5b05b005c785`
 
 | Field       | Value                                               |

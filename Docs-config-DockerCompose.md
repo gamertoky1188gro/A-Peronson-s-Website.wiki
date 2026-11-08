@@ -1,3 +1,5 @@
+> 📄 Mirror of `docs/config/DockerCompose.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Docker Compose Configuration
 
 **File:** `docker-compose.yml`

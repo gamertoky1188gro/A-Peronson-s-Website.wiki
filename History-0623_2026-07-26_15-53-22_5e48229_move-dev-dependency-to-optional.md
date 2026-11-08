@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0623_2026-07-26_15-53-22_5e48229_move-dev-dependency-to-optional.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0623 — 5e48229d5cfb
 
 | Field | Value |

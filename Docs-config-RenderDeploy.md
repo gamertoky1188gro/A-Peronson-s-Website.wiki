@@ -1,3 +1,5 @@
+> 📄 Mirror of `docs/config/RenderDeploy.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Render Deployment Configuration
 
 **File:** `render.yaml`

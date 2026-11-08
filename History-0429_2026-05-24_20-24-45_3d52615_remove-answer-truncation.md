@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0429_2026-05-24_20-24-45_3d52615_remove-answer-truncation.md` · part of [[Site-Index]] · edit the source, not this page
+
 # 0429 — remove MAX_AI_ANSWER_CHARS truncation
 
 **Commit:** `3d52615d73f85a0691340ca82f0a528bda18d412`

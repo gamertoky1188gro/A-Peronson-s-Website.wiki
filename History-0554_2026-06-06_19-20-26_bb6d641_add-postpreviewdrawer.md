@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0554_2026-06-06_19-20-26_bb6d641_add-postpreviewdrawer.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0554 — `bb6d641c0023`
 
 | Field       | Value                                      |

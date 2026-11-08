@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0356_2026-05-01_02-14-01_c70727d_Add-single-node-discovery-for-OpenSearch.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0356 — Add single-node discovery for OpenSearch
 
 ## Commit Metadata

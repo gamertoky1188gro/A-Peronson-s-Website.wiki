@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0359_2026-05-01_11-48-32_d658aa4_Fix-Liquid-syntax-errors-in-documentation.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0359 — Fix Liquid syntax errors in documentation
 
 ## Commit Metadata

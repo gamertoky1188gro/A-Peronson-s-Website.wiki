@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0471_2026-05-30_09-25-37_04186069_fix-mainfeed-triple-loader.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0471
 
 ## Commit Metadata

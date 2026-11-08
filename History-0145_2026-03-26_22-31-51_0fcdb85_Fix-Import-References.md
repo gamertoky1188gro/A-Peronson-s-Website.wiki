@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0145_2026-03-26_22-31-51_0fcdb85_Fix-Import-References.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0145: Fix Import References and AdminPanel Cleanup
 
 ## Commit Metadata

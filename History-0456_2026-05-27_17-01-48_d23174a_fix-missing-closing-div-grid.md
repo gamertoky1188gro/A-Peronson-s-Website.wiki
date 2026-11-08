@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0456_2026-05-27_17-01-48_d23174a_fix-missing-closing-div-grid.md` · part of [[Site-Index]] · edit the source, not this page
+
 # 0456 — fix: add missing closing div for main grid wrapper
 
 **Commit:** `d23174a337856512761d1329b18457315690a32b`

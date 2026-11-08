@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0842_2026-10-21_01-47-41_48fb5b2_render-support-case-reports-as-markdown.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0842 — 48fb5b2
 
 | Field | Value |

@@ -1,3 +1,5 @@
+> 📄 Mirror of `docs/rollout/2026-10-18-upload-access-control-rollout.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Rollout note - upload access control (2026-10-18)
 
 Branch: `feat/upload-access-control`. Migration-free: no Prisma schema change and no

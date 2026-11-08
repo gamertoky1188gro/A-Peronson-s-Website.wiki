@@ -1,3 +1,5 @@
+> 📄 Mirror of `docs/pages/VerificationPage.md` · part of [[Site-Index]] · edit the source, not this page
+
 # VerificationPage - Route `/verification`
 
 **Access:** Protected (Login required). **Roles:** buyer, buying_house, factory, owner, admin, agent

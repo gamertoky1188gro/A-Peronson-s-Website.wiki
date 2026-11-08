@@ -1,3 +1,5 @@
+> 📄 Mirror of `docs/server/Coupon.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Coupon Management
 
 This doc is generated from source snapshots with `path:line` references.

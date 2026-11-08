@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0501_2026-06-02_00-02-55_7cb307d_Fix_ContractVault_ScrollReveal_Nesting.md` · part of [[Site-Index]] · edit the source, not this page
+
 ## Commit Metadata
 
 | Field        | Value                                                              |

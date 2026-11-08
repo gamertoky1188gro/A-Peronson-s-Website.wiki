@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0318_2026-04-29_10-54-37_ad1246e_Fix-input-focus-loss-remove-onFocus-handler-that-causes-re-render.md` · part of [[Site-Index]] · edit the source, not this page
+
 ## Commit Metadata
 
 - **Hash:** `ad1246e29dc065d87ccc6112b562c31af1989846`

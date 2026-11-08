@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0853_2026-10-21_02-52-07_fac05f2_add-the-case-stream-endpoint-and-evidence-ownership-checks.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0853 — fac05f2
 
 | Field | Value |

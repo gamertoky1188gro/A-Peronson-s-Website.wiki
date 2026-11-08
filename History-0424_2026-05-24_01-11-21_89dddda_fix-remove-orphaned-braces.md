@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0424_2026-05-24_01-11-21_89dddda_fix-remove-orphaned-braces.md` · part of [[Site-Index]] · edit the source, not this page
+
 # 0424 — fix: remove orphaned closing braces causing syntax error
 
 **Commit:** `89dddda545cc9b50e5d018112e00708fe12accf2`

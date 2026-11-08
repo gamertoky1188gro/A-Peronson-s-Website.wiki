@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0063_2026-03-03_12-04-40_255a25c_company-knowledge-faq-management.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0063: Add Company Knowledge Matching and FAQ Management UI
 
 ## Commit Metadata

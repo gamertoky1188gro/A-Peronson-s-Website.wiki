@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0285_2026-04-24_20-09-52_a258eb3_Sidebar_fixed_position.md` · part of [[Site-Index]] · edit the source, not this page
+
 ## Commit Metadata
 
 - **Hash:** `a258eb3de779f98fc9cf73fd5e114838810e836e`

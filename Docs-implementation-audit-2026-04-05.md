@@ -1,3 +1,5 @@
+> 📄 Mirror of `docs/implementation-audit-2026-04-05.md` · part of [[Site-Index]] · edit the source, not this page
+
 # GartexHub Implementation Audit (as of 2026-04-05)
 
 ## Scope checked

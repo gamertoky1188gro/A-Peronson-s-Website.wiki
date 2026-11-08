@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0399_2026-05-22_18-40-23_9dc4cfc_fix-allow-Google-Fonts-CSP.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0399 — `9dc4cfc5aaa`
 
 | Field       | Value                                                   |

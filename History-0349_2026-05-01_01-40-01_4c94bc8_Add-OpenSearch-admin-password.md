@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0349_2026-05-01_01-40-01_4c94bc8_Add-OpenSearch-admin-password.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0349 — Add OpenSearch admin password
 
 ## Commit Metadata

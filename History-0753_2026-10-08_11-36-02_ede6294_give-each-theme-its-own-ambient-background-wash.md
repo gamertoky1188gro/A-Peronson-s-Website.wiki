@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0753_2026-10-08_11-36-02_ede6294_give-each-theme-its-own-ambient-background-wash.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0753 — ede6294
 
 | Field | Value |

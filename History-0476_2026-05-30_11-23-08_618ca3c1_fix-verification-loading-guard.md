@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0476_2026-05-30_11-23-08_618ca3c1_fix-verification-loading-guard.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0476
 
 ## Commit Metadata

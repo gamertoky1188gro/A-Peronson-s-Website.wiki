@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0803_2026-10-19_14-20-39_dfacb2c_sign-private-file-urls-in-the-client.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0803 — dfacb2c
 
 | Field | Value |

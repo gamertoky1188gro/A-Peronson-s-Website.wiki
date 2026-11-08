@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0025_2026-03-02_11-06-30_2fc615e_merge-token-auth-secure-feed.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0025: Merge Token-Based Auth and Secure Feed Loading
 
 ## Commit Metadata

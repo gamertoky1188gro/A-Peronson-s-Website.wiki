@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0409_2026-05-22_21-38-52_8bfe21a_refactor-opencode-serve-subprocess.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0409 — `8bfe21a28ac`
 
 | Field       | Value                                                            |

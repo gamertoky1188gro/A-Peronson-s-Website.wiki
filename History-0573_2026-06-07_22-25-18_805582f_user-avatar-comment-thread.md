@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0573_2026-06-07_22-25-18_805582f_user-avatar-comment-thread.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0573 — `805582f59b84`
 
 | Field       | Value                                                          |

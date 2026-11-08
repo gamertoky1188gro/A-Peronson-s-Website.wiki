@@ -1,3 +1,5 @@
+> 📄 Mirror of `docs/server/Industry.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Industry Data
 
 This doc is generated from source snapshots with `path:line` references.

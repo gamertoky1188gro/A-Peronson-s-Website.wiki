@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0591_2026-06-23_22-25-09_7b2ce92_add-history-pdf-split-files.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0591 — `7b2ce92a7464`
 
 | Field | Value |

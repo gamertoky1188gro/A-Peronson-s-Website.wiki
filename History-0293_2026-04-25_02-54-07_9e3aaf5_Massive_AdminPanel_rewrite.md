@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0293_2026-04-25_02-54-07_9e3aaf5_Massive_AdminPanel_rewrite.md` · part of [[Site-Index]] · edit the source, not this page
+
 ## Commit Metadata
 
 - **Hash:** `9e3aaf5d09b1a1671cef9c5fa1f6e356e11afb8c`

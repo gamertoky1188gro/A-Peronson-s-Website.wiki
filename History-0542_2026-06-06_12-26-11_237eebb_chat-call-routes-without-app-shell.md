@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0542_2026-06-06_12-26-11_237eebb_chat-call-routes-without-app-shell.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0542 — `237eebb52c67`
 
 | Field       | Value                                                                      |

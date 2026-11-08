@@ -1,3 +1,5 @@
+> 📄 Mirror of `docs/decisions/2026-10-18-upload-access-control-decisions.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Decision ledger - upload access control (2026-10-18)
 
 > Copied verbatim from the working-tree ledger at

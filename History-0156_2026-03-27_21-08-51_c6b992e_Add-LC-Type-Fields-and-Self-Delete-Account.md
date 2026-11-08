@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0156_2026-03-27_21-08-51_c6b992e_Add-LC-Type-Fields-and-Self-Delete-Account.md` · part of [[Site-Index]] · edit the source, not this page
+
 ## Commit Metadata
 
 - **Hash:** c6b992e9a1bd4d43a2a68114bc3f987ad7ec254c

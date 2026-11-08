@@ -1,3 +1,5 @@
+> 📄 Mirror of `docs/pages/SupportReports.md` · part of [[Site-Index]] · edit the source, not this page
+
 # SupportReports - Route `/support`
 
 **Access:** Protected - All roles

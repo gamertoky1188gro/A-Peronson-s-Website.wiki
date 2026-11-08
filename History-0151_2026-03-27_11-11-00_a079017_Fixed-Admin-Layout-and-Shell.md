@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0151_2026-03-27_11-11-00_a079017_Fixed-Admin-Layout-and-Shell.md` · part of [[Site-Index]] · edit the source, not this page
+
 ## Commit Metadata
 
 - **Hash:** a079017ff9a110b28c5fc3b6dca9c6308d55050c

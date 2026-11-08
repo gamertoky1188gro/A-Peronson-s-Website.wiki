@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0485_2026-05-30_16-47-58_a3863e91_meow-build-artifacts.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0485
 
 ## Commit Metadata

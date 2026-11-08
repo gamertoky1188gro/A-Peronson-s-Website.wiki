@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0889_2026-11-03_19-28-30_02d07a5_restrict-contract-signing-to-each-party-s-own-side.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0889 — 02d07a5
 
 | Field | Value |

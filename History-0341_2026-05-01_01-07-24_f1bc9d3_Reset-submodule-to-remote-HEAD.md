@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0341_2026-05-01_01-07-24_f1bc9d3_Reset-submodule-to-remote-HEAD.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0341 — Reset submodule to remote HEAD
 
 ## Commit Metadata

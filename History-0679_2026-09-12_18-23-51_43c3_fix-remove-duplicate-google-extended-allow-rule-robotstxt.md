@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0679_2026-09-12_18-23-51_43c3_fix-remove-duplicate-google-extended-allow-rule-robotstxt.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 679 — 43c3bc2
 
 | Field | Value |

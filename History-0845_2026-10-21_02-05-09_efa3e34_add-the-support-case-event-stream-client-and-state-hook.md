@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0845_2026-10-21_02-05-09_efa3e34_add-the-support-case-event-stream-client-and-state-hook.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0845 — efa3e34
 
 | Field | Value |

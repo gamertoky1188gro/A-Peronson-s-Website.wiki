@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0592_2026-07-12_15-51-18_9c670b2_update-test-print-statement.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0592 — `9c670b29268f`
 
 | Field | Value |

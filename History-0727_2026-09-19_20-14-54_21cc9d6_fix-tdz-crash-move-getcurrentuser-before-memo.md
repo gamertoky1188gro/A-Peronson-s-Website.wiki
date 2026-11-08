@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0727_2026-09-19_20-14-54_21cc9d6_fix-tdz-crash-move-getcurrentuser-before-memo.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0727 — 21cc9d6
 
 | Field | Value |

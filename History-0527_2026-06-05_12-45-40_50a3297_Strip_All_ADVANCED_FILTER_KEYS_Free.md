@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0527_2026-06-05_12-45-40_50a3297_Strip_All_ADVANCED_FILTER_KEYS_Free.md` · part of [[Site-Index]] · edit the source, not this page
+
 ## Commit Metadata
 
 | Field        | Value                                                            |

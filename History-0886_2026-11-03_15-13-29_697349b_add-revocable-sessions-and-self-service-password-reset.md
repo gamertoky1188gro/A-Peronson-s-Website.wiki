@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0886_2026-11-03_15-13-29_697349b_add-revocable-sessions-and-self-service-password-reset.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0886 — 697349b
 
 | Field | Value |

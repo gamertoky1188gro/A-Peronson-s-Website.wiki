@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0682_2026-09-12_19-08-22_55ee_feat-migrate-all-47-images-to-lazyimage-seo-cls.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 682 — 55ee688
 
 | Field | Value |

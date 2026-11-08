@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0056_2026-03-03_11-07-05_b82a083_merge-override-main.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0056: Merge Branch Override Main with Codex Changes
 
 ## Commit Metadata

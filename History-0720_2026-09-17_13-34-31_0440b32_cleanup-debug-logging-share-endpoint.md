@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0720_2026-09-17_13-34-31_0440b32_cleanup-debug-logging-share-endpoint.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0720 — 0440b32
 
 | Field | Value |

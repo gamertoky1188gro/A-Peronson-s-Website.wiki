@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0736_2026-10-05_13-58-13_1d4a4a6_render-uploaded-profile-covers-with-random-wallpaper-fallback.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0736 — 1d4a4a6
 
 | Field | Value |

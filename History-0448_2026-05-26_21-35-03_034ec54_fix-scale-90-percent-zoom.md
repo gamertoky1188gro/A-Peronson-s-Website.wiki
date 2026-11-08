@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0448_2026-05-26_21-35-03_034ec54_fix-scale-90-percent-zoom.md` · part of [[Site-Index]] · edit the source, not this page
+
 # 0448 — fix: scale entire page to 90% using zoom
 
 **Commit:** `034ec54389aca2e8af53a16508fd8384987a0f12`

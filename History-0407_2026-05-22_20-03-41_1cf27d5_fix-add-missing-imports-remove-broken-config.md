@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0407_2026-05-22_20-03-41_1cf27d5_fix-add-missing-imports-remove-broken-config.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0407 — `1cf27d52544`
 
 | Field       | Value                                                                      |

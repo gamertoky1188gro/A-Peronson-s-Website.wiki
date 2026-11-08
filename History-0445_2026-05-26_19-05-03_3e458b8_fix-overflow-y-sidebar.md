@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0445_2026-05-26_19-05-03_3e458b8_fix-overflow-y-sidebar.md` · part of [[Site-Index]] · edit the source, not this page
+
 # 0445 — fix: add overflow-y-auto to sidebar to prevent content spilling into footer
 
 **Commit:** `3e458b86d203841b11e35571f5bea48b98e671ac`

@@ -1,3 +1,5 @@
+> 📄 Mirror of `docs/components/profile/CrmSummaryPanel.md` · part of [[Site-Index]] · edit the source, not this page
+
 # CrmSummaryPanel Component
 
 **Type:** Profile CRM Panel

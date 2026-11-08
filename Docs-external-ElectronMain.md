@@ -1,3 +1,5 @@
+> 📄 Mirror of `docs/external/ElectronMain.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Electron Desktop App
 
 **File:** `electron/main.cjs`

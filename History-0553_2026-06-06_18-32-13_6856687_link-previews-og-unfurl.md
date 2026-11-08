@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0553_2026-06-06_18-32-13_6856687_link-previews-og-unfurl.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0553 — `68566873fd1a`
 
 | Field       | Value                                                   |

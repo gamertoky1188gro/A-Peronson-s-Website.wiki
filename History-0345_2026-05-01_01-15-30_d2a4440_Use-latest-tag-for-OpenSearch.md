@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0345_2026-05-01_01-15-30_d2a4440_Use-latest-tag-for-OpenSearch.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0345 — Use latest tag for OpenSearch
 
 ## Commit Metadata

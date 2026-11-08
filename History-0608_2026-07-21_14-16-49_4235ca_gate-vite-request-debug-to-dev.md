@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0608_2026-07-21_14-16-49_4235ca_gate-vite-request-debug-to-dev.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0608 — `4235cafad726`
 
 | Field | Value |

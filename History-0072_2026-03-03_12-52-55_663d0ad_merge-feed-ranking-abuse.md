@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0072_2026-03-03_12-52-55_663d0ad_merge-feed-ranking-abuse.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0072: Merge PR #38 — Feed Ranking Age Boost and Abuse Signals
 
 ## Commit Metadata

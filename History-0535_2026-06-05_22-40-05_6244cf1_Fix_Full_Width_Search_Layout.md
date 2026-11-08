@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0535_2026-06-05_22-40-05_6244cf1_Fix_Full_Width_Search_Layout.md` · part of [[Site-Index]] · edit the source, not this page
+
 ## Commit Metadata
 
 | Field        | Value                                      |

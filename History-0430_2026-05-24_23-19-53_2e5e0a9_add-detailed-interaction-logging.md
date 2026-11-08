@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0430_2026-05-24_23-19-53_2e5e0a9_add-detailed-interaction-logging.md` · part of [[Site-Index]] · edit the source, not this page
+
 # 0430 — add detailed assistant interaction logging
 
 **Commit:** `2e5e0a939fa59a68e5ee2d8c6d7e3254d395dec2`

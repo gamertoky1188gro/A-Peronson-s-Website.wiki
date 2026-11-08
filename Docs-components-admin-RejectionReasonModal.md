@@ -1,3 +1,5 @@
+> 📄 Mirror of `docs/components/admin/RejectionReasonModal.md` · part of [[Site-Index]] · edit the source, not this page
+
 # RejectionReasonModal Component
 
 **Type:** Admin Modal Component

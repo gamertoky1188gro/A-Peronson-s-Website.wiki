@@ -1,3 +1,5 @@
+> 📄 Mirror of `docs/GarTexHub-Documentation.md` · part of [[Site-Index]] · edit the source, not this page
+
 # GarTexHub Documentation Summary
 
 Date: 2026-03-23

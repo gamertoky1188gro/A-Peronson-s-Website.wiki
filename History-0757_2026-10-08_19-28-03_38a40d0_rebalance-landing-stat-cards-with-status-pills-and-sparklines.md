@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0757_2026-10-08_19-28-03_38a40d0_rebalance-landing-stat-cards-with-status-pills-and-sparklines.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0757 — 38a40d0
 
 | Field | Value |

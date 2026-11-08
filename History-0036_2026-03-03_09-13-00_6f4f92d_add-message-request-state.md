@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0036_2026-03-03_09-13-00_6f4f92d_add-message-request-state.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0036: Add Persisted Message Request State and Moderation APIs
 
 ## Commit Metadata

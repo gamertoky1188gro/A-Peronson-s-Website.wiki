@@ -1,3 +1,5 @@
+> 📄 Mirror of `docs/developer/security.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Security
 
 ## Authentication

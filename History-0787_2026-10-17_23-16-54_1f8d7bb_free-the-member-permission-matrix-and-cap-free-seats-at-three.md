@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0787_2026-10-17_23-16-54_1f8d7bb_free-the-member-permission-matrix-and-cap-free-seats-at-three.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0787 — 1f8d7bb
 
 | Field | Value |

@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0661_2026-09-11_17-19-34_e772eb6_enable-content-mode-toggle.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0661 — e772eb6
 
 | Field | Value |

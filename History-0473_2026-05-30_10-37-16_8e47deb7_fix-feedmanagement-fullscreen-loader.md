@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0473_2026-05-30_10-37-16_8e47deb7_fix-feedmanagement-fullscreen-loader.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0473
 
 ## Commit Metadata

@@ -1,3 +1,5 @@
+> 📄 Mirror of `docs/frontend/Lib.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Frontend Lib Documentation
 
 **Location:** `src/lib/`

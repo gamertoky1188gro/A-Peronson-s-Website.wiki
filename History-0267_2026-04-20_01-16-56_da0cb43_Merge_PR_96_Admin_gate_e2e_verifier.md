@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0267_2026-04-20_01-16-56_da0cb43_Merge_PR_96_Admin_gate_e2e_verifier.md` · part of [[Site-Index]] · edit the source, not this page
+
 ## Commit Metadata
 
 - **Hash:** `da0cb43ae701c07d91e576839e65621928087640`

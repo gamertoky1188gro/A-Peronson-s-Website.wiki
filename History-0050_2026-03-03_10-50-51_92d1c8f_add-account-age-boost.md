@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0050_2026-03-03_10-50-51_92d1c8f_add-account-age-boost.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0050: Add Account-Age Boost Ranking with Abuse Safeguards
 
 ## Commit Metadata

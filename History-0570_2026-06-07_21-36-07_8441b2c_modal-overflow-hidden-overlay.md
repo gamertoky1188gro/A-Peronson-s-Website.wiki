@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0570_2026-06-07_21-36-07_8441b2c_modal-overflow-hidden-overlay.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0570 — `8441b2cff71b`
 
 | Field       | Value                                                                                        |

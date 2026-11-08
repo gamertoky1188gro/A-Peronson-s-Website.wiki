@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0035_2026-03-03_08-44-16_fca8ac1_add-video-moderation.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0035: Add Video Gallery Moderation States and Hide Unapproved Media
 
 ## Commit Metadata

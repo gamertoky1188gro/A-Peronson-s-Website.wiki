@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0541_2026-06-06_12-10-23_9e89027_enable-sourcemap-in-vite-build-config.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0541 — `9e89027dd2c`
 
 | Field       | Value                                        |

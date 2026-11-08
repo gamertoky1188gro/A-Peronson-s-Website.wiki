@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0846_2026-10-21_02-14-45_3b1f7b8_deliver-investigation-reports-and-record-the-real-outcome.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0846 — 3b1f7b8
 
 | Field | Value |

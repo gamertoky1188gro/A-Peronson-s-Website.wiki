@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0788_2026-10-18_22-41-56_c993506_refresh-the-codebase-atlas.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0788 — c993506
 
 | Field | Value |

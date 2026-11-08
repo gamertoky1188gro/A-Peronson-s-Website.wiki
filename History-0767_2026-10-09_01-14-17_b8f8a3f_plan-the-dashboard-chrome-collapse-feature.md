@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0767_2026-10-09_01-14-17_b8f8a3f_plan-the-dashboard-chrome-collapse-feature.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0767 — b8f8a3f
 
 | Field | Value |

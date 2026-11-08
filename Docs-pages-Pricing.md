@@ -1,3 +1,5 @@
+> 📄 Mirror of `docs/pages/Pricing.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Pricing - Route `/pricing`
 
 **Access:** Public

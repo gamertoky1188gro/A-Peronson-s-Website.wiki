@@ -1,3 +1,5 @@
+> 📄 Mirror of `docs/pages/HelpCenter.md` · part of [[Site-Index]] · edit the source, not this page
+
 # HelpCenter - Route `/help`
 
 **Access:** Public

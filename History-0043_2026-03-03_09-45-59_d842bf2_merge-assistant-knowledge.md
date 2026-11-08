@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0043_2026-03-03_09-45-59_d842bf2_merge-assistant-knowledge.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0043: Merge pull request #24 — Add Assistant Knowledge
 
 ## Commit Metadata

@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0031_2026-03-03_07-39-44_64fe389_connect-dashboards-to-analytics-api.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0031: Connect Dashboards to Analytics API
 
 ## Commit Metadata

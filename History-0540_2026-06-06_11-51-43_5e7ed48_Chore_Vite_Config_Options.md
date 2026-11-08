@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0540_2026-06-06_11-51-43_5e7ed48_Chore_Vite_Config_Options.md` · part of [[Site-Index]] · edit the source, not this page
+
 ## Commit Metadata
 
 | Field        | Value                                                                                  |

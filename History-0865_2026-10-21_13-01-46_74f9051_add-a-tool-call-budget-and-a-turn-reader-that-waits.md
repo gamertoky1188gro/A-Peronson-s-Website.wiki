@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0865_2026-10-21_13-01-46_74f9051_add-a-tool-call-budget-and-a-turn-reader-that-waits.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0865 — 74f9051
 
 | Field | Value |

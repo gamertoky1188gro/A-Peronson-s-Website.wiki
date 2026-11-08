@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0587_2026-06-09_01-09-12_7ecc56e_js-opacity-cursor-elements-documentelement.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0587 — `7ecc56e5c02b`
 
 | Field       | Value                                                                                                             |

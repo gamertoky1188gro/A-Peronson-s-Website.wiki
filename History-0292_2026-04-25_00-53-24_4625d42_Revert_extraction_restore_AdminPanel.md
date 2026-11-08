@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0292_2026-04-25_00-53-24_4625d42_Revert_extraction_restore_AdminPanel.md` · part of [[Site-Index]] · edit the source, not this page
+
 ## Commit Metadata
 
 - **Hash:** `4625d42da75ad6185f9850a64bc4e406e31364fe`

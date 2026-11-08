@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0152_2026-03-27_12-42-24_9ec8f0b_Admin-Shell-CSS-and-Recharts-Integration.md` · part of [[Site-Index]] · edit the source, not this page
+
 ## Commit Metadata
 
 - **Hash:** 9ec8f0b1a30efa756bbfd323276744ccc9041311

@@ -1,3 +1,5 @@
+> 📄 Mirror of `docs/decisions/2026-10-20-ai-support-investigation-portal-decisions.md` · part of [[Site-Index]] · edit the source, not this page
+
 # AI Support Investigation Portal - decision ledger
 
 Branch: `feat/support-investigation-portal`

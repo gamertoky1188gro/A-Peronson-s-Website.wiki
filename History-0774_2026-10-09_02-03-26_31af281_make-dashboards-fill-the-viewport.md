@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0774_2026-10-09_02-03-26_31af281_make-dashboards-fill-the-viewport.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0774 — 31af281
 
 | Field | Value |

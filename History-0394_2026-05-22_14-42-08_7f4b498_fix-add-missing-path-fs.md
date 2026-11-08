@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0394_2026-05-22_14-42-08_7f4b498_fix-add-missing-path-fs.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0394 — `7f4b4987c57`
 
 | Field       | Value                                             |

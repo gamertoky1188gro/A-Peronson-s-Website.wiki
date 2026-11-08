@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0353_2026-05-01_01-58-24_ddfe2d5_Fix-OpenSearch-password-validation.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0353 — Fix OpenSearch password validation
 
 ## Commit Metadata

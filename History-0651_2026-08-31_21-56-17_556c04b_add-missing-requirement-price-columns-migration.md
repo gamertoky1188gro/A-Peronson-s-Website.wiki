@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0651_2026-08-31_21-56-17_556c04b_add-missing-requirement-price-columns-migration.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0651 — 556c04b
 
 | Field | Value |

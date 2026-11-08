@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0404_2026-05-22_19-42-30_847f2df_fix-opencode-debug-logging.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0404 — `847f2df5a67`
 
 | Field       | Value                                                             |

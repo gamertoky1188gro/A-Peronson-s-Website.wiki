@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0568_2026-06-07_20-12-39_ffea1d7_post-detail-modal-post-comments-tabs.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0568 — `ffea1d71efd0`
 
 | Field       | Value                                                            |

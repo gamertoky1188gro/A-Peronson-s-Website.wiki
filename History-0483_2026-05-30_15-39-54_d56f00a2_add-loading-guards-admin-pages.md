@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0483_2026-05-30_15-39-54_d56f00a2_add-loading-guards-admin-pages.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0483
 
 ## Commit Metadata

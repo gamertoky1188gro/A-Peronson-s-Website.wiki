@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0026_2026-03-03_05-55-54_d210405_enhance-verification-buyer-regions-credibility.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0026: Enhance Verification Requirements with Buyer Regions and Credibility
 
 ## Commit Metadata

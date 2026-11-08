@@ -1,3 +1,5 @@
+> 📄 Mirror of `docs/components/chat/MarkdownMessage.md` · part of [[Site-Index]] · edit the source, not this page
+
 # MarkdownMessage Component
 
 **Type:** Chat Message Renderer

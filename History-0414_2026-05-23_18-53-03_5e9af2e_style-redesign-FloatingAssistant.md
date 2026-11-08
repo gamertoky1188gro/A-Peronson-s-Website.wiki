@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0414_2026-05-23_18-53-03_5e9af2e_style-redesign-FloatingAssistant.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0414 — `5e9af2e2c85`
 
 | Field       | Value                                                                                          |

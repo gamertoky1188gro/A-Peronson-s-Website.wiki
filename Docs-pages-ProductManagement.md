@@ -1,3 +1,5 @@
+> 📄 Mirror of `docs/pages/ProductManagement.md` · part of [[Site-Index]] · edit the source, not this page
+
 # ProductManagement - Complete Page Specification (Manual)
 
 ## Page Title & Description

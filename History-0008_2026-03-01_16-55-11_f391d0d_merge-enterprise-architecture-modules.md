@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0008_2026-03-01_16-55-11_f391d0d_merge-enterprise-architecture-modules.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0008: Merge Enterprise Architecture Modules into Main
 
 ## Commit Metadata

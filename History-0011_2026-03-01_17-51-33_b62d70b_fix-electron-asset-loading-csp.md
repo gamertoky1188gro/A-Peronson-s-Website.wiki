@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0011_2026-03-01_17-51-33_b62d70b_fix-electron-asset-loading-csp.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0011: Fix Electron Asset Loading and Add CSP for Desktop Runtime
 
 ## Commit Metadata

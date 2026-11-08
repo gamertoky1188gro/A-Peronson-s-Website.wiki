@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0460_2026-05-27_23-06-35_ca87f87_refactor-member-management-prisma.md` · part of [[Site-Index]] · edit the source, not this page
+
 # 0460 — refactor: migrate member management to Prisma/PostgreSQL + apply new visual system
 
 **Commit:** `ca87f872b36fdbcd5ad8a56421c6a3309e7844f3`

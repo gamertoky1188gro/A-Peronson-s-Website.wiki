@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0524_2026-06-05_11-46-40_dc8606c_Fix_Search_Auth_Use_getToken.md` · part of [[Site-Index]] · edit the source, not this page
+
 ## Commit Metadata
 
 | Field        | Value                                                                            |

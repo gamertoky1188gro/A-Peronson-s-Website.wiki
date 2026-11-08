@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0415_2026-05-23_19-22-09_1217ae4_refactor-opencode-SDK-find-text.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0415 — `1217ae4dea9`
 
 | Field       | Value                                                            |

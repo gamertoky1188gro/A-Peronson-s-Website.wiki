@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0403_2026-05-22_19-31-07_8bd230c_fix-capture-opencode-stderr.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0403 — `8bd230c1ecc`
 
 | Field       | Value                                                      |

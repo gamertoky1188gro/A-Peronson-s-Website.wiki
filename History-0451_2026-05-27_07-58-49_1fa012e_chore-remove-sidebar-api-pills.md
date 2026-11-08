@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0451_2026-05-27_07-58-49_1fa012e_chore-remove-sidebar-api-pills.md` · part of [[Site-Index]] · edit the source, not this page
+
 # 0451 — chore: remove sidebar sections, api pills, fix theme sync
 
 **Commit:** `1fa012e17be07b4961d1817e31b5c93cbcc72ba9`

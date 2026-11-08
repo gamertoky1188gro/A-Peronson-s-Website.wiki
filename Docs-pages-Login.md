@@ -1,3 +1,5 @@
+> 📄 Mirror of `docs/pages/Login.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Login - Route `/login`
 
 **Access:** Public

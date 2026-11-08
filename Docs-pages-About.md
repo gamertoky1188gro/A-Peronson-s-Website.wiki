@@ -1,3 +1,5 @@
+> 📄 Mirror of `docs/pages/About.md` · part of [[Site-Index]] · edit the source, not this page
+
 # About - Route `/about`
 
 **Access:** Public

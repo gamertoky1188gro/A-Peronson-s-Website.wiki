@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0185_2026-04-05_20-38-57_4a64668_Add_analytics_governance_sanitization_and_audit_logging.md` · part of [[Site-Index]] · edit the source, not this page
+
 ## Commit Metadata
 
 - **Hash:** 4a64668efabc69b08a544e74992dd1d8677e01e7

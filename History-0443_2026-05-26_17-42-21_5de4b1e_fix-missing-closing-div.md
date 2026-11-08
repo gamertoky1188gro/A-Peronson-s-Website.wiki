@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0443_2026-05-26_17-42-21_5de4b1e_fix-missing-closing-div.md` · part of [[Site-Index]] · edit the source, not this page
+
 # 0443 — fix: add missing closing div tag in AgentDashboard
 
 **Commit:** `5de4b1e1c00b132ca08a3ca139b3bc1e173e9a29`

@@ -1,3 +1,5 @@
+> 📄 Mirror of `docs/rollout/2026-10-20-support-attachment-migration.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Rollout note — support attachment migration (2026-10-20)
 
 Branch: `feat/ws1-case-api`. Migration-free on the database side: no Prisma schema

@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0560_2026-06-06_22-39-18_bec143d_add-map-mime-type-sourcemaps.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0560 — `bec143d8e55a`
 
 | Field       | Value                                      |

@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0201_2026-04-05_22-21-32_087fa78_Implement_normalized_FX_pricing_pipeline_and_stale-rate_telemetry.md` · part of [[Site-Index]] · edit the source, not this page
+
 ## Commit Metadata
 
 - **Hash:** 087fa7841c27fe619be75046a0ec0a06f63a86eb

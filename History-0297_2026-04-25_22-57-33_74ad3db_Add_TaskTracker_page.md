@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0297_2026-04-25_22-57-33_74ad3db_Add_TaskTracker_page.md` · part of [[Site-Index]] · edit the source, not this page
+
 ## Commit Metadata
 
 - **Hash:** `74ad3dba0cc87d6a543f584ab54fd548c9a6a518`

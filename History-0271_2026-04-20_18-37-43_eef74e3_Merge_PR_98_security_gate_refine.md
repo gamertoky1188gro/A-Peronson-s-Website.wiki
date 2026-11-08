@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0271_2026-04-20_18-37-43_eef74e3_Merge_PR_98_security_gate_refine.md` · part of [[Site-Index]] · edit the source, not this page
+
 ## Commit Metadata
 
 - **Hash:** `eef74e357bae4cf52190cc2667396539754a05b5`

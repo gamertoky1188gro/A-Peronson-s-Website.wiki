@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0512_2026-06-03_20-17-34_6e6e0c0_Fix_Strengthen_Horizontal_Overflow.md` · part of [[Site-Index]] · edit the source, not this page
+
 ## Commit Metadata
 
 | Field        | Value                                             |

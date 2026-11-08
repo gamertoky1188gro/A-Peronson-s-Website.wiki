@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0539_2026-06-06_10-04-42_931aaef_Add_Live_Search_350ms_Debounce.md` · part of [[Site-Index]] · edit the source, not this page
+
 ## Commit Metadata
 
 | Field        | Value                                      |

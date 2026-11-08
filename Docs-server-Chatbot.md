@@ -1,3 +1,5 @@
+> 📄 Mirror of `docs/server/Chatbot.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Chatbot / AI Assistant
 
 This doc is generated from source snapshots with `path:line` references.

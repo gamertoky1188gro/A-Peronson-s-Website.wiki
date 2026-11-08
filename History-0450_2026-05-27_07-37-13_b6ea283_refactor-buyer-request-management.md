@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0450_2026-05-27_07-37-13_b6ea283_refactor-buyer-request-management.md` · part of [[Site-Index]] · edit the source, not this page
+
 # 0450 — refactor: apply new visual system to BuyerRequestManagement page
 
 **Commit:** `b6ea28336618ebaeb26018353bf9117d5d4c07f1`

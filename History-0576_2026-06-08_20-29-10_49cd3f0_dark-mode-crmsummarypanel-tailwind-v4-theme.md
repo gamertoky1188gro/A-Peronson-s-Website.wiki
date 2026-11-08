@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0576_2026-06-08_20-29-10_49cd3f0_dark-mode-crmsummarypanel-tailwind-v4-theme.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0576 — `49cd3f04cb07`
 
 | Field       | Value                                                                   |

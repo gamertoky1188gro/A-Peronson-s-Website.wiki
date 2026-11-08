@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0680_2026-09-12_18-31-06_ee2d_feat-add-canonical-links-robots-meta-tag-seo-baseline.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 680 — ee2d296
 
 | Field | Value |

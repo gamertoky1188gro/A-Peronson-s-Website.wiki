@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0452_2026-05-27_08-21-01_81ca153_fix-sync-theme-with-themecontext.md` · part of [[Site-Index]] · edit the source, not this page
+
 # 0452 — fix: sync theme with NavBar via shared ThemeContext
 
 **Commit:** `81ca153691e823a37c4636e2ec32603b607776e0`

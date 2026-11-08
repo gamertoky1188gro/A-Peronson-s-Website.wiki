@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0863_2026-10-21_05-57-05_2bdbdce_publish-the-portal-decision-ledger.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0863 — 2bdbdce
 
 | Field | Value |

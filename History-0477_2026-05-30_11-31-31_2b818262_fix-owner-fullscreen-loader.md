@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0477_2026-05-30_11-31-31_2b818262_fix-owner-fullscreen-loader.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0477
 
 ## Commit Metadata

@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0917_2026-11-07_18-42-51_175235c_bring-desktop-chat-functions-to-mobile.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0917 — 175235c
 | Field | Value |
 |-------|-------|

@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0571_2026-06-07_21-54-20_784d97e_modern-social-media-comment-ui.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0571 — `784d97e5e3ed`
 
 | Field       | Value                                                                          |

@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0314_2026-04-29_10-20-37_9be7010_Fix-executeSearch-hoisting-error-with-useRef.md` · part of [[Site-Index]] · edit the source, not this page
+
 ## Commit Metadata
 
 - **Hash:** `9be7010649c817f0f750a1434a78d29a2746e755`

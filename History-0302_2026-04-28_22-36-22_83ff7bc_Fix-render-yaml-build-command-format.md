@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0302_2026-04-28_22-36-22_83ff7bc_Fix-render-yaml-build-command-format.md` · part of [[Site-Index]] · edit the source, not this page
+
 ## Commit Metadata
 
 - **Hash:** `83ff7bc14851553b81480c42b1b9095f0edb03d9`

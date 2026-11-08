@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0624_2026-07-26_16-00-54_7e1086a_fix-license-route-auth-middleware.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0624 — 7e1086a353d5
 
 | Field | Value |

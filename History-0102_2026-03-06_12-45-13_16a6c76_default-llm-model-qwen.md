@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0102_2026-03-06_12-45-13_16a6c76_default-llm-model-qwen.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0102: Default Assistant LLM Model to Qwen2.5-0.5B gguf
 
 ## Commit Metadata

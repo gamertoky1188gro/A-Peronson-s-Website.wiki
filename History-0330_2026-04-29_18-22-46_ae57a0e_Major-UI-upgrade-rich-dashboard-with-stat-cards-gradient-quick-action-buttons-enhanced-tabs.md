@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0330_2026-04-29_18-22-46_ae57a0e_Major-UI-upgrade-rich-dashboard-with-stat-cards-gradient-quick-action-buttons-enhanced-tabs.md` · part of [[Site-Index]] · edit the source, not this page
+
 ## Commit Metadata
 
 - **Hash:** `ae57a0e99ad127d2531dcdb76e6279ad8a64242e`

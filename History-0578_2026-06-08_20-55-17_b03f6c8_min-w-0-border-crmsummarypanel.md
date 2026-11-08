@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0578_2026-06-08_20-55-17_b03f6c8_min-w-0-border-crmsummarypanel.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0578 — `b03f6c88a4e5`
 
 | Field       | Value                                                                     |

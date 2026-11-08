@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0269_2026-04-20_01-45-55_6954e4e_Merge_b3a3d1e_with_contracts.md` · part of [[Site-Index]] · edit the source, not this page
+
 ## Commit Metadata
 
 - **Hash:** `6954e4ec2bd486de27fa71484f92e1ab2148095b`

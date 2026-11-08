@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0801_2026-10-19_13-12-46_705e258_re-check-the-uploads-guard-against-the-resolved-path.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0801 — 705e258
 
 | Field | Value |

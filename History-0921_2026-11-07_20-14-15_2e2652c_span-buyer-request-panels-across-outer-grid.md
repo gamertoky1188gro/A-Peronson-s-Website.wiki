@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0921_2026-11-07_20-14-15_2e2652c_span-buyer-request-panels-across-outer-grid.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0921 — 2e2652c
 | Field | Value |
 |-------|-------|

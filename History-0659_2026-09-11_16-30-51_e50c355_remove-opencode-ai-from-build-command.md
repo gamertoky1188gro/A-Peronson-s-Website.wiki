@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0659_2026-09-11_16-30-51_e50c355_remove-opencode-ai-from-build-command.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0659 — e50c355
 
 | Field | Value |

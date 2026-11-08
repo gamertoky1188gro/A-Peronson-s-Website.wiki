@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0189_2026-04-05_21-06-30_fce7676_Refine_search_core_filters_and_add_guard_tests.md` · part of [[Site-Index]] · edit the source, not this page
+
 ## Commit Metadata
 
 - **Hash:** fce7676a0689a703e42d9f61b3480383a827840f

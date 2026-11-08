@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0059_2026-03-03_11-41-13_1ad2bc6_harden-permissions-further.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0059: Harden Role Permissions and Surface Access-Denied States
 
 ## Commit Metadata

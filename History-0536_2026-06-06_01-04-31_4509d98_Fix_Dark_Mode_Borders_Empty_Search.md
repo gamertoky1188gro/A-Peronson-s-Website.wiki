@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0536_2026-06-06_01-04-31_4509d98_Fix_Dark_Mode_Borders_Empty_Search.md` · part of [[Site-Index]] · edit the source, not this page
+
 ## Commit Metadata
 
 | Field        | Value                                               |

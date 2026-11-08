@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0812_2026-10-19_20-29-09_082fcc3_record-the-upload-access-control-fix-in-agents-md.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0812 — 082fcc3
 
 | Field | Value |

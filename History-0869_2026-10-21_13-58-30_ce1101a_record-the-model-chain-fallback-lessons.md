@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0869_2026-10-21_13-58-30_ce1101a_record-the-model-chain-fallback-lessons.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0869 — ce1101a
 
 | Field | Value |

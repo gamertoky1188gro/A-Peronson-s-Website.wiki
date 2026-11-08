@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0823_2026-10-20_01-42-54_fcac585_publish-the-surgical-and-last-fix-reports.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0823 — fcac585
 
 | Field | Value |

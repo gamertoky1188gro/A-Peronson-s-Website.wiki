@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0618_2026-07-25_10-05-22_0ffab80_document-history-for-commits-0611-0617.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0618 — `0ffab809e908`
 
 | Field | Value |

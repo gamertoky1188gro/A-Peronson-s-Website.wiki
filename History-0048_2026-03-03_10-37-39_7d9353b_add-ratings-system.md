@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0048_2026-03-03_10-37-39_7d9353b_add-ratings-system.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0048: Add API-Backed Ratings with Milestone-Triggered Feedback
 
 ## Commit Metadata

@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0546_2026-06-06_14-14-12_d47279d_add-tailwindcss-typography-plugin.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0546 — `d47279da3b22`
 
 | Field       | Value                                                              |

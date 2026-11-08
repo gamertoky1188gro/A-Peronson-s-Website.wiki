@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0091_2026-03-03_18-18-50_cf51242_expose-conversation-lock-workflow.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0091: Expose Conversation Lock Workflow in Production UI
 
 ## Commit Metadata

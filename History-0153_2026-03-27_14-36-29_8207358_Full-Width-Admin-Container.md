@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0153_2026-03-27_14-36-29_8207358_Full-Width-Admin-Container.md` · part of [[Site-Index]] · edit the source, not this page
+
 ## Commit Metadata
 
 - **Hash:** 8207358e5b9969f4895a63fe4bda9be44226cbad

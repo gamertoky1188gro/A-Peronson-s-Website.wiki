@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0413_2026-05-23_18-41-15_1805a4f_fix-unescape-HTML-entities.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0413 — `1805a4f2b78`
 
 | Field       | Value                                       |

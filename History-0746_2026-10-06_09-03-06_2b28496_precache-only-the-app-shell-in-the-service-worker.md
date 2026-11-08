@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0746_2026-10-06_09-03-06_2b28496_precache-only-the-app-shell-in-the-service-worker.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0746 — 2b28496
 
 | Field | Value |

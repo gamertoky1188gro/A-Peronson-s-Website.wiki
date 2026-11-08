@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0497_2026-06-01_21-20-27_f94261f4_fix-floating-assistant-open-state.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0497
 
 ## Commit Metadata

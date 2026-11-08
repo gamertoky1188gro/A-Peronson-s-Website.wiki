@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0344_2026-05-01_01-13-54_3be230e_Update-OpenSearch-to-v3.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0344 — Update OpenSearch to v3
 
 ## Commit Metadata

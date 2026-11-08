@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0537_2026-06-06_02-30-12_037d3cb_Show_Title_Author_Category_Feed_Cards.md` · part of [[Site-Index]] · edit the source, not this page
+
 ## Commit Metadata
 
 | Field        | Value                                                                       |

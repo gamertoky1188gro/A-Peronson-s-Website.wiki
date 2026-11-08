@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0401_2026-05-22_19-11-21_8bb6582_fix-correct-model-deepseek-v4-flash.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0401 — `8bb65823412`
 
 | Field       | Value                                      |

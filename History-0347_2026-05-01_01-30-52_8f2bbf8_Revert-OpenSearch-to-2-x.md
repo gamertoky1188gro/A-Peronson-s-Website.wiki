@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0347_2026-05-01_01-30-52_8f2bbf8_Revert-OpenSearch-to-2-x.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0347 — Revert OpenSearch to 2.x
 
 ## Commit Metadata

@@ -1,3 +1,5 @@
+> 📄 Mirror of `docs/components/FeedItemCard.md` · part of [[Site-Index]] · edit the source, not this page
+
 # FeedItemCard Component
 
 **Type:** Feed Item Display Component

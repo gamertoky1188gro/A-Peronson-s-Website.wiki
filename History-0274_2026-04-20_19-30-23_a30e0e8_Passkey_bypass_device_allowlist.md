@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0274_2026-04-20_19-30-23_a30e0e8_Passkey_bypass_device_allowlist.md` · part of [[Site-Index]] · edit the source, not this page
+
 ## Commit Metadata
 
 - **Hash:** `a30e0e8ee470f3d6ef3a0f6029e2b2b570d25446`

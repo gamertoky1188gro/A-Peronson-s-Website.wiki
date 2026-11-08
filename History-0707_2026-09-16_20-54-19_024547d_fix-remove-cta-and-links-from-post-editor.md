@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0707_2026-09-16_20-54-19_024547d_fix-remove-cta-and-links-from-post-editor.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0707 — 024547d
 
 | Field | Value |

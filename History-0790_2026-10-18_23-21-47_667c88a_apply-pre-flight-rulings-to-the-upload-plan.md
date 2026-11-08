@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0790_2026-10-18_23-21-47_667c88a_apply-pre-flight-rulings-to-the-upload-plan.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0790 — 667c88a
 
 | Field | Value |

@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0922_2026-11-08_11-42-24_1a0a87b_make-ci-workflows-green.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0922 — 1a0a87b
 | Field | Value |
 |-------|-------|

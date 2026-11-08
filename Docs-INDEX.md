@@ -1,3 +1,5 @@
+> 📄 Mirror of `docs/INDEX.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Project Documentation Index
 
 ## Overview

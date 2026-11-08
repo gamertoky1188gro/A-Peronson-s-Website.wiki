@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0858_2026-10-21_03-01-05_981fc37_merge-the-support-client-chat-ui-workstream.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0858 — 981fc37
 
 | Field | Value |

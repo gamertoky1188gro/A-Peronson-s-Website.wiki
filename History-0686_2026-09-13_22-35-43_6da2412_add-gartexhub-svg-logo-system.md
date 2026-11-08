@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0686_2026-09-13_22-35-43_6da2412_add-gartexhub-svg-logo-system.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0686 — 6da2412
 
 | Field | Value |

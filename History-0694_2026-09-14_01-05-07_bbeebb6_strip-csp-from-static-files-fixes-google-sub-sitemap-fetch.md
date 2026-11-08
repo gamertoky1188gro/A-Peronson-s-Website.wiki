@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0694_2026-09-14_01-05-07_bbeebb6_strip-csp-from-static-files-fixes-google-sub-sitemap-fetch.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0694 — bbeebb6
 
 | Field | Value |

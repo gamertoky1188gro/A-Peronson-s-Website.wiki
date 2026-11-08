@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0907_2026-11-07_00-21-01_0a2a7d2_mobile-optimization-admin-panel.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0907 — 0a2a7d2
 | Field | Value |
 |-------|-------|

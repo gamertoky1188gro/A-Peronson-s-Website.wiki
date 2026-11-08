@@ -1,3 +1,5 @@
+> 📄 Mirror of `docs/user/sourcing.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Sourcing: feed, search, requests and products
 
 ## Main feed (`/feed`)

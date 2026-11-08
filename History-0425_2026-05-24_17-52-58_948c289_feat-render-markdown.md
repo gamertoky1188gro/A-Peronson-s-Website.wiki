@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0425_2026-05-24_17-52-58_948c289_feat-render-markdown.md` · part of [[Site-Index]] · edit the source, not this page
+
 # 0425 — feat: render assistant messages as Markdown
 
 **Commit:** `948c289bcb1099fb6276d73a9692c9da1ecdf018`

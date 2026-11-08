@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0418_2026-05-23_20-48-20_d76b0be_feat-live-streaming-AI-SSE.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0418 — `d76b0be0e94`
 
 | Field       | Value                                              |

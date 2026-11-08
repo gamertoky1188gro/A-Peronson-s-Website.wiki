@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0322_2026-04-29_13-42-41_dfa436e_Make-notifications-page-fully-dynamic-with-API-integration-and-new-dark-theme-layout.md` · part of [[Site-Index]] · edit the source, not this page
+
 ## Commit Metadata
 
 - **Hash:** `dfa436e6d36d0035cdfcb8d1a217a1aec38766ca`

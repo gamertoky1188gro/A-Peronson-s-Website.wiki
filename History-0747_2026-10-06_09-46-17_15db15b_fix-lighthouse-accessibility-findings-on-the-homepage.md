@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0747_2026-10-06_09-46-17_15db15b_fix-lighthouse-accessibility-findings-on-the-homepage.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0747 — 15db15b
 
 | Field | Value |

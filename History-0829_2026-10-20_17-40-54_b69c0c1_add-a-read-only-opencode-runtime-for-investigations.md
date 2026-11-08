@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0829_2026-10-20_17-40-54_b69c0c1_add-a-read-only-opencode-runtime-for-investigations.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0829 — b69c0c1
 
 | Field | Value |

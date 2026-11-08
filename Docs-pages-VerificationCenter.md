@@ -1,3 +1,5 @@
+> 📄 Mirror of `docs/pages/VerificationCenter.md` · part of [[Site-Index]] · edit the source, not this page
+
 # VerificationCenter - Route `/verification-center`
 
 **Access:** Protected (Login required). **Roles:** buyer, buying_house, factory, owner, admin, agent

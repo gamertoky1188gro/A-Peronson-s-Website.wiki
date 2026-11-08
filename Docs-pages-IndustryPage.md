@@ -1,3 +1,5 @@
+> 📄 Mirror of `docs/pages/IndustryPage.md` · part of [[Site-Index]] · edit the source, not this page
+
 # IndustryPage - Route `/industry/:slug`
 
 **Access:** Protected - All roles (buyer, buying_house, factory, owner, admin, agent)

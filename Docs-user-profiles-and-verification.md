@@ -1,3 +1,5 @@
+> 📄 Mirror of `docs/user/profiles-and-verification.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Profiles & verification
 
 ## Your profile

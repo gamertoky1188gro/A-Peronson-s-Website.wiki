@@ -1,3 +1,5 @@
+> 📄 Mirror of `docs/pages/AdminPanel.md` · part of [[Site-Index]] · edit the source, not this page
+
 # AdminPanel - Route `/admin/panel`
 
 **Access:** Protected - Owner/Admin roles only

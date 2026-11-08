@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0748_2026-10-06_21-01-26_26d8d84_consolidate-the-ui-on-one-deep-sky-blue-token-palette.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0748 — 26d8d84
 
 | Field | Value |

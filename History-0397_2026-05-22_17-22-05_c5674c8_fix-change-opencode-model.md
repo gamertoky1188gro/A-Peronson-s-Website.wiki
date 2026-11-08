@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0397_2026-05-22_17-22-05_c5674c8_fix-change-opencode-model.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0397 — `c5674c82998`
 
 | Field       | Value                                                |

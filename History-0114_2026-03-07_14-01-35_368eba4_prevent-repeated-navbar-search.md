@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0114_2026-03-07_14-01-35_368eba4_prevent-repeated-navbar-search.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0114: Prevent Repeated Navbar User-Search Requests on Each Render
 
 ## Commit Metadata

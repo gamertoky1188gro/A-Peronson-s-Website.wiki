@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0766_2026-10-08_23-39-55_22fcabc_redesign-the-factory-profile-layout.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0766 — 22fcabc
 
 | Field | Value |

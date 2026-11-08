@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0567_2026-06-07_20-03-43_7c90f28_feed-url-item-param-auto-open.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0567 — `7c90f289c109`
 
 | Field       | Value                                                        |

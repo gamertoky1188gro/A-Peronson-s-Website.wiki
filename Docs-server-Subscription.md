@@ -1,3 +1,5 @@
+> 📄 Mirror of `docs/server/Subscription.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Subscription
 
 This doc is generated from source snapshots with `path:line` references.

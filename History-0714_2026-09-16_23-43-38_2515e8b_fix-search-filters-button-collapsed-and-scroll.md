@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0714_2026-09-16_23-43-38_2515e8b_fix-search-filters-button-collapsed-and-scroll.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0714 — 2515e8b
 
 | Field | Value |

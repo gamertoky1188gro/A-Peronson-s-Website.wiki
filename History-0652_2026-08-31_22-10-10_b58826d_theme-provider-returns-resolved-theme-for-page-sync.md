@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0652_2026-08-31_22-10-10_b58826d_theme-provider-returns-resolved-theme-for-page-sync.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0652 — b58826d
 
 | Field | Value |

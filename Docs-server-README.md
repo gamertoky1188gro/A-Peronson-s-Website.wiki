@@ -1,3 +1,5 @@
+> 📄 Mirror of `docs/server/README.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Server Documentation Index
 
 Generated/maintained server feature documentation:

@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0291_2026-04-24_23-51-27_0260fac_Extract_blocks_separate_pages.md` · part of [[Site-Index]] · edit the source, not this page
+
 ## Commit Metadata
 
 - **Hash:** `0260fac09fae92e7d01ff00948a1dd59c0fbfb5d`

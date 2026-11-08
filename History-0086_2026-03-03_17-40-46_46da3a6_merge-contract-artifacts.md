@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0086_2026-03-03_17-40-46_46da3a6_merge-contract-artifacts.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0086: Merge PR #45 — Contract Execution and Artifact Handling
 
 ## Commit Metadata

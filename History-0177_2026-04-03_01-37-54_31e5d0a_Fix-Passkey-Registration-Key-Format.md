@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0177_2026-04-03_01-37-54_31e5d0a_Fix-Passkey-Registration-Key-Format.md` · part of [[Site-Index]] · edit the source, not this page
+
 ## Commit Metadata
 
 - **Hash:** 31e5d0ad441cb592f778d6bf5375e4ce67340cf0

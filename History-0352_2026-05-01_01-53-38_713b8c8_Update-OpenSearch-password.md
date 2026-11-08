@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0352_2026-05-01_01-53-38_713b8c8_Update-OpenSearch-password.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0352 — Update OpenSearch password
 
 ## Commit Metadata

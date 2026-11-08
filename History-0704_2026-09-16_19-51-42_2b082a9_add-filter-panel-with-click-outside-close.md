@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0704_2026-09-16_19-51-42_2b082a9_add-filter-panel-with-click-outside-close.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0704 — 2b082a9
 
 | Field | Value |

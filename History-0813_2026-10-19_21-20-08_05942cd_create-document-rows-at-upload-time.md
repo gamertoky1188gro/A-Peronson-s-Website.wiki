@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0813_2026-10-19_21-20-08_05942cd_create-document-rows-at-upload-time.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0813 — 05942cd
 
 | Field | Value |

@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0045_2026-03-03_09-57-08_81e33d4_merge-verification-center.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0045: Merge pull request #25 — Add Verification Center
 
 ## Commit Metadata

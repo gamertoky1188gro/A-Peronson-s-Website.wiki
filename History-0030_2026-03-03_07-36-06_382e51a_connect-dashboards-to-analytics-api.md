@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0030_2026-03-03_07-36-06_382e51a_connect-dashboards-to-analytics-api.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0030: Connect Dashboards to Live Analytics and Subscription Data
 
 ## Commit Metadata

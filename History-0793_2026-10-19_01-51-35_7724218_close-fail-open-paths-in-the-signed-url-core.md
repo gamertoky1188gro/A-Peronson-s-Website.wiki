@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0793_2026-10-19_01-51-35_7724218_close-fail-open-paths-in-the-signed-url-core.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0793 — 7724218
 
 | Field | Value |

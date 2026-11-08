@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0149_2026-03-27_00-24-19_e2d30f4_add-DATABASE_URL-logging-to-db-utility.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0149: Add Safe DATABASE_URL Logging to DB Connection Utility
 
 ## Commit Metadata

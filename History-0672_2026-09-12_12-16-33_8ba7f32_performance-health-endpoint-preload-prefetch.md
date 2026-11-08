@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0672_2026-09-12_12-16-33_8ba7f32_performance-health-endpoint-preload-prefetch.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0672 — 8ba7f32
 
 | Field | Value |

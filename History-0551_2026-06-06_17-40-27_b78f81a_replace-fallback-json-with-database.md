@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0551_2026-06-06_17-40-27_b78f81a_replace-fallback-json-with-database.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0551 — `b78f81a9da8b`
 
 | Field       | Value                                                             |

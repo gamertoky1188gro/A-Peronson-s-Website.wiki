@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0699_2026-09-14_23-02-27_a0db9e9_remove-older-whatsapp-chat-folder.md` · part of [[Site-Index]] · edit the source, not this page
+
 ﻿# Commit 0699 — a0db9e9
 
 | Field | Value |

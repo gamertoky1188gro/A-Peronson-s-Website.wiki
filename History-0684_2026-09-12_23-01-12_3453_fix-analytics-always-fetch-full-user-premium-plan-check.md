@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0684_2026-09-12_23-01-12_3453_fix-analytics-always-fetch-full-user-premium-plan-check.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 684 — 3453a74
 
 | Field | Value |

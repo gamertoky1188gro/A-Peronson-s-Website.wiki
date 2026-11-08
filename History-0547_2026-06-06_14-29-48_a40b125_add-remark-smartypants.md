@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0547_2026-06-06_14-29-48_a40b125_add-remark-smartypants.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0547 — `a40b12507df7`
 
 | Field       | Value                                                                        |

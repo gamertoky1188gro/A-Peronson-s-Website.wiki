@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0012_2026-03-01_18-05-41_3f63c0f_merge-electron-asset-fixes.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0012: Merge Electron Asset Path Fixes into Main
 
 ## Commit Metadata

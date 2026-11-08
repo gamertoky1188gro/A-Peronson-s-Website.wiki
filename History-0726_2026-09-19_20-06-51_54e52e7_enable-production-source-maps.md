@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0726_2026-09-19_20-06-51_54e52e7_enable-production-source-maps.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0726 — 54e52e7
 
 | Field | Value |

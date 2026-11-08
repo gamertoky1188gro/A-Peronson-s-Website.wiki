@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0139_2026-03-17_10-32-45_2b7154a_Privacy-Page-Comprehensive-UI-Overhaul.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0139: Privacy Page — Comprehensive UI and System Overhaul
 
 ## Commit Metadata

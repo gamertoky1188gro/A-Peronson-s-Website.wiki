@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0800_2026-10-19_12-38-37_f67d49a_remove-a-duplicated-comment-in-file-routes.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0800 — f67d49a
 
 | Field | Value |

@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0125_2026-03-08_17-23-55_8229987_Modernize-Chat-SaaS-Dark-Layout.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0125: Modernize Chat UI — SaaS Dark Layout and Refined Panels
 
 ## Commit Metadata

@@ -1,3 +1,5 @@
+> 📄 Mirror of `docs/server/Org.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Org - Server Feature Documentation (Manual)
 
 ## File Structure & Overview

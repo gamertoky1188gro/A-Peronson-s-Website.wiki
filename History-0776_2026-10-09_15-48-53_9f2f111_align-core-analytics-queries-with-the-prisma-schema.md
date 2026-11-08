@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0776_2026-10-09_15-48-53_9f2f111_align-core-analytics-queries-with-the-prisma-schema.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0776 — 9f2f111
 
 | Field | Value |

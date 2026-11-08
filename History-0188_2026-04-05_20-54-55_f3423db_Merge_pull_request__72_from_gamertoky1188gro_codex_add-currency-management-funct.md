@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0188_2026-04-05_20-54-55_f3423db_Merge_pull_request__72_from_gamertoky1188gro_codex_add-currency-management-funct.md` · part of [[Site-Index]] · edit the source, not this page
+
 ## Commit Metadata
 
 - **Hash:** f3423db52dd83579efbf8401eb70d6085610a0c1

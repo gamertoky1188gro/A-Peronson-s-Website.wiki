@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0420_2026-05-23_21-37-47_7270520_mention-codebase-context-instruction.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0420 — `72705203a33`
 
 | Field       | Value                                      |

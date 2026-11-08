@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0891_2026-11-03_19-34-34_b1047b7_implement-signed-in-password-change.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0891 — b1047b7
 
 | Field | Value |

@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0295_2026-04-25_03-05-12_6b75ca5_Massive_build_artifact_update.md` · part of [[Site-Index]] · edit the source, not this page
+
 ## Commit Metadata
 
 - **Hash:** `6b75ca58a40a3e55b237cc13b3c960237206d767`

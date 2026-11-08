@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0323_2026-04-29_14-08-52_bab5134_Remove-tab-active-indicator-background.md` · part of [[Site-Index]] · edit the source, not this page
+
 ## Commit Metadata
 
 - **Hash:** `bab5134510e1f197c62d35c613fe238c40eb5f5b`

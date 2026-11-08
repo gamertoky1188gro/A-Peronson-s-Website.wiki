@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0419_2026-05-23_21-19-05_4355def_remove-DEFAULT_AGENT_PROMPT.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0419 — `4355def62d7`
 
 | Field       | Value                                      |

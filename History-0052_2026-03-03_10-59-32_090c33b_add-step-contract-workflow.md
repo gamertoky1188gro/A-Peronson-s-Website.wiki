@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0052_2026-03-03_10-59-32_090c33b_add-step-contract-workflow.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0052: Add Step-Based Contract Workflow in Contract Vault
 
 ## Commit Metadata

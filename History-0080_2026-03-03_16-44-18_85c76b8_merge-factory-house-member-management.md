@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0080_2026-03-03_16-44-18_85c76b8_merge-factory-house-member-management.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0080: Merge PR #42 — Factory/Buying House Member Management
 
 ## Commit Metadata

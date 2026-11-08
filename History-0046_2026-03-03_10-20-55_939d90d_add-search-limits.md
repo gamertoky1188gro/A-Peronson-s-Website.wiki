@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0046_2026-03-03_10-20-55_939d90d_add-search-limits.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0046: Add Plan-Based Search Limits, Premium Filter Gating, and Quota UX
 
 ## Commit Metadata

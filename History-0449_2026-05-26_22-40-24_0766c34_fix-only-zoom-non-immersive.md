@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0449_2026-05-26_22-40-24_0766c34_fix-only-zoom-non-immersive.md` · part of [[Site-Index]] · edit the source, not this page
+
 # 0449 — fix: only zoom non-immersive pages to 90%
 
 **Commit:** `0766c343da3d1fa96e043981e85f7ab125584d03`

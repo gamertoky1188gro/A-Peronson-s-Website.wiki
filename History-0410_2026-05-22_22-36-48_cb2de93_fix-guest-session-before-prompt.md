@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0410_2026-05-22_22-36-48_cb2de93_fix-guest-session-before-prompt.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0410 — `cb2de932482`
 
 | Field       | Value                                                            |

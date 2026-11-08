@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0229_2026-04-13_13-12-43_4e7fc92_Merge-branch-featci-reindex-contract-audit-fix.md` · part of [[Site-Index]] · edit the source, not this page
+
 ## Commit Metadata
 
 - **Hash:** 4e7fc9298de9db94fdacb86269f7dcfa95625a80

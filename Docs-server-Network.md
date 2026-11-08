@@ -1,3 +1,5 @@
+> 📄 Mirror of `docs/server/Network.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Network Management
 
 This doc is generated from source snapshots with `path:line` references.

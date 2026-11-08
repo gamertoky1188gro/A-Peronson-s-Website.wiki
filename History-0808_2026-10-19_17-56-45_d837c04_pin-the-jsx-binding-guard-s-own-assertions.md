@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0808_2026-10-19_17-56-45_d837c04_pin-the-jsx-binding-guard-s-own-assertions.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0808 — d837c04
 
 | Field | Value |

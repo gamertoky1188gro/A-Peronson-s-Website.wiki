@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0815_2026-10-19_22-09-59_bc388b0_ask-the-server-whether-a-document-may-leave-the-browser.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0815 — bc388b0
 
 | Field | Value |

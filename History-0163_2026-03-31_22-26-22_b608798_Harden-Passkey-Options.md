@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0163_2026-03-31_22-26-22_b608798_Harden-Passkey-Options.md` · part of [[Site-Index]] · edit the source, not this page
+
 ## Commit Metadata
 
 - **Hash:** b608798d2a7730c95e2a464b739b47ad05564e58

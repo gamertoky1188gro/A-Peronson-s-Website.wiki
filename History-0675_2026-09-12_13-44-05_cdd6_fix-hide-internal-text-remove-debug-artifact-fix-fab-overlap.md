@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0675_2026-09-12_13-44-05_cdd6_fix-hide-internal-text-remove-debug-artifact-fix-fab-overlap.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 675 — cdd6631
 
 | Field | Value |

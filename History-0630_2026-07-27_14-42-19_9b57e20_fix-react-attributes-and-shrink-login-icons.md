@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0630_2026-07-27_14-42-19_9b57e20_fix-react-attributes-and-shrink-login-icons.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0630 — 9b57e2020e9e
 
 | Field | Value |

@@ -1,3 +1,5 @@
+> 📄 Mirror of `history/0565_2026-06-07_14-38-14_06d73b6_a11y-dot-nav-48px-min-size-anchor.md` · part of [[Site-Index]] · edit the source, not this page
+
 # Commit 0565 — `06d73b6feab2`
 
 | Field       | Value                                                                          |
