@@ -1,4 +1,4 @@
-> 📄 Mirror of `history/0463_2026-05-29_22-49-37_33d1b46f_refactor-admin-governance-theme.md` · part of [[Site-Index]] · edit the source, not this page
+> 📄 Mirror of `history/0463_2026-05-29_22-49-37_33d1b46_refactor-admin-governance-theme.md` · part of [[Site-Index]] · edit the source, not this page
 
 # Commit 0463
 
