@@ -602,6 +602,7 @@ Expected: FAIL — module not found.
 
 - [ ] **Step 3: Implement**
 
+{% raw %}
 ```js
 // server/services/investigation/activityLabel.js
 //
@@ -680,6 +681,7 @@ export function activityLabelFor(part) {
 	}
 }
 ```
+{% endraw %}
 
 - [ ] **Step 4: Run test**
 
